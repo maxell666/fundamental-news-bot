@@ -592,7 +592,8 @@
       ],
       "reserved_at": "2026-11-30T14:45:10.234Z",
       "scheduled_at": "2026-11-30T14:45:00.000Z",
-      "status": "send_pending"
+      "status": "completed",
+      "telegram_accepted_at": "2026-11-30T14:45:12.003Z"
     }
   }
 }
