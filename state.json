@@ -902,7 +902,8 @@
     "https://www.investing.com/news/economy-news/uk-publics-inflation-expectations-rise-in-november-citiyougov-survey-shows-5055596",
     "https://www.investing.com/news/economy-news/german-inflation-slows-slightly-in-november-5056008",
     "https://www.investing.com/news/stock-market-news/us-stocks-open-higher-as-ai-recovery-continues-after-choppy-run-5056268",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR",
+    "https://www.investing.com/news/stock-market-news/wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run-5055288"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1733,7 +1734,8 @@
     "uk public’s inflation expectations rise in november, citi/yougov survey shows": "Les anticipations d'inflation du public britannique ont augmenté en novembre, selon une enquête Citi/YouGov",
     "german inflation slows slightly in november": "L'inflation allemande ralentit légèrement en novembre",
     "us stocks open higher as ai recovery continues after choppy run": "Les marchés boursiers américains ouvrent en hausse, la reprise du secteur de l'IA se poursuivant après une période de fluctuations",
-    "wall street climbs; alphabet and other ai stocks rebound - reuters": "Wall Street en hausse ; Alphabet et d'autres valeurs liées à l'IA rebondissent - Reuters"
+    "wall street climbs; alphabet and other ai stocks rebound - reuters": "Wall Street en hausse ; Alphabet et d'autres valeurs liées à l'IA rebondissent - Reuters",
+    "wall street ends up, led by rebounding alphabet, other ai stocks": "Wall Street termine en hausse, porté par le rebond d'Alphabet et d'autres valeurs liées à l'IA"
   },
   "seen_titles": {
     "bc8fbe7eb25a3f1c8da8cf58629085771085aa8029d510847a9f741ff7b7fb2a": "2026-11-30T03:45:41.211578Z",
@@ -1742,7 +1744,8 @@
     "000ae708ed56515cc9bdb6d8895f7e1b98a7709f4276890424d9e6a8caaa145b": "2026-11-30T12:55:35.402663Z",
     "f72e2b07702d40d0f13787bf95175907a13d87404f1766dda96a4c491b58ebe8": "2026-11-30T13:40:42.852503Z",
     "bfa19e9edb65a35bc07fefb5b72b583e604d6fd529cee72df5b0d07bdfd3365d": "2026-11-30T14:55:33.018954Z",
-    "e8b135f0d54c423fbfc8c9704825fc348fe739e2e7ea2e01bcefb8126a0b405a": "2026-11-30T19:50:43.028860Z"
+    "e8b135f0d54c423fbfc8c9704825fc348fe739e2e7ea2e01bcefb8126a0b405a": "2026-11-30T19:50:43.028860Z",
+    "a0bfe231cf47ea321cdbb1d9115ab85f57f710645d1803cdef5daef64a70bdf0": "2026-11-30T21:15:47.794184Z"
   },
   "seen_events": {
     "inflation:germany:headline|07d1158094507e718b8195167adf9db8f2545b94e4b433fa9161f4c89d5854c2": {
