@@ -900,7 +900,8 @@
     "https://investinglive.com/news/germany-october-retail-sales-0-5-vs-1-5-m-m-expected/",
     "https://investinglive.com/news/switzerland-q3-gdp-0-1-vs-0-2-q-q-expected/",
     "https://www.investing.com/news/economy-news/uk-publics-inflation-expectations-rise-in-november-citiyougov-survey-shows-5055596",
-    "https://www.investing.com/news/economy-news/german-inflation-slows-slightly-in-november-5056008"
+    "https://www.investing.com/news/economy-news/german-inflation-slows-slightly-in-november-5056008",
+    "https://www.investing.com/news/stock-market-news/us-stocks-open-higher-as-ai-recovery-continues-after-choppy-run-5056268"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1729,14 +1730,16 @@
     "germany october retail sales +0.5% vs +1.5% m/m expected": "Allemagne : ventes au détail en octobre +0,5 % contre +1,5 % attendus en glissement mensuel",
     "switzerland q3 gdp -0.1% vs +0.2% q/q expected": "PIB de la Suisse au troisième trimestre : -0,1 % contre +0,2 % en glissement trimestriel prévu",
     "uk public’s inflation expectations rise in november, citi/yougov survey shows": "Les anticipations d'inflation du public britannique ont augmenté en novembre, selon une enquête Citi/YouGov",
-    "german inflation slows slightly in november": "L'inflation allemande ralentit légèrement en novembre"
+    "german inflation slows slightly in november": "L'inflation allemande ralentit légèrement en novembre",
+    "us stocks open higher as ai recovery continues after choppy run": "Les marchés boursiers américains ouvrent en hausse, la reprise du secteur de l'IA se poursuivant après une période de fluctuations"
   },
   "seen_titles": {
     "bc8fbe7eb25a3f1c8da8cf58629085771085aa8029d510847a9f741ff7b7fb2a": "2026-11-30T03:45:41.211578Z",
     "a4840d11d5570026a9cc9f1475cd5fe64a9d43e3721b31857fa49a17f4fdbdc9": "2026-11-30T07:10:40.590402Z",
     "3d7e31b813e4525afb59a9e4d94ddbe1a28a8cbdd67afe43d5ecd286226ca94b": "2026-11-30T08:05:34.434058Z",
     "000ae708ed56515cc9bdb6d8895f7e1b98a7709f4276890424d9e6a8caaa145b": "2026-11-30T12:55:35.402663Z",
-    "f72e2b07702d40d0f13787bf95175907a13d87404f1766dda96a4c491b58ebe8": "2026-11-30T13:40:42.852503Z"
+    "f72e2b07702d40d0f13787bf95175907a13d87404f1766dda96a4c491b58ebe8": "2026-11-30T13:40:42.852503Z",
+    "bfa19e9edb65a35bc07fefb5b72b583e604d6fd529cee72df5b0d07bdfd3365d": "2026-11-30T14:55:33.018954Z"
   },
   "seen_events": {
     "inflation:germany:headline|07d1158094507e718b8195167adf9db8f2545b94e4b433fa9161f4c89d5854c2": {
