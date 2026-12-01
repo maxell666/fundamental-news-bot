@@ -912,7 +912,8 @@
     "https://www.investing.com/news/economy-news/bank-of-englands-breeden-says-another-rate-hike-might-be-needed-5058542",
     "https://www.investing.com/news/stock-market-news/cerebras-shares-jump-on-nvidia-tieup-to-speed-up-ai-agents-5058684",
     "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28",
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1753,7 +1754,8 @@
     "bank of england’s breeden says another rate hike might be needed": "M. Breeden, de la Banque d'Angleterre, estime qu'une nouvelle hausse des taux pourrait s'avérer nécessaire",
     "cerebras shares jump on nvidia tie-up to speed up ai agents": "Le cours de l'action Cerebras s'envole grâce à son partenariat avec Nvidia visant à accélérer le développement d'agents d'IA",
     "oil rises nearly 3% as mideast disruptions counter supply glut concern": "Le prix du pétrole progresse de près de 3 %, les perturbations au Moyen-Orient venant contrebalancer les craintes liées à l'excédent de l'offre",
-    "oil rises over 3% as mideast disruptions counter supply glut concern - reuters": "Le prix du pétrole progresse de plus de 3 %, les perturbations au Moyen-Orient faisant oublier les craintes liées à l'excédent d'offre - Reuters"
+    "oil rises over 3% as mideast disruptions counter supply glut concern - reuters": "Le prix du pétrole progresse de plus de 3 %, les perturbations au Moyen-Orient faisant oublier les craintes liées à l'excédent d'offre - Reuters",
+    "u.s. stocks open higher as nvidia rises, with all eyes on ceo huang’s testimony": "Les marchés boursiers américains ouvrent en hausse grâce à la progression de Nvidia, tandis que tous les regards sont tournés vers la déposition du PDG Huang"
   },
   "seen_titles": {
     "bfa19e9edb65a35bc07fefb5b72b583e604d6fd529cee72df5b0d07bdfd3365d": "2026-11-30T14:55:33.018954Z",
@@ -1767,7 +1769,8 @@
     "d1bcd57b31a399b2be89d7f8e3e31290a87d2bef5b9c9525ce415d8bab2fc396": "2026-12-01T13:25:36.981863Z",
     "2c62448ec5011faac0d42a3d436dd55c7ea529449b7ecffa5beebf36a16d1a97": "2026-12-01T13:50:53.134067Z",
     "768745c7380b71bbec88672a04c61d2cae8a4cdefdbc338a02dcfb6f63c595f4": "2026-12-01T13:50:54.535135Z",
-    "3f24e5d13ccaae10f088348f268bc4c74f75ea5ef0f18dd792196ee82debb308": "2026-12-01T14:45:40.810133Z"
+    "3f24e5d13ccaae10f088348f268bc4c74f75ea5ef0f18dd792196ee82debb308": "2026-12-01T14:45:40.810133Z",
+    "0438d3636e15a556e8c1009d73e9fd1182cd50c4e616098d98599d7e589ca2ba": "2026-12-01T14:50:48.859857Z"
   },
   "seen_events": {
     "inflation:eurozone:core|fde1126475e20f6d9a3a2a357b2a96fd56768293bb289899d178a80edb57cd84": {
