@@ -1757,6 +1757,26 @@
         "period": "2026-11"
       },
       "base": "inflation:germany:headline"
+    },
+    "inflation:eurozone:core|fde1126475e20f6d9a3a2a357b2a96fd56768293bb289899d178a80edb57cd84": {
+      "base": "inflation:eurozone:core",
+      "value": {
+        "rate": "2.4",
+        "frequency": "yoy",
+        "phase": "flash"
+      },
+      "sent_at": "2026-12-01T10:00:44.172Z",
+      "source": "confirmed_structured_result"
+    },
+    "inflation:eurozone:headline|efd942ba41d128bdf73e3ed207dae7df1a33d7817b421d03bb37250c767769dd": {
+      "base": "inflation:eurozone:headline",
+      "value": {
+        "rate": "3.7",
+        "frequency": "yoy",
+        "phase": "flash"
+      },
+      "sent_at": "2026-12-01T10:00:44.172Z",
+      "source": "confirmed_structured_result"
     }
   }
 }
