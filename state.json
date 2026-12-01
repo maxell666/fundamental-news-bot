@@ -915,7 +915,8 @@
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-after-wall-st-logs-deep-nov-losses-nvidia-in-focus-5057133",
     "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229",
-    "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html"
+    "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1759,7 +1760,8 @@
     "oil rises over 3% as mideast disruptions counter supply glut concern - reuters": "Le prix du pétrole progresse de plus de 3 %, les perturbations au Moyen-Orient faisant oublier les craintes liées à l'excédent d'offre - Reuters",
     "u.s. stocks open higher as nvidia rises, with all eyes on ceo huang’s testimony": "Les marchés boursiers américains ouvrent en hausse grâce à la progression de Nvidia, tandis que tous les regards sont tournés vers la déposition du PDG Huang",
     "dollar climbs after data as oil prices jump": "Le dollar progresse après la publication des chiffres, tandis que les cours du pétrole s'envolent",
-    "cerebras stock soars 19% on nvidia ai inference partnership": "Le titre Cerebras s'envole de 19 % grâce à son partenariat avec Nvidia dans le domaine de l'inférence IA"
+    "cerebras stock soars 19% on nvidia ai inference partnership": "Le titre Cerebras s'envole de 19 % grâce à son partenariat avec Nvidia dans le domaine de l'inférence IA",
+    "dollar rises for fourth day on data, oil prices jump - reuters": "Le dollar progresse pour le quatrième jour consécutif grâce aux données économiques, tandis que les cours du pétrole s'envolent - Reuters"
   },
   "seen_titles": {
     "a0bfe231cf47ea321cdbb1d9115ab85f57f710645d1803cdef5daef64a70bdf0": "2026-11-30T21:15:47.794184Z",
@@ -1774,7 +1776,8 @@
     "3f24e5d13ccaae10f088348f268bc4c74f75ea5ef0f18dd792196ee82debb308": "2026-12-01T14:45:40.810133Z",
     "0438d3636e15a556e8c1009d73e9fd1182cd50c4e616098d98599d7e589ca2ba": "2026-12-01T14:50:48.859857Z",
     "9d48fe52013493943841f5a7166506b9f97edf6a94f33af0f056b47eaabab968": "2026-12-01T16:35:45.760578Z",
-    "1bdefbde47002db6eda558e8e1951dca201cd677749dc1c14d1cd7899485abbe": "2026-12-01T18:30:59.066277Z"
+    "1bdefbde47002db6eda558e8e1951dca201cd677749dc1c14d1cd7899485abbe": "2026-12-01T18:30:59.066277Z",
+    "e4a8335699a8179804fa34c4c47f0c525a0af515912938a8b1db9be8231d4f47": "2026-12-01T20:45:45.538594Z"
   },
   "seen_events": {
     "inflation:eurozone:core|fde1126475e20f6d9a3a2a357b2a96fd56768293bb289899d178a80edb57cd84": {
