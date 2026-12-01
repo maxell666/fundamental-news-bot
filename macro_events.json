@@ -620,6 +620,27 @@
       "scheduled_at": "2026-12-01T10:00:00.000Z",
       "status": "completed",
       "telegram_accepted_at": "2026-12-01T10:00:44.172Z"
+    },
+    "2026-12-01T15:00:00.000Z": {
+      "forecast_at": "2026-12-01T14:50:51.715Z",
+      "items": [
+        {
+          "currency": "USD",
+          "forecast": "55.0",
+          "id": 146586,
+          "previous": "55.5",
+          "title": "ISM Manufacturing PMI"
+        },
+        {
+          "currency": "USD",
+          "forecast": "7.44M",
+          "id": 149799,
+          "previous": "7.52M",
+          "title": "JOLTS Job Openings"
+        }
+      ],
+      "scheduled_at": "2026-12-01T15:00:00.000Z",
+      "status": "armed"
     }
   }
 }
