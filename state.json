@@ -1750,7 +1750,6 @@
     "bank of england’s breeden says another rate hike might be needed": "M. Breeden, de la Banque d'Angleterre, estime qu'une nouvelle hausse des taux pourrait s'avérer nécessaire"
   },
   "seen_titles": {
-    "f72e2b07702d40d0f13787bf95175907a13d87404f1766dda96a4c491b58ebe8": "2026-11-30T13:40:42.852503Z",
     "bfa19e9edb65a35bc07fefb5b72b583e604d6fd529cee72df5b0d07bdfd3365d": "2026-11-30T14:55:33.018954Z",
     "e8b135f0d54c423fbfc8c9704825fc348fe739e2e7ea2e01bcefb8126a0b405a": "2026-11-30T19:50:43.028860Z",
     "a0bfe231cf47ea321cdbb1d9115ab85f57f710645d1803cdef5daef64a70bdf0": "2026-11-30T21:15:47.794184Z",
@@ -1762,13 +1761,6 @@
     "d1bcd57b31a399b2be89d7f8e3e31290a87d2bef5b9c9525ce415d8bab2fc396": "2026-12-01T13:25:36.981863Z"
   },
   "seen_events": {
-    "inflation:germany:headline|07d1158094507e718b8195167adf9db8f2545b94e4b433fa9161f4c89d5854c2": {
-      "sent_at": "2026-11-30T13:40:42.852517Z",
-      "value": {
-        "period": "2026-11"
-      },
-      "base": "inflation:germany:headline"
-    },
     "inflation:eurozone:core|fde1126475e20f6d9a3a2a357b2a96fd56768293bb289899d178a80edb57cd84": {
       "base": "inflation:eurozone:core",
       "value": {
