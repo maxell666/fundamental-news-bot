@@ -596,9 +596,11 @@
       "telegram_accepted_at": "2026-11-30T14:45:12.003Z"
     },
     "2026-12-01T10:00:00.000Z": {
+      "first_seen_at": "2026-12-01T10:00:40.731Z",
       "forecast_at": "2026-12-01T09:50:57.772Z",
       "items": [
         {
+          "actual": "2.4%",
           "currency": "EUR",
           "forecast": "2.6%",
           "id": 151334,
@@ -606,6 +608,7 @@
           "title": "Core CPI Flash Estimate y/y"
         },
         {
+          "actual": "3.7%",
           "currency": "EUR",
           "forecast": "3.8%",
           "id": 151333,
@@ -613,8 +616,9 @@
           "title": "CPI Flash Estimate y/y"
         }
       ],
+      "reserved_at": "2026-12-01T10:00:40.735Z",
       "scheduled_at": "2026-12-01T10:00:00.000Z",
-      "status": "armed"
+      "status": "send_pending"
     }
   }
 }
