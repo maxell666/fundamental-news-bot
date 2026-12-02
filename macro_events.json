@@ -666,9 +666,11 @@
       "telegram_accepted_at": "2026-12-02T07:30:11.996Z"
     },
     "2026-12-02T10:00:00.000Z": {
+      "first_seen_at": "2026-12-02T10:00:20.486Z",
       "forecast_at": "2026-12-02T09:50:54.302Z",
       "items": [
         {
+          "actual": "6.6%",
           "currency": "EUR",
           "forecast": "6.5%",
           "id": 151335,
@@ -676,8 +678,9 @@
           "title": "Unemployment Rate"
         }
       ],
+      "reserved_at": "2026-12-02T10:00:20.489Z",
       "scheduled_at": "2026-12-02T10:00:00.000Z",
-      "status": "armed"
+      "status": "send_pending"
     }
   }
 }
