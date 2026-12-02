@@ -924,7 +924,8 @@
     "https://investinglive.com/news/eurozone-unemployment-rate-rises-to-6-6-in-october-amid-gradual-labour-market-cooling/",
     "https://www.investing.com/news/stock-market-news/jpmorgan-cuts-mtu-aero-engines-rating-shares-fall-93CH-5060942",
     "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086",
-    "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll-5061281"
+    "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll-5061281",
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1777,7 +1778,8 @@
     "eurozone unemployment rate rises to 6.6% in october amid gradual labour market cooling": "Le taux de chômage dans la zone euro atteint 6,6 % en octobre, dans un contexte de ralentissement progressif du marché du travail",
     "jpmorgan cuts mtu aero engines rating, shares fall": "JPMorgan abaisse la note de MTU Aero Engines ; le cours de l'action chute",
     "nvidia shares fall premarket as lawmakers accuse huang of \"willful blindness\"": "Le cours de l'action Nvidia recule avant l'ouverture de la Bourse, les législateurs accusant Huang d'« aveuglement volontaire »",
-    "fed to raise interest rates this month and again early next year: reuters poll": "La Fed devrait relever ses taux d'intérêt ce mois-ci, puis à nouveau au début de l'année prochaine : sondage Reuters"
+    "fed to raise interest rates this month and again early next year: reuters poll": "La Fed devrait relever ses taux d'intérêt ce mois-ci, puis à nouveau au début de l'année prochaine : sondage Reuters",
+    "nasdaq futures fall as nvidia retreats after huang appears before lawmakers": "Les contrats à terme sur le Nasdaq reculent alors que Nvidia cède du terrain après la comparution de Huang devant les législateurs"
   },
   "seen_titles": {
     "d1bcd57b31a399b2be89d7f8e3e31290a87d2bef5b9c9525ce415d8bab2fc396": "2026-12-01T13:25:36.981863Z",
@@ -1795,7 +1797,8 @@
     "7fc4b52648cbea0aaf2b370db25292a8998e7c934afe68fdbe90e9746aec85b9": "2026-12-02T11:05:34.794698Z",
     "229953b20f5cec7d3611db26b4cc4dd5c592a7561620b35a1f486030dfe1c458": "2026-12-02T11:10:45.223469Z",
     "883c0206f8a6da0e47cbcf567b6bc9cf2e2c7e83ab6f6063bf179c30f3e575cf": "2026-12-02T11:50:48.111243Z",
-    "37ba200b8e53b11e5c1ffc917ba7447e105f322d744b7c7d39fbb68e36515c34": "2026-12-02T12:30:57.706337Z"
+    "37ba200b8e53b11e5c1ffc917ba7447e105f322d744b7c7d39fbb68e36515c34": "2026-12-02T12:30:57.706337Z",
+    "2e5406c4b7ba590ed1e63c1c04d16b4daf61fd67f5042c591bb8d23150f1cd41": "2026-12-02T12:50:42.943611Z"
   },
   "seen_events": {
     "inflation:switzerland:headline|3a372cbba4ad5211b7d7ec5470a2151d46e2a83de07d615a28620f4cc1bbdc8b": {
