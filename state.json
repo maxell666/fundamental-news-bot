@@ -1815,6 +1815,15 @@
       "sent_at": "2026-12-01T12:40:41.765605Z",
       "value": {},
       "base": "rates:fed:raise:2026-12-01"
+    },
+    "inflation:switzerland:headline|3a372cbba4ad5211b7d7ec5470a2151d46e2a83de07d615a28620f4cc1bbdc8b": {
+      "base": "inflation:switzerland:headline",
+      "value": {
+        "rate": "-0.3",
+        "frequency": "mom"
+      },
+      "sent_at": "2026-12-02T07:30:11.996Z",
+      "source": "confirmed_structured_result"
     }
   }
 }
