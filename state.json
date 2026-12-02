@@ -923,7 +923,8 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1ZBSUxIak1DQWlUZGowbHVrM0dsQXJFLXoxLVY4Q0JXeS1UTFBjaC1tN1o2dmU1RUdVTWRmV3hKVTdKOVR5MFRqaDNud2p1SHFyOFE1V2p2cWtxREpRd01mZWdfN0plU0pfVFpLX1dWYW9oblpoRFlkM1FhaERfZUVSc3RmMWJPM2xvbFhERDVsdFdfR3BwSVV3RjB5UzF3ZDJHNlFwTDh2MG8z",
     "https://investinglive.com/news/eurozone-unemployment-rate-rises-to-6-6-in-october-amid-gradual-labour-market-cooling/",
     "https://www.investing.com/news/stock-market-news/jpmorgan-cuts-mtu-aero-engines-rating-shares-fall-93CH-5060942",
-    "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086"
+    "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086",
+    "https://www.investing.com/news/economy-news/fed-to-raise-interest-rates-this-month-and-again-early-next-year-reuters-poll-5061281"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1775,10 +1776,10 @@
     "euro zone inflation eases but december rate hike still likely - reuters": "L'inflation dans la zone euro ralentit, mais une hausse des taux reste probable en décembre - Reuters",
     "eurozone unemployment rate rises to 6.6% in october amid gradual labour market cooling": "Le taux de chômage dans la zone euro atteint 6,6 % en octobre, dans un contexte de ralentissement progressif du marché du travail",
     "jpmorgan cuts mtu aero engines rating, shares fall": "JPMorgan abaisse la note de MTU Aero Engines ; le cours de l'action chute",
-    "nvidia shares fall premarket as lawmakers accuse huang of \"willful blindness\"": "Le cours de l'action Nvidia recule avant l'ouverture de la Bourse, les législateurs accusant Huang d'« aveuglement volontaire »"
+    "nvidia shares fall premarket as lawmakers accuse huang of \"willful blindness\"": "Le cours de l'action Nvidia recule avant l'ouverture de la Bourse, les législateurs accusant Huang d'« aveuglement volontaire »",
+    "fed to raise interest rates this month and again early next year: reuters poll": "La Fed devrait relever ses taux d'intérêt ce mois-ci, puis à nouveau au début de l'année prochaine : sondage Reuters"
   },
   "seen_titles": {
-    "ae4eadd35ecdc4aec894e3e9c918e1dd37278619ce5377902590dcfd8d1dd473": "2026-12-01T12:25:33.303975Z",
     "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-01T12:40:41.765587Z",
     "d1bcd57b31a399b2be89d7f8e3e31290a87d2bef5b9c9525ce415d8bab2fc396": "2026-12-01T13:25:36.981863Z",
     "2c62448ec5011faac0d42a3d436dd55c7ea529449b7ecffa5beebf36a16d1a97": "2026-12-01T13:50:53.134067Z",
@@ -1794,7 +1795,8 @@
     "26fea2378d5e8f8883cf04c64035b715d1cf08eaca093e4719ec198fc90e2139": "2026-12-02T10:20:43.834191Z",
     "7fc4b52648cbea0aaf2b370db25292a8998e7c934afe68fdbe90e9746aec85b9": "2026-12-02T11:05:34.794698Z",
     "229953b20f5cec7d3611db26b4cc4dd5c592a7561620b35a1f486030dfe1c458": "2026-12-02T11:10:45.223469Z",
-    "883c0206f8a6da0e47cbcf567b6bc9cf2e2c7e83ab6f6063bf179c30f3e575cf": "2026-12-02T11:50:48.111243Z"
+    "883c0206f8a6da0e47cbcf567b6bc9cf2e2c7e83ab6f6063bf179c30f3e575cf": "2026-12-02T11:50:48.111243Z",
+    "37ba200b8e53b11e5c1ffc917ba7447e105f322d744b7c7d39fbb68e36515c34": "2026-12-02T12:30:57.706337Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-01|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
@@ -1817,6 +1819,11 @@
         "period": "2026-12"
       },
       "base": "inflation:eurozone:headline"
+    },
+    "rates:fed:raise:2026-12-02|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-02T12:30:57.706357Z",
+      "value": {},
+      "base": "rates:fed:raise:2026-12-02"
     }
   }
 }
