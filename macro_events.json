@@ -646,6 +646,20 @@
       "scheduled_at": "2026-12-01T15:00:00.000Z",
       "status": "completed",
       "telegram_accepted_at": "2026-12-01T15:01:05.133Z"
+    },
+    "2026-12-02T07:30:00.000Z": {
+      "forecast_at": "2026-12-02T07:20:54.216Z",
+      "items": [
+        {
+          "currency": "CHF",
+          "forecast": "-0.2%",
+          "id": 147312,
+          "previous": "0.2%",
+          "title": "CPI m/m"
+        }
+      ],
+      "scheduled_at": "2026-12-02T07:30:00.000Z",
+      "status": "armed"
     }
   }
 }
