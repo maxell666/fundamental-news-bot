@@ -1780,7 +1780,6 @@
     "fed to raise interest rates this month and again early next year: reuters poll": "La Fed devrait relever ses taux d'intérêt ce mois-ci, puis à nouveau au début de l'année prochaine : sondage Reuters"
   },
   "seen_titles": {
-    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-01T12:40:41.765587Z",
     "d1bcd57b31a399b2be89d7f8e3e31290a87d2bef5b9c9525ce415d8bab2fc396": "2026-12-01T13:25:36.981863Z",
     "2c62448ec5011faac0d42a3d436dd55c7ea529449b7ecffa5beebf36a16d1a97": "2026-12-01T13:50:53.134067Z",
     "768745c7380b71bbec88672a04c61d2cae8a4cdefdbc338a02dcfb6f63c595f4": "2026-12-01T13:50:54.535135Z",
@@ -1799,11 +1798,6 @@
     "37ba200b8e53b11e5c1ffc917ba7447e105f322d744b7c7d39fbb68e36515c34": "2026-12-02T12:30:57.706337Z"
   },
   "seen_events": {
-    "rates:fed:raise:2026-12-01|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-01T12:40:41.765605Z",
-      "value": {},
-      "base": "rates:fed:raise:2026-12-01"
-    },
     "inflation:switzerland:headline|3a372cbba4ad5211b7d7ec5470a2151d46e2a83de07d615a28620f4cc1bbdc8b": {
       "base": "inflation:switzerland:headline",
       "value": {
