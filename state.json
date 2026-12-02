@@ -922,7 +922,8 @@
     "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1ZBSUxIak1DQWlUZGowbHVrM0dsQXJFLXoxLVY4Q0JXeS1UTFBjaC1tN1o2dmU1RUdVTWRmV3hKVTdKOVR5MFRqaDNud2p1SHFyOFE1V2p2cWtxREpRd01mZWdfN0plU0pfVFpLX1dWYW9oblpoRFlkM1FhaERfZUVSc3RmMWJPM2xvbFhERDVsdFdfR3BwSVV3RjB5UzF3ZDJHNlFwTDh2MG8z",
     "https://investinglive.com/news/eurozone-unemployment-rate-rises-to-6-6-in-october-amid-gradual-labour-market-cooling/",
-    "https://www.investing.com/news/stock-market-news/jpmorgan-cuts-mtu-aero-engines-rating-shares-fall-93CH-5060942"
+    "https://www.investing.com/news/stock-market-news/jpmorgan-cuts-mtu-aero-engines-rating-shares-fall-93CH-5060942",
+    "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1773,7 +1774,8 @@
     "switzerland november cpi +1.4% vs +1.4% y/y expected": "Suisse : IPC de novembre +1,4 % contre +1,4 % en glissement annuel, conformément aux prévisions",
     "euro zone inflation eases but december rate hike still likely - reuters": "L'inflation dans la zone euro ralentit, mais une hausse des taux reste probable en décembre - Reuters",
     "eurozone unemployment rate rises to 6.6% in october amid gradual labour market cooling": "Le taux de chômage dans la zone euro atteint 6,6 % en octobre, dans un contexte de ralentissement progressif du marché du travail",
-    "jpmorgan cuts mtu aero engines rating, shares fall": "JPMorgan abaisse la note de MTU Aero Engines ; le cours de l'action chute"
+    "jpmorgan cuts mtu aero engines rating, shares fall": "JPMorgan abaisse la note de MTU Aero Engines ; le cours de l'action chute",
+    "nvidia shares fall premarket as lawmakers accuse huang of \"willful blindness\"": "Le cours de l'action Nvidia recule avant l'ouverture de la Bourse, les législateurs accusant Huang d'« aveuglement volontaire »"
   },
   "seen_titles": {
     "ae4eadd35ecdc4aec894e3e9c918e1dd37278619ce5377902590dcfd8d1dd473": "2026-12-01T12:25:33.303975Z",
@@ -1791,7 +1793,8 @@
     "cd9c1794b466a9cd2b512a383396efaf3477f9a198000d7f902a06c439511ea3": "2026-12-02T08:10:42.886114Z",
     "26fea2378d5e8f8883cf04c64035b715d1cf08eaca093e4719ec198fc90e2139": "2026-12-02T10:20:43.834191Z",
     "7fc4b52648cbea0aaf2b370db25292a8998e7c934afe68fdbe90e9746aec85b9": "2026-12-02T11:05:34.794698Z",
-    "229953b20f5cec7d3611db26b4cc4dd5c592a7561620b35a1f486030dfe1c458": "2026-12-02T11:10:45.223469Z"
+    "229953b20f5cec7d3611db26b4cc4dd5c592a7561620b35a1f486030dfe1c458": "2026-12-02T11:10:45.223469Z",
+    "883c0206f8a6da0e47cbcf567b6bc9cf2e2c7e83ab6f6063bf179c30f3e575cf": "2026-12-02T11:50:48.111243Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-01|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
