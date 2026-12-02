@@ -680,7 +680,8 @@
       ],
       "reserved_at": "2026-12-02T10:00:20.489Z",
       "scheduled_at": "2026-12-02T10:00:00.000Z",
-      "status": "send_pending"
+      "status": "completed",
+      "telegram_accepted_at": "2026-12-02T10:00:23.124Z"
     }
   }
 }
