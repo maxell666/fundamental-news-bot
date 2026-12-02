@@ -934,7 +934,9 @@
     "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw",
     "https://www.investing.com/news/economy-news/iran-attacks-expose-limits-of-us-control-over-strait-of-hormuz-nyt-reports-5062484",
-    "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
+    "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+    "https://www.investing.com/news/earnings/salesforce-inc-earnings-beat-by-069-revenue-topped-estimates-5062555",
+    "https://www.investing.com/news/earnings/salesforce-shares-drop-as-q4-outlook-misses-estimates-q3-beats-5062517"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1797,7 +1799,9 @@
     "dollar edges up on fed hike expectations, yen breach of 161 puts intervention in focus": "Le dollar progresse légèrement sur fond d'anticipations d'une hausse des taux de la Fed ; le franchissement de la barre des 161 par le yen met l'intervention au centre de l'attention",
     "nasdaq falls as ai recovery pauses; healthcare supports broader market - reuters": "Le Nasdaq recule alors que la reprise du secteur de l'IA marque une pause ; le secteur de la santé soutient l'ensemble du marché - Reuters",
     "iran attacks expose limits of u.s. control over strait of hormuz, nyt reports": "Les attaques iraniennes mettent en évidence les limites du contrôle américain sur le détroit d'Ormuz, selon le New York Times",
-    "salesforce stock sinks 10% on weak earnings and revenue forecast": "L'action Salesforce plonge de 10 % en raison de résultats décevants et de prévisions de chiffre d'affaires en baisse"
+    "salesforce stock sinks 10% on weak earnings and revenue forecast": "L'action Salesforce plonge de 10 % en raison de résultats décevants et de prévisions de chiffre d'affaires en baisse",
+    "salesforce inc earnings beat by $0.69, revenue topped estimates": "Les résultats de Salesforce Inc ont dépassé les prévisions de 0,69 dollar, et son chiffre d'affaires a dépassé les estimations",
+    "salesforce shares drop as q4 outlook misses estimates, q3 beats": "Le cours de l'action Salesforce recule alors que les prévisions pour le quatrième trimestre sont inférieures aux estimations, tandis que les résultats du troisième trimestre ont dépassé les attentes"
   },
   "seen_titles": {
     "e21bfa464d45cd11249fc6c3faf09542051bf04d8a499345f996ae0931ae8a1c": "2026-12-01T22:30:54.968514Z",
@@ -1817,7 +1821,9 @@
     "7abe5720a7f23b5d89f04ade5f9c3b63df0402acc7c5902b7b38b87c346282a5": "2026-12-02T16:30:56.471468Z",
     "fcf4cc7196a6170d6de9413a002520b342fb69e48f2a1241c998c11a9a84692c": "2026-12-02T17:35:31.815631Z",
     "3eb736c1f3fa2077a3fa5095b36f15f0f64c46feb3e3dd56fa3fbf1d784087e4": "2026-12-02T21:10:47.602198Z",
-    "c60cefe41098cd8e7a6e2d3a1176e97dff0169453415684c2b32412d7e10025a": "2026-12-02T21:15:44.763500Z"
+    "c60cefe41098cd8e7a6e2d3a1176e97dff0169453415684c2b32412d7e10025a": "2026-12-02T21:15:44.763500Z",
+    "2553f0d7c52b979967b65b4b4dcbcf854ffc0222c45506245f9485d257c92920": "2026-12-02T21:30:56.358165Z",
+    "951ab7cd48367ecc56d14f23bae90ba5e47adfb9ca51c6e43decd54709961226": "2026-12-02T21:30:57.558795Z"
   },
   "seen_events": {
     "inflation:switzerland:headline|3a372cbba4ad5211b7d7ec5470a2151d46e2a83de07d615a28620f4cc1bbdc8b": {
