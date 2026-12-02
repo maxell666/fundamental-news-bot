@@ -694,8 +694,9 @@
           "title": "ADP Non-Farm Employment Change"
         }
       ],
+      "reserved_at": "2026-12-02T13:15:00.073Z",
       "scheduled_at": "2026-12-02T13:15:00.000Z",
-      "status": "armed"
+      "status": "send_pending"
     }
   }
 }
