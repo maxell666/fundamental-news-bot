@@ -682,6 +682,20 @@
       "scheduled_at": "2026-12-02T10:00:00.000Z",
       "status": "completed",
       "telegram_accepted_at": "2026-12-02T10:00:23.124Z"
+    },
+    "2026-12-02T13:15:00.000Z": {
+      "forecast_at": "2026-12-02T13:05:43.080Z",
+      "items": [
+        {
+          "currency": "USD",
+          "forecast": "80K",
+          "id": 150613,
+          "previous": "86K",
+          "title": "ADP Non-Farm Employment Change"
+        }
+      ],
+      "scheduled_at": "2026-12-02T13:15:00.000Z",
+      "status": "armed"
     }
   }
 }
