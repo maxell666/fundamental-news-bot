@@ -1786,26 +1786,6 @@
     "cd9c1794b466a9cd2b512a383396efaf3477f9a198000d7f902a06c439511ea3": "2026-12-02T08:10:42.886114Z"
   },
   "seen_events": {
-    "inflation:eurozone:core|fde1126475e20f6d9a3a2a357b2a96fd56768293bb289899d178a80edb57cd84": {
-      "base": "inflation:eurozone:core",
-      "value": {
-        "rate": "2.4",
-        "frequency": "yoy",
-        "phase": "flash"
-      },
-      "sent_at": "2026-12-01T10:00:44.172Z",
-      "source": "confirmed_structured_result"
-    },
-    "inflation:eurozone:headline|efd942ba41d128bdf73e3ed207dae7df1a33d7817b421d03bb37250c767769dd": {
-      "base": "inflation:eurozone:headline",
-      "value": {
-        "rate": "3.7",
-        "frequency": "yoy",
-        "phase": "flash"
-      },
-      "sent_at": "2026-12-01T10:00:44.172Z",
-      "source": "confirmed_structured_result"
-    },
     "inflation:eurozone:headline|fcaab7d55841e0ce17fcaf6f89fef3247ba9a0193e499eca7f543628bddf02f7": {
       "sent_at": "2026-12-01T10:15:43.103491Z",
       "value": {
