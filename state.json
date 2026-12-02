@@ -928,7 +928,10 @@
     "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-logs-strong-start-to-december-5060130",
     "https://www.investing.com/news/economy-news/nasdaq-futures-slip-as-ai-rebound-loses-momentum-5060952",
     "https://www.investing.com/news/commodities-news/sofr-options-bets-on-fed-cuts-signal-a-hedge-not-a-rate-forecast-93CH-5061847",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv"
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUpGckFlcUVGZFhCUG9qSGRWX0JNZUZkcGZXN0NyeDRHbWpiNXkxTEJ2LW5zVXpFS1JDWmthU1VaS0wzVTY0bWEwcVBmMTZPQ3RIYXRVQmVDYmpRNEEyeEFKMWgySzNUWVFPa3RJUHJpWW1NSFJ0S1h0ckpFcDhVam00QUJnckRYek1POWhSOU1MSXNSV0dLaXBHTUg5UmtyRFdNY1NPVDN5UHRCa1lyd0xUR19CLUhEM3Vv",
+    "https://www.investing.com/news/economy-news/ecbs-lane-says-euro-zone-inflation-expectations-remain-anchored-93CH-5062111",
+    "https://www.investing.com/news/economy-news/ecbs-lane-sees-no-sign-of-unmoored-inflation-expectations-5062098",
+    "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-yen-faces-rising-intervention-risk-5060214"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1785,7 +1788,10 @@
     "nasdaq futures fall as nvidia retreats after huang appears before lawmakers": "Les contrats à terme sur le Nasdaq reculent alors que Nvidia cède du terrain après la comparution de Huang devant les législateurs",
     "nasdaq futures fall as ai rebound loses steam": "Les contrats à terme sur le Nasdaq reculent alors que le rebond du secteur de l'IA s'essouffle",
     "sofr options bets on fed cuts signal a hedge, not a rate forecast": "Les paris sur les options SOFR concernant les baisses de taux de la Fed indiquent une couverture, et non une prévision de taux",
-    "tesla's november china-made ev sales fall 1.1% year on year - reuters": "Les ventes de véhicules électriques Tesla fabriqués en Chine ont reculé de 1,1 % en glissement annuel en novembre - Reuters"
+    "tesla's november china-made ev sales fall 1.1% year on year - reuters": "Les ventes de véhicules électriques Tesla fabriqués en Chine ont reculé de 1,1 % en glissement annuel en novembre - Reuters",
+    "ecb’s lane says euro zone inflation expectations remain anchored": "M. Lane, de la BCE, affirme que les anticipations d'inflation dans la zone euro restent bien ancrées",
+    "ecb’s lane sees no sign of unmoored inflation expectations": "M. Lane, de la BCE, ne voit aucun signe d'anticipations d'inflation hors de contrôle",
+    "dollar edges up on fed hike expectations, yen breach of 161 puts intervention in focus": "Le dollar progresse légèrement sur fond d'anticipations d'une hausse des taux de la Fed ; le franchissement de la barre des 161 par le yen met l'intervention au centre de l'attention"
   },
   "seen_titles": {
     "9d48fe52013493943841f5a7166506b9f97edf6a94f33af0f056b47eaabab968": "2026-12-01T16:35:45.760578Z",
@@ -1802,7 +1808,10 @@
     "2e5406c4b7ba590ed1e63c1c04d16b4daf61fd67f5042c591bb8d23150f1cd41": "2026-12-02T12:50:42.943611Z",
     "9c46a970a48119776c2d0a0382fc5c02a7d38e51830bac7585f408473f17460f": "2026-12-02T13:10:46.161455Z",
     "3a5103839ad028cd2482657504d69b549880baa771a37668022b683d3a9da5ba": "2026-12-02T14:50:44.531370Z",
-    "ff00ce2a6dc707f7ae0d8659cf92f6e32c3e293732167cb167dd9d00e39a44f4": "2026-12-02T16:25:36.019136Z"
+    "ff00ce2a6dc707f7ae0d8659cf92f6e32c3e293732167cb167dd9d00e39a44f4": "2026-12-02T16:25:36.019136Z",
+    "687e1164cc5402c752eb08fae78103276569c67745306e78b1fc0be963c94a00": "2026-12-02T16:30:54.445379Z",
+    "5d573da2da9e9c32f4dd8636d8826fd3ebcfae663fdbcf21d336d9d0f762647e": "2026-12-02T16:30:55.360576Z",
+    "7abe5720a7f23b5d89f04ade5f9c3b63df0402acc7c5902b7b38b87c346282a5": "2026-12-02T16:30:56.471468Z"
   },
   "seen_events": {
     "inflation:switzerland:headline|3a372cbba4ad5211b7d7ec5470a2151d46e2a83de07d615a28620f4cc1bbdc8b": {
