@@ -944,7 +944,8 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ",
     "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/",
     "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5064006",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA",
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1816,7 +1817,8 @@
     "huang to make public testimony; salesforce shares slide - what’s moving markets": "Huang va témoigner publiquement ; les actions de Salesforce chutent : ce qui fait bouger les marchés",
     "dollar rallies on us growth, interest rate bets - reuters": "Le dollar se raffermit grâce à la croissance américaine et aux anticipations de hausse des taux d'intérêt - Reuters",
     "eurozone october ppi +1.7% vs +1.5% m/m expected": "IPP de la zone euro en octobre : +1,7 % contre +1,5 % prévu en glissement mensuel",
-    "fed to raise interest rates this month and again early next year - reuters": "La Fed devrait relever ses taux d'intérêt ce mois-ci, puis à nouveau au début de l'année prochaine - Reuters"
+    "fed to raise interest rates this month and again early next year - reuters": "La Fed devrait relever ses taux d'intérêt ce mois-ci, puis à nouveau au début de l'année prochaine - Reuters",
+    "wall street opens lower as crypto rout bleeds into equities": "Wall Street ouvre en baisse alors que la chute des cryptomonnaies se répercute sur les actions"
   },
   "seen_titles": {
     "3a5103839ad028cd2482657504d69b549880baa771a37668022b683d3a9da5ba": "2026-12-02T14:50:44.531370Z",
@@ -1836,7 +1838,8 @@
     "dd5c62062da366a469cb9408ffc26dc4631f97f792f0c514b00728e7e62f23ff": "2026-12-03T10:01:03.662140Z",
     "fe5acedf24dce81343fd60feb8753a2454d744f17947ba98c4c1f91ededbd886": "2026-12-03T10:05:33.263810Z",
     "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-03T11:55:33.991210Z",
-    "a1f04fab67923dafec688c6c7e095ba3fce3a9a2aa2c483f521dee5379bee402": "2026-12-03T12:35:37.477725Z"
+    "a1f04fab67923dafec688c6c7e095ba3fce3a9a2aa2c483f521dee5379bee402": "2026-12-03T12:35:37.477725Z",
+    "73895d33eb1b0d542971875d260b54fccda3d7bb3409ddbdab5b6aacc89b70ec": "2026-12-03T14:50:43.585867Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-03|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
