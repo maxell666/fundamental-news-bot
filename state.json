@@ -945,7 +945,8 @@
     "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/",
     "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5064006",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA",
-    "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959"
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5062959",
+    "https://www.investing.com/news/economy-news/trump-says-usshould-lower-interest-rates-spoke-with-fed-chairwarsh-5065314"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1818,7 +1819,8 @@
     "dollar rallies on us growth, interest rate bets - reuters": "Le dollar se raffermit grâce à la croissance américaine et aux anticipations de hausse des taux d'intérêt - Reuters",
     "eurozone october ppi +1.7% vs +1.5% m/m expected": "IPP de la zone euro en octobre : +1,7 % contre +1,5 % prévu en glissement mensuel",
     "fed to raise interest rates this month and again early next year - reuters": "La Fed devrait relever ses taux d'intérêt ce mois-ci, puis à nouveau au début de l'année prochaine - Reuters",
-    "wall street opens lower as crypto rout bleeds into equities": "Wall Street ouvre en baisse alors que la chute des cryptomonnaies se répercute sur les actions"
+    "wall street opens lower as crypto rout bleeds into equities": "Wall Street ouvre en baisse alors que la chute des cryptomonnaies se répercute sur les actions",
+    "trump says us should lower interest rates, spoke with fed chair warsh": "Trump estime que les États-Unis devraient baisser leurs taux d'intérêt ; il s'est entretenu avec le président de la Fed, M. Warsh"
   },
   "seen_titles": {
     "3eb736c1f3fa2077a3fa5095b36f15f0f64c46feb3e3dd56fa3fbf1d784087e4": "2026-12-02T21:10:47.602198Z",
@@ -1833,7 +1835,8 @@
     "fe5acedf24dce81343fd60feb8753a2454d744f17947ba98c4c1f91ededbd886": "2026-12-03T10:05:33.263810Z",
     "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-03T11:55:33.991210Z",
     "a1f04fab67923dafec688c6c7e095ba3fce3a9a2aa2c483f521dee5379bee402": "2026-12-03T12:35:37.477725Z",
-    "73895d33eb1b0d542971875d260b54fccda3d7bb3409ddbdab5b6aacc89b70ec": "2026-12-03T14:50:43.585867Z"
+    "73895d33eb1b0d542971875d260b54fccda3d7bb3409ddbdab5b6aacc89b70ec": "2026-12-03T14:50:43.585867Z",
+    "6ab92f0515d257a91db617c9da476460b62363732dc33cec2637b7c9ea376b46": "2026-12-03T20:25:41.933804Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-03|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
@@ -1845,6 +1848,11 @@
       "sent_at": "2026-12-03T12:35:37.477743Z",
       "value": {},
       "base": "rates:fed:raise:2026-12-02"
+    },
+    "rates:fed:cut:2026-12-03|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-03T20:25:41.933821Z",
+      "value": {},
+      "base": "rates:fed:cut:2026-12-03"
     }
   }
 }
