@@ -1816,7 +1816,6 @@
     "eurozone october ppi +1.7% vs +1.5% m/m expected": "IPP de la zone euro en octobre : +1,7 % contre +1,5 % prévu en glissement mensuel"
   },
   "seen_titles": {
-    "26fea2378d5e8f8883cf04c64035b715d1cf08eaca093e4719ec198fc90e2139": "2026-12-02T10:20:43.834191Z",
     "7fc4b52648cbea0aaf2b370db25292a8998e7c934afe68fdbe90e9746aec85b9": "2026-12-02T11:05:34.794698Z",
     "229953b20f5cec7d3611db26b4cc4dd5c592a7561620b35a1f486030dfe1c458": "2026-12-02T11:10:45.223469Z",
     "883c0206f8a6da0e47cbcf567b6bc9cf2e2c7e83ab6f6063bf179c30f3e575cf": "2026-12-02T11:50:48.111243Z",
@@ -1841,13 +1840,6 @@
     "fe5acedf24dce81343fd60feb8753a2454d744f17947ba98c4c1f91ededbd886": "2026-12-03T10:05:33.263810Z"
   },
   "seen_events": {
-    "inflation:eurozone:headline|fcaab7d55841e0ce17fcaf6f89fef3247ba9a0193e499eca7f543628bddf02f7": {
-      "sent_at": "2026-12-02T10:20:43.834208Z",
-      "value": {
-        "period": "2026-12"
-      },
-      "base": "inflation:eurozone:headline"
-    },
     "rates:fed:raise:2026-12-02|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-02T12:30:57.706357Z",
       "value": {},
