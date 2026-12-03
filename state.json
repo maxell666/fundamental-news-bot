@@ -941,7 +941,8 @@
     "https://www.investing.com/news/stock-market-news/salesforce-shares-slide-on-weakerthanexpected-revenue-forecast-5062856",
     "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
     "https://www.investing.com/news/economy-news/huang-to-make-public-testimony-salesforce-shares-slide--whats-moving-markets-5063694",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ",
+    "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1811,7 +1812,8 @@
     "salesforce shares slide on weaker-than-expected revenue forecast": "Le cours de l'action Salesforce recule en raison de prévisions de chiffre d'affaires inférieures aux attentes",
     "dollar climbs as traders bet on us growth, interest rate hikes": "Le dollar s'apprécie alors que les opérateurs misent sur la croissance américaine et les hausses de taux d'intérêt",
     "huang to make public testimony; salesforce shares slide - what’s moving markets": "Huang va témoigner publiquement ; les actions de Salesforce chutent : ce qui fait bouger les marchés",
-    "dollar rallies on us growth, interest rate bets - reuters": "Le dollar se raffermit grâce à la croissance américaine et aux anticipations de hausse des taux d'intérêt - Reuters"
+    "dollar rallies on us growth, interest rate bets - reuters": "Le dollar se raffermit grâce à la croissance américaine et aux anticipations de hausse des taux d'intérêt - Reuters",
+    "eurozone october ppi +1.7% vs +1.5% m/m expected": "IPP de la zone euro en octobre : +1,7 % contre +1,5 % prévu en glissement mensuel"
   },
   "seen_titles": {
     "26fea2378d5e8f8883cf04c64035b715d1cf08eaca093e4719ec198fc90e2139": "2026-12-02T10:20:43.834191Z",
@@ -1835,7 +1837,8 @@
     "eb9ff6a9c98b17309f44d37a4e6a5d75e3a033163babef2cab58cef49ceaff2c": "2026-12-02T23:20:40.598281Z",
     "0ab72bfc8048f09cbbb659e7116112a97bd0ab3d63e4c393c775cb402ed5cbe1": "2026-12-03T01:01:19.517499Z",
     "5df400e8e80f4344626e631264ff69b3529b755818d860f391b8179e7d194f9c": "2026-12-03T09:20:40.828869Z",
-    "dd5c62062da366a469cb9408ffc26dc4631f97f792f0c514b00728e7e62f23ff": "2026-12-03T10:01:03.662140Z"
+    "dd5c62062da366a469cb9408ffc26dc4631f97f792f0c514b00728e7e62f23ff": "2026-12-03T10:01:03.662140Z",
+    "fe5acedf24dce81343fd60feb8753a2454d744f17947ba98c4c1f91ededbd886": "2026-12-03T10:05:33.263810Z"
   },
   "seen_events": {
     "inflation:eurozone:headline|fcaab7d55841e0ce17fcaf6f89fef3247ba9a0193e499eca7f543628bddf02f7": {
