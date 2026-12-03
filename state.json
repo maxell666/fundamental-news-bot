@@ -942,7 +942,8 @@
     "https://www.investing.com/news/economy-news/dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes-5062977",
     "https://www.investing.com/news/economy-news/huang-to-make-public-testimony-salesforce-shares-slide--whats-moving-markets-5063694",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ",
-    "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/"
+    "https://investinglive.com/news/eurozone-october-ppi-1-7-vs-1-5-m-m-expected/",
+    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5064006"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1816,7 +1817,6 @@
     "eurozone october ppi +1.7% vs +1.5% m/m expected": "IPP de la zone euro en octobre : +1,7 % contre +1,5 % prévu en glissement mensuel"
   },
   "seen_titles": {
-    "883c0206f8a6da0e47cbcf567b6bc9cf2e2c7e83ab6f6063bf179c30f3e575cf": "2026-12-02T11:50:48.111243Z",
     "37ba200b8e53b11e5c1ffc917ba7447e105f322d744b7c7d39fbb68e36515c34": "2026-12-02T12:30:57.706337Z",
     "2e5406c4b7ba590ed1e63c1c04d16b4daf61fd67f5042c591bb8d23150f1cd41": "2026-12-02T12:50:42.943611Z",
     "9c46a970a48119776c2d0a0382fc5c02a7d38e51830bac7585f408473f17460f": "2026-12-02T13:10:46.161455Z",
@@ -1835,13 +1835,19 @@
     "0ab72bfc8048f09cbbb659e7116112a97bd0ab3d63e4c393c775cb402ed5cbe1": "2026-12-03T01:01:19.517499Z",
     "5df400e8e80f4344626e631264ff69b3529b755818d860f391b8179e7d194f9c": "2026-12-03T09:20:40.828869Z",
     "dd5c62062da366a469cb9408ffc26dc4631f97f792f0c514b00728e7e62f23ff": "2026-12-03T10:01:03.662140Z",
-    "fe5acedf24dce81343fd60feb8753a2454d744f17947ba98c4c1f91ededbd886": "2026-12-03T10:05:33.263810Z"
+    "fe5acedf24dce81343fd60feb8753a2454d744f17947ba98c4c1f91ededbd886": "2026-12-03T10:05:33.263810Z",
+    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-03T11:55:33.991210Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-02|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-02T12:30:57.706357Z",
       "value": {},
       "base": "rates:fed:raise:2026-12-02"
+    },
+    "rates:fed:raise:2026-12-03|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-03T11:55:33.991225Z",
+      "value": {},
+      "base": "rates:fed:raise:2026-12-03"
     }
   }
 }
