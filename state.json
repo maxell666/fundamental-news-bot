@@ -1847,7 +1847,6 @@
     "wall street sinks as nvidia fuels fresh ai jitters - reuters": "Wall Street plonge alors que Nvidia ravive les craintes liées à l'IA - Reuters"
   },
   "seen_titles": {
-    "6ab92f0515d257a91db617c9da476460b62363732dc33cec2637b7c9ea376b46": "2026-12-03T20:25:41.933804Z",
     "eb9ff6a9c98b17309f44d37a4e6a5d75e3a033163babef2cab58cef49ceaff2c": "2026-12-03T23:20:43.850139Z",
     "975b4347c0d3caeee438645edc9ec50b5bcfb3b04069b53e3dc2d2487cf1c45b": "2026-12-04T10:01:10.976458Z",
     "7c3d9c8eaa4d8f84027b9f96f15372e05d022adaf8d5a8f244391dc059527aa9": "2026-12-04T11:20:45.803455Z",
@@ -1862,11 +1861,6 @@
     "b251bbbad19775b528580f2ebfb64f07d6cb609164082a57aa438beb0ce74c94": "2026-12-04T20:15:38.994972Z"
   },
   "seen_events": {
-    "rates:fed:cut:2026-12-03|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-03T20:25:41.933821Z",
-      "value": {},
-      "base": "rates:fed:cut:2026-12-03"
-    },
     "rates:ecb:raise:2026-12-04|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-04T15:05:34.041634Z",
       "value": {},
