@@ -950,7 +950,8 @@
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWk1Qi1ybDlaQURqRWYtbTI2NWdyNGRtN09hUGtoTjVjckExR0d4VklGc0hIbEZLMTFVbTdUREptS2NNLWNZUUhJVFZLaEtzOXY5SE9jQUdZU1c0MGg2Ymk4TndpWFR5NjRKS2E0UWZ6M25ZbDJ2RHNlWkdrZ2M2Y19EZW5mbnBSQ0dGTkZrVENCM0FwUkFUdHAxMjUzQXFRUEZaTlQzRkVRUQ",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957",
     "https://www.investing.com/news/economy-news/oecd-sees-uk-inflation-staying-higher-for-longer-on-energy-price-shock-5066879",
-    "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+    "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
+    "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1828,7 +1829,8 @@
     "salesforce shares slide on weaker-than-expected revenue forecast - reuters": "Le cours de l'action Salesforce recule après la publication de prévisions de chiffre d'affaires inférieures aux attentes - Reuters",
     "nasdaq futures slide 2.1% as openai report sparks fresh doubts over ai returns": "Les contrats à terme sur le Nasdaq reculent de 2,1 % alors qu'un rapport d'OpenAI suscite de nouveaux doutes quant à la rentabilité de l'IA",
     "oecd sees uk inflation staying higher for longer on energy price shock": "L'OCDE prévoit que l'inflation au Royaume-Uni restera plus élevée plus longtemps en raison du choc des prix de l'énergie",
-    "nasdaq futures slide as openai report rekindles ai concerns": "Les contrats à terme sur le Nasdaq reculent alors qu'un rapport d'OpenAI ravive les inquiétudes concernant l'IA"
+    "nasdaq futures slide as openai report rekindles ai concerns": "Les contrats à terme sur le Nasdaq reculent alors qu'un rapport d'OpenAI ravive les inquiétudes concernant l'IA",
+    "u.s. payrolls unexpectedly fell by 6,000 in november; unemployment rate at 4%": "Le nombre d'emplois aux États-Unis a reculé de manière inattendue de 6 000 en novembre ; le taux de chômage s'établit à 4 %"
   },
   "seen_titles": {
     "73895d33eb1b0d542971875d260b54fccda3d7bb3409ddbdab5b6aacc89b70ec": "2026-12-03T14:50:43.585867Z",
@@ -1836,7 +1838,8 @@
     "eb9ff6a9c98b17309f44d37a4e6a5d75e3a033163babef2cab58cef49ceaff2c": "2026-12-03T23:20:43.850139Z",
     "975b4347c0d3caeee438645edc9ec50b5bcfb3b04069b53e3dc2d2487cf1c45b": "2026-12-04T10:01:10.976458Z",
     "7c3d9c8eaa4d8f84027b9f96f15372e05d022adaf8d5a8f244391dc059527aa9": "2026-12-04T11:20:45.803455Z",
-    "0e2d7fe9fd76d4a1cc73f2f5dd89377aac127412063868673952518c4d777767": "2026-12-04T12:50:42.471513Z"
+    "0e2d7fe9fd76d4a1cc73f2f5dd89377aac127412063868673952518c4d777767": "2026-12-04T12:50:42.471513Z",
+    "a5b41f686bead2bcb72e138ce5a838397b16096f7d48d02f62792b0c3bd72824": "2026-12-04T13:35:34.108224Z"
   },
   "seen_events": {
     "rates:fed:cut:2026-12-03|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
