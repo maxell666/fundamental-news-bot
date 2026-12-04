@@ -958,7 +958,8 @@
     "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
     "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502",
     "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw",
+    "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1844,7 +1845,8 @@
     "nvidia shares plummet and us markets slide on ongoing ai concerns": "Le cours de l'action Nvidia s'effondre et les marchés américains reculent en raison des inquiétudes persistantes liées à l'IA",
     "nvidia shares slide as semafor reports company expected to delay 10-q filing": "Les actions de Nvidia chutent après que Semafor a annoncé que la société devrait reporter le dépôt de son rapport 10-Q",
     "10-year treasury yield slides after unexpected november decline in jobs": "Le rendement des bons du Trésor à 10 ans recule après une baisse inattendue de l'emploi en novembre",
-    "wall street sinks as nvidia fuels fresh ai jitters - reuters": "Wall Street plonge alors que Nvidia ravive les craintes liées à l'IA - Reuters"
+    "wall street sinks as nvidia fuels fresh ai jitters - reuters": "Wall Street plonge alors que Nvidia ravive les craintes liées à l'IA - Reuters",
+    "nvidia says quarterly earnings filing will be delayed": "Nvidia annonce que la publication de ses résultats trimestriels sera reportée"
   },
   "seen_titles": {
     "eb9ff6a9c98b17309f44d37a4e6a5d75e3a033163babef2cab58cef49ceaff2c": "2026-12-03T23:20:43.850139Z",
@@ -1858,7 +1860,8 @@
     "d92c83af5b1ad9a3a4123da2bf7c3f3212fe13c05ade3a19cdd7dd6f62a77e84": "2026-12-04T17:05:35.545760Z",
     "d433fa01c6ce555e9898d8d7a61b1ebee2f886931c9e4abf8d5113890633f1b8": "2026-12-04T19:31:01.313357Z",
     "b4b82ee95797b06b68595474786d21847ef3614b7223c855203872f5fd2968c4": "2026-12-04T20:01:02.681093Z",
-    "b251bbbad19775b528580f2ebfb64f07d6cb609164082a57aa438beb0ce74c94": "2026-12-04T20:15:38.994972Z"
+    "b251bbbad19775b528580f2ebfb64f07d6cb609164082a57aa438beb0ce74c94": "2026-12-04T20:15:38.994972Z",
+    "9ae5c313a1cbc576315ae6bb8b2303c7faf96741784595f9272428aa6591e204": "2026-12-04T21:55:37.382914Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-04|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
