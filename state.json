@@ -952,7 +952,8 @@
     "https://www.investing.com/news/economy-news/oecd-sees-uk-inflation-staying-higher-for-longer-on-energy-price-shock-5066879",
     "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
     "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-    "https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429"
+    "https://www.investing.com/news/economy-news/us-economy-unexpectedly-shed-jobs-in-november-unemployment-rate-falls-to-40-5067429",
+    "https://www.investing.com/news/economy-news/ecb-may-need-to-raise-rates-into-restrictive-territory-nagel-says-5067616"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1832,7 +1833,8 @@
     "oecd sees uk inflation staying higher for longer on energy price shock": "L'OCDE prévoit que l'inflation au Royaume-Uni restera plus élevée plus longtemps en raison du choc des prix de l'énergie",
     "nasdaq futures slide as openai report rekindles ai concerns": "Les contrats à terme sur le Nasdaq reculent alors qu'un rapport d'OpenAI ravive les inquiétudes concernant l'IA",
     "u.s. payrolls unexpectedly fell by 6,000 in november; unemployment rate at 4%": "Le nombre d'emplois aux États-Unis a reculé de manière inattendue de 6 000 en novembre ; le taux de chômage s'établit à 4 %",
-    "us economy unexpectedly shed jobs in november; unemployment rate falls to 4.0%": "Contre toute attente, l'économie américaine a enregistré une baisse de l'emploi en novembre ; le taux de chômage recule à 4,0 %"
+    "us economy unexpectedly shed jobs in november; unemployment rate falls to 4.0%": "Contre toute attente, l'économie américaine a enregistré une baisse de l'emploi en novembre ; le taux de chômage recule à 4,0 %",
+    "ecb may need to raise rates into restrictive territory, nagel says": "Selon M. Nagel, la BCE pourrait devoir relever ses taux jusqu'à un niveau restrictif"
   },
   "seen_titles": {
     "6ab92f0515d257a91db617c9da476460b62363732dc33cec2637b7c9ea376b46": "2026-12-03T20:25:41.933804Z",
@@ -1841,13 +1843,19 @@
     "7c3d9c8eaa4d8f84027b9f96f15372e05d022adaf8d5a8f244391dc059527aa9": "2026-12-04T11:20:45.803455Z",
     "0e2d7fe9fd76d4a1cc73f2f5dd89377aac127412063868673952518c4d777767": "2026-12-04T12:50:42.471513Z",
     "a5b41f686bead2bcb72e138ce5a838397b16096f7d48d02f62792b0c3bd72824": "2026-12-04T13:35:34.108224Z",
-    "82781698a0be457f753fe2ccd4247fb2185f9e103527b1c57c0abff07cc6d768": "2026-12-04T13:50:41.937510Z"
+    "82781698a0be457f753fe2ccd4247fb2185f9e103527b1c57c0abff07cc6d768": "2026-12-04T13:50:41.937510Z",
+    "4101e5d5cd37da61d1b8fdc0b556554d437b25a355aba31f97e22f1ffacdeea7": "2026-12-04T15:05:34.041617Z"
   },
   "seen_events": {
     "rates:fed:cut:2026-12-03|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-03T20:25:41.933821Z",
       "value": {},
       "base": "rates:fed:cut:2026-12-03"
+    },
+    "rates:ecb:raise:2026-12-04|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-04T15:05:34.041634Z",
+      "value": {},
+      "base": "rates:ecb:raise:2026-12-04"
     }
   }
 }
