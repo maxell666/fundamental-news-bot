@@ -1829,7 +1829,6 @@
     "oecd sees uk inflation staying higher for longer on energy price shock": "L'OCDE prévoit que l'inflation au Royaume-Uni restera plus élevée plus longtemps en raison du choc des prix de l'énergie"
   },
   "seen_titles": {
-    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-03T11:55:33.991210Z",
     "a1f04fab67923dafec688c6c7e095ba3fce3a9a2aa2c483f521dee5379bee402": "2026-12-03T12:35:37.477725Z",
     "73895d33eb1b0d542971875d260b54fccda3d7bb3409ddbdab5b6aacc89b70ec": "2026-12-03T14:50:43.585867Z",
     "6ab92f0515d257a91db617c9da476460b62363732dc33cec2637b7c9ea376b46": "2026-12-03T20:25:41.933804Z",
@@ -1838,11 +1837,6 @@
     "7c3d9c8eaa4d8f84027b9f96f15372e05d022adaf8d5a8f244391dc059527aa9": "2026-12-04T11:20:45.803455Z"
   },
   "seen_events": {
-    "rates:fed:raise:2026-12-03|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-03T11:55:33.991225Z",
-      "value": {},
-      "base": "rates:fed:raise:2026-12-03"
-    },
     "rates:fed:raise:2026-12-02|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-03T12:35:37.477743Z",
       "value": {},
