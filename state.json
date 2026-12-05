@@ -1849,7 +1849,6 @@
     "nvidia says quarterly earnings filing will be delayed": "Nvidia annonce que la publication de ses résultats trimestriels sera reportée"
   },
   "seen_titles": {
-    "4101e5d5cd37da61d1b8fdc0b556554d437b25a355aba31f97e22f1ffacdeea7": "2026-12-04T15:05:34.041617Z",
     "da663e270f7fc573048e031099ebacf5c53e77ac995a6eafff67c0fcd3783f12": "2026-12-04T15:25:35.500432Z",
     "d92c83af5b1ad9a3a4123da2bf7c3f3212fe13c05ade3a19cdd7dd6f62a77e84": "2026-12-04T17:05:35.545760Z",
     "d433fa01c6ce555e9898d8d7a61b1ebee2f886931c9e4abf8d5113890633f1b8": "2026-12-04T19:31:01.313357Z",
@@ -1857,11 +1856,5 @@
     "b251bbbad19775b528580f2ebfb64f07d6cb609164082a57aa438beb0ce74c94": "2026-12-04T20:15:38.994972Z",
     "9ae5c313a1cbc576315ae6bb8b2303c7faf96741784595f9272428aa6591e204": "2026-12-04T21:55:37.382914Z"
   },
-  "seen_events": {
-    "rates:ecb:raise:2026-12-04|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-04T15:05:34.041634Z",
-      "value": {},
-      "base": "rates:ecb:raise:2026-12-04"
-    }
-  }
+  "seen_events": {}
 }
