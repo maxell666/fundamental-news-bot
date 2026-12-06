@@ -960,7 +960,8 @@
     "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw",
     "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-    "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732"
+    "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+    "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1848,10 +1849,18 @@
     "10-year treasury yield slides after unexpected november decline in jobs": "Le rendement des bons du Trésor à 10 ans recule après une baisse inattendue de l'emploi en novembre",
     "wall street sinks as nvidia fuels fresh ai jitters - reuters": "Wall Street plonge alors que Nvidia ravive les craintes liées à l'IA - Reuters",
     "nvidia says quarterly earnings filing will be delayed": "Nvidia annonce que la publication de ses résultats trimestriels sera reportée",
-    "ecb’s moulin says december rate hike ’probably necessary’": "M. Moulin, de la BCE, estime qu'une hausse des taux en décembre est « probablement nécessaire »"
+    "ecb’s moulin says december rate hike ’probably necessary’": "M. Moulin, de la BCE, estime qu'une hausse des taux en décembre est « probablement nécessaire »",
+    "ecb will likely need to hike rates at upcoming meeting, says moulin": "« La BCE devra probablement relever ses taux lors de sa prochaine réunion », estime M. Moulin"
   },
   "seen_titles": {
-    "6070420fba40a49ad181ce57f86fe2cb0a7926911ff4679af4b4afb3956b54f8": "2026-12-06T20:05:33.675583Z"
+    "6070420fba40a49ad181ce57f86fe2cb0a7926911ff4679af4b4afb3956b54f8": "2026-12-06T20:05:33.675583Z",
+    "fc58cec714ad210cc940580253e82961fceb52d7a00c39c9f83c9d46c37315dc": "2026-12-06T22:30:55.271416Z"
   },
-  "seen_events": {}
+  "seen_events": {
+    "rates:ecb:raise:2026-12-06|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-06T22:30:55.271433Z",
+      "value": {},
+      "base": "rates:ecb:raise:2026-12-06"
+    }
+  }
 }
