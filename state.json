@@ -961,7 +961,8 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFVHUFdSNmhZQVNvd1lJYjhxTGFnbVFLMmtNNWpyUjlkeEpzd2xkMjFRZERaaEs1LU44WjByYjM2cW1Ncm5WSDBSQllOZWNhbUpDRV9NcndqMHlIQmJyamQweWpCVmVkZmtWeFItemVLWmtjT1BtaDFTaERWT28yX1BuYUR5NU4tR09DbGQ1X05OelAzVXR2dkhKV0IxdEEwS3dJNEdLaw",
     "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
     "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
-    "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763"
+    "https://www.investing.com/news/economy-news/ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-saysmoulin-5069763",
+    "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1850,11 +1851,13 @@
     "wall street sinks as nvidia fuels fresh ai jitters - reuters": "Wall Street plonge alors que Nvidia ravive les craintes liées à l'IA - Reuters",
     "nvidia says quarterly earnings filing will be delayed": "Nvidia annonce que la publication de ses résultats trimestriels sera reportée",
     "ecb’s moulin says december rate hike ’probably necessary’": "M. Moulin, de la BCE, estime qu'une hausse des taux en décembre est « probablement nécessaire »",
-    "ecb will likely need to hike rates at upcoming meeting, says moulin": "« La BCE devra probablement relever ses taux lors de sa prochaine réunion », estime M. Moulin"
+    "ecb will likely need to hike rates at upcoming meeting, says moulin": "« La BCE devra probablement relever ses taux lors de sa prochaine réunion », estime M. Moulin",
+    "ecb hike probably necessary in december with inflation at 3.7%, says moulin": "« Une hausse des taux de la BCE sera probablement nécessaire en décembre, l'inflation s'établissant à 3,7 % », estime M. Moulin"
   },
   "seen_titles": {
     "6070420fba40a49ad181ce57f86fe2cb0a7926911ff4679af4b4afb3956b54f8": "2026-12-06T20:05:33.675583Z",
-    "fc58cec714ad210cc940580253e82961fceb52d7a00c39c9f83c9d46c37315dc": "2026-12-06T22:30:55.271416Z"
+    "fc58cec714ad210cc940580253e82961fceb52d7a00c39c9f83c9d46c37315dc": "2026-12-06T22:30:55.271416Z",
+    "49f3bdddd23d76218e9fa13fc9fe3f2d4492c8f8594bcb393a7ccd4614779fbb": "2026-12-06T23:05:36.939807Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-06|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
