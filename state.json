@@ -969,7 +969,8 @@
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA",
     "https://www.investing.com/news/economy-news/next-ecb-boss-de-cos-sees-inflation-being-pulled-in-opposite-directions-5071176",
     "https://www.investing.com/news/stock-market-news/nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops-5071266",
-    "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+    "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo",
+    "https://investinglive.com/news/ny-fed-survey-one-year-inflation-expectations-slide-to-3-5-from-3-9/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1866,7 +1867,8 @@
     "stocks fall before nvidia earnings, fed meeting - reuters": "Les actions reculent avant la publication des résultats de Nvidia et la réunion de la Fed - Reuters",
     "next ecb boss de cos sees inflation being pulled in opposite directions": "Le futur président de la BCE, M. De Cos, estime que l'inflation est soumise à des forces contradictoires",
     "nasdaq falls 1% at open as ai jitters linger; tesla drops": "Le Nasdaq recule de 1 % à l'ouverture alors que les inquiétudes liées à l'IA persistent ; Tesla en baisse",
-    "nvidia shares fall further as huang's affair delays financial filing": "Les actions de Nvidia continuent de chuter alors que l'affaire Huang retarde la publication des résultats financiers"
+    "nvidia shares fall further as huang's affair delays financial filing": "Les actions de Nvidia continuent de chuter alors que l'affaire Huang retarde la publication des résultats financiers",
+    "ny fed survey: one-year inflation expectations slide to 3.5% from 3.9%": "Enquête de la Fed de New York : les anticipations d'inflation à un an reculent de 3,9 % à 3,5 %"
   },
   "seen_titles": {
     "6070420fba40a49ad181ce57f86fe2cb0a7926911ff4679af4b4afb3956b54f8": "2026-12-06T20:05:33.675583Z",
@@ -1878,7 +1880,8 @@
     "26048142fb9215194032ec8e59baab7e96c3fb8f0dee1a23f0f2c32ffa061791": "2026-12-07T13:25:33.531177Z",
     "9c92917a5ded3e4fd9fe62f1eee74b565a14352efcb5931cb2a636383a19c4cb": "2026-12-07T14:31:08.429390Z",
     "51e4c2ad0e1694dec51e58d2e5abd378c1cabfc715678d1268fe3f0373e1df28": "2026-12-07T14:50:46.276945Z",
-    "65dc8d3b9123c6447c5a87a481c9478326fab10fb387f14b6b28709057f47bd5": "2026-12-07T16:50:42.885197Z"
+    "65dc8d3b9123c6447c5a87a481c9478326fab10fb387f14b6b28709057f47bd5": "2026-12-07T16:50:42.885197Z",
+    "156a6a63c2ae379b9929cbc9014b88c3d6072f85844c1bd69243b4cb00a7f658": "2026-12-07T17:05:40.189776Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-06|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
