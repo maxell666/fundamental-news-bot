@@ -1879,7 +1879,6 @@
     "investinglive americas market news wrap: tesla shares sink after spacex merger falls apart": "investingLive : Tour d'horizon des marchés américains : l'action Tesla s'effondre après l'échec de la fusion avec SpaceX"
   },
   "seen_titles": {
-    "fc58cec714ad210cc940580253e82961fceb52d7a00c39c9f83c9d46c37315dc": "2026-12-06T22:30:55.271416Z",
     "49f3bdddd23d76218e9fa13fc9fe3f2d4492c8f8594bcb393a7ccd4614779fbb": "2026-12-06T23:05:36.939807Z",
     "73a359083bc873b8dead04504e612c964e43ca33d455798638ab49df95c06ddf": "2026-12-07T00:20:40.165630Z",
     "469bb83e6d3fdbb3b3c19d69d6fd0aa80cfeb53ddf39d1fdb8518f8b03b8caf3": "2026-12-07T10:15:40.820314Z",
@@ -1895,11 +1894,6 @@
     "dd5e957394b4d11a7ae18c1643cbede69cdc20d78f6491047b57c9327583530a": "2026-12-07T22:05:34.680747Z"
   },
   "seen_events": {
-    "rates:ecb:raise:2026-12-06|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-06T22:30:55.271433Z",
-      "value": {},
-      "base": "rates:ecb:raise:2026-12-06"
-    },
     "company:nvidia:reaction|1cc7eba2db8569b65a6b67fef10213221b06dc21f867e0cdf7feb95e13209c0f": {
       "sent_at": "2026-12-07T13:25:33.531187Z",
       "base": "company:nvidia:reaction",
