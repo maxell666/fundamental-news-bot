@@ -1885,7 +1885,6 @@
     "tesla stock falls after spacex merger cancellation triggers downgrade": "Le cours de l'action Tesla chute après l'annulation de la fusion avec SpaceX, qui a entraîné une révision à la baisse de la note"
   },
   "seen_titles": {
-    "26048142fb9215194032ec8e59baab7e96c3fb8f0dee1a23f0f2c32ffa061791": "2026-12-07T13:25:33.531177Z",
     "9c92917a5ded3e4fd9fe62f1eee74b565a14352efcb5931cb2a636383a19c4cb": "2026-12-07T14:31:08.429390Z",
     "51e4c2ad0e1694dec51e58d2e5abd378c1cabfc715678d1268fe3f0373e1df28": "2026-12-07T14:50:46.276945Z",
     "65dc8d3b9123c6447c5a87a481c9478326fab10fb387f14b6b28709057f47bd5": "2026-12-07T16:50:42.885197Z",
@@ -1898,14 +1897,5 @@
     "0f0721cc22b58f7f97de81703430062ba254c4ff08f0a498784293059d7b691c": "2026-12-08T10:40:44.587526Z",
     "dd17f2c58dfff630ee9b11d9bff3138fa453421f209d64a6c80c0658a1725bf1": "2026-12-08T12:01:06.444851Z"
   },
-  "seen_events": {
-    "company:nvidia:reaction|1cc7eba2db8569b65a6b67fef10213221b06dc21f867e0cdf7feb95e13209c0f": {
-      "sent_at": "2026-12-07T13:25:33.531187Z",
-      "base": "company:nvidia:reaction",
-      "value": {
-        "direction": "down",
-        "milestone": 0
-      }
-    }
-  }
+  "seen_events": {}
 }
