@@ -977,7 +977,8 @@
     "https://investinglive.com/news/investinglive-americas-market-news-wrap-tesla-shares-sink-after-spacex-merger-falls-apart/",
     "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
     "https://www.investing.com/news/stock-market-news/goldman-sachs-upgrades-ovhcloud-on-improving-execution-shares-rise-93CH-5072977",
-    "https://www.investing.com/news/stock-market-news/tesla-stock-falls-after-spacex-merger-cancellation-triggers-downgrade-93CH-5073233"
+    "https://www.investing.com/news/stock-market-news/tesla-stock-falls-after-spacex-merger-cancellation-triggers-downgrade-93CH-5073233",
+    "https://www.investing.com/news/economy-news/us-issues-fresh-iran-sanctions-5073919"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1882,7 +1883,8 @@
     "investinglive americas market news wrap: tesla shares sink after spacex merger falls apart": "investingLive : Tour d'horizon des marchés américains : l'action Tesla s'effondre après l'échec de la fusion avec SpaceX",
     "lng tanker attacked in hormuz as vance says u.s. not eyeing ‘major combat operations’ against iran": "Un méthanier attaqué dans le détroit d'Ormuz alors que M. Vance affirme que les États-Unis n'envisagent pas de « grandes opérations de combat » contre l'Iran",
     "goldman sachs upgrades ovhcloud on improving execution; shares rise": "Goldman Sachs relève la note d'OVHcloud grâce à une meilleure exécution ; le cours de l'action progresse",
-    "tesla stock falls after spacex merger cancellation triggers downgrade": "Le cours de l'action Tesla chute après l'annulation de la fusion avec SpaceX, qui a entraîné une révision à la baisse de la note"
+    "tesla stock falls after spacex merger cancellation triggers downgrade": "Le cours de l'action Tesla chute après l'annulation de la fusion avec SpaceX, qui a entraîné une révision à la baisse de la note",
+    "us sanctions shipping network it says transported oil for iran": "Les États-Unis sanctionnent un réseau de transport maritime qui, selon eux, aurait acheminé du pétrole pour le compte de l'Iran"
   },
   "seen_titles": {
     "65dc8d3b9123c6447c5a87a481c9478326fab10fb387f14b6b28709057f47bd5": "2026-12-07T16:50:42.885197Z",
@@ -1893,7 +1895,8 @@
     "dd5e957394b4d11a7ae18c1643cbede69cdc20d78f6491047b57c9327583530a": "2026-12-07T22:05:34.680747Z",
     "9051cbc3d1ebbf91568c509eaebc8a134bcfc54ccd8b1feb108b3dafb4104382": "2026-12-08T08:01:09.663993Z",
     "0f0721cc22b58f7f97de81703430062ba254c4ff08f0a498784293059d7b691c": "2026-12-08T10:40:44.587526Z",
-    "dd17f2c58dfff630ee9b11d9bff3138fa453421f209d64a6c80c0658a1725bf1": "2026-12-08T12:01:06.444851Z"
+    "dd17f2c58dfff630ee9b11d9bff3138fa453421f209d64a6c80c0658a1725bf1": "2026-12-08T12:01:06.444851Z",
+    "4463cb95428eaf300ee587f40119f86c8c974c95e1b040dcead989f3a4ad9624": "2026-12-08T15:01:08.114910Z"
   },
   "seen_events": {}
 }
