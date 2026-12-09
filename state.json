@@ -982,7 +982,9 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5072229",
     "https://www.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5075272",
-    "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html"
+    "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
+    "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229",
+    "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1892,20 +1894,34 @@
     "wall street drops as ai growth worries mount, tesla tumbles - reuters": "Wall Street recule alors que les inquiétudes concernant la croissance du secteur de l'IA s'intensifient ; Tesla s'effondre - Reuters",
     "wall street rebounds as tech stocks gain, investors await pivotal fed decision": "Wall Street rebondit grâce à la hausse des valeurs technologiques, tandis que les investisseurs attendent une décision cruciale de la Fed",
     "asia stocks slip on tech losses ahead of fed decision; rbnz raises rates": "Les marchés boursiers asiatiques reculent sous l'effet des baisses dans le secteur technologique, dans l'attente de la décision de la Fed ; la RBNZ relève ses taux",
-    "treasury yields edge lower ahead of the federal reserve's interest rate decision": "Les rendements des bons du Trésor reculent légèrement à la veille de la décision de la Réserve fédérale sur les taux d'intérêt"
+    "treasury yields edge lower ahead of the federal reserve's interest rate decision": "Les rendements des bons du Trésor reculent légèrement à la veille de la décision de la Réserve fédérale sur les taux d'intérêt",
+    "ecb to hike rates on december 17 and again next quarter, economists say: reuters poll": "La BCE devrait relever ses taux le 17 décembre, puis à nouveau au trimestre prochain, selon les économistes : sondage Reuters",
+    "trump aide ‘emailed fed officials urging them to cut interest rates’": "Un proche de Trump « aurait envoyé un e-mail à des responsables de la Fed pour les exhorter à baisser les taux d'intérêt »"
   },
   "seen_titles": {
     "4463cb95428eaf300ee587f40119f86c8c974c95e1b040dcead989f3a4ad9624": "2026-12-08T15:01:08.114910Z",
     "34526a9f3abbd58ea348fd5386917d1b1fdee9a4457cba6cf42de94289b15564": "2026-12-08T17:30:56.153499Z",
     "4d64f0d85632c6a3f80520a379af4a3c26ead0f03d6049f769a2f4af9c0fda16": "2026-12-08T18:40:49.968464Z",
     "75ae1d73d3a7eb95fc7b6e8e9fee14092904c37f9a98d676a79d1ac42599457a": "2026-12-09T03:20:43.442879Z",
-    "a291c4effc0229a590ae2256572ac2874ec29b4b588e13cc3903a60c4ed0dea4": "2026-12-09T09:55:37.015484Z"
+    "a291c4effc0229a590ae2256572ac2874ec29b4b588e13cc3903a60c4ed0dea4": "2026-12-09T09:55:37.015484Z",
+    "0774c0fa842e8e32e15d895dc228f8b08e533941eda59932d2d63e75c84a748e": "2026-12-09T12:40:42.956138Z",
+    "d68eb39ed32da54ed47d3c3ea29511b964c495a065877388b44c36b159046032": "2026-12-09T12:40:44.028467Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-09T03:20:43.442895Z",
       "value": {},
       "base": "rates:fed:raise:2026-12-09"
+    },
+    "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-09T12:40:42.956158Z",
+      "value": {},
+      "base": "rates:ecb:raise:2026-12-09"
+    },
+    "rates:fed:cut:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-09T12:40:44.028486Z",
+      "value": {},
+      "base": "rates:fed:cut:2026-12-09"
     }
   }
 }
