@@ -984,7 +984,8 @@
     "https://www.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5075272",
     "https://www.cnbc.com/2026/12/09/treasury-yields-bonds-fed.html",
     "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229",
-    "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+    "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp",
+    "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1896,7 +1897,8 @@
     "asia stocks slip on tech losses ahead of fed decision; rbnz raises rates": "Les marchés boursiers asiatiques reculent sous l'effet des baisses dans le secteur technologique, dans l'attente de la décision de la Fed ; la RBNZ relève ses taux",
     "treasury yields edge lower ahead of the federal reserve's interest rate decision": "Les rendements des bons du Trésor reculent légèrement à la veille de la décision de la Réserve fédérale sur les taux d'intérêt",
     "ecb to hike rates on december 17 and again next quarter, economists say: reuters poll": "La BCE devrait relever ses taux le 17 décembre, puis à nouveau au trimestre prochain, selon les économistes : sondage Reuters",
-    "trump aide ‘emailed fed officials urging them to cut interest rates’": "Un proche de Trump « aurait envoyé un e-mail à des responsables de la Fed pour les exhorter à baisser les taux d'intérêt »"
+    "trump aide ‘emailed fed officials urging them to cut interest rates’": "Un proche de Trump « aurait envoyé un e-mail à des responsables de la Fed pour les exhorter à baisser les taux d'intérêt »",
+    "nvidia stock rises 2% amid speculation company will meet 10-q deadline": "L'action Nvidia progresse de 2 % alors que les spéculations vont bon train quant au respect par la société de la date limite de dépôt du formulaire 10-Q"
   },
   "seen_titles": {
     "4463cb95428eaf300ee587f40119f86c8c974c95e1b040dcead989f3a4ad9624": "2026-12-08T15:01:08.114910Z",
@@ -1905,7 +1907,8 @@
     "75ae1d73d3a7eb95fc7b6e8e9fee14092904c37f9a98d676a79d1ac42599457a": "2026-12-09T03:20:43.442879Z",
     "a291c4effc0229a590ae2256572ac2874ec29b4b588e13cc3903a60c4ed0dea4": "2026-12-09T09:55:37.015484Z",
     "0774c0fa842e8e32e15d895dc228f8b08e533941eda59932d2d63e75c84a748e": "2026-12-09T12:40:42.956138Z",
-    "d68eb39ed32da54ed47d3c3ea29511b964c495a065877388b44c36b159046032": "2026-12-09T12:40:44.028467Z"
+    "d68eb39ed32da54ed47d3c3ea29511b964c495a065877388b44c36b159046032": "2026-12-09T12:40:44.028467Z",
+    "3479158e54435bfb21b6345b6a3f602589c7b46865d8b4efd24264ae833e67e1": "2026-12-09T14:55:33.836735Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
