@@ -980,7 +980,8 @@
     "https://www.investing.com/news/stock-market-news/tesla-stock-falls-after-spacex-merger-cancellation-triggers-downgrade-93CH-5073233",
     "https://www.investing.com/news/economy-news/us-issues-fresh-iran-sanctions-5073919",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE",
-    "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5072229"
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-lower-as-ai-uncertainty-fed-jitters-persist-5072229",
+    "https://www.investing.com/news/stock-market-news/asia-stocks-slip-on-tech-losses-ahead-of-fed-decision-rbnz-raises-rates-5075272"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1888,7 +1889,8 @@
     "tesla stock falls after spacex merger cancellation triggers downgrade": "Le cours de l'action Tesla chute après l'annulation de la fusion avec SpaceX, qui a entraîné une révision à la baisse de la note",
     "us sanctions shipping network it says transported oil for iran": "Les États-Unis sanctionnent un réseau de transport maritime qui, selon eux, aurait acheminé du pétrole pour le compte de l'Iran",
     "wall street drops as ai growth worries mount, tesla tumbles - reuters": "Wall Street recule alors que les inquiétudes concernant la croissance du secteur de l'IA s'intensifient ; Tesla s'effondre - Reuters",
-    "wall street rebounds as tech stocks gain, investors await pivotal fed decision": "Wall Street rebondit grâce à la hausse des valeurs technologiques, tandis que les investisseurs attendent une décision cruciale de la Fed"
+    "wall street rebounds as tech stocks gain, investors await pivotal fed decision": "Wall Street rebondit grâce à la hausse des valeurs technologiques, tandis que les investisseurs attendent une décision cruciale de la Fed",
+    "asia stocks slip on tech losses ahead of fed decision; rbnz raises rates": "Les marchés boursiers asiatiques reculent sous l'effet des baisses dans le secteur technologique, dans l'attente de la décision de la Fed ; la RBNZ relève ses taux"
   },
   "seen_titles": {
     "9051cbc3d1ebbf91568c509eaebc8a134bcfc54ccd8b1feb108b3dafb4104382": "2026-12-08T08:01:09.663993Z",
@@ -1896,7 +1898,14 @@
     "dd17f2c58dfff630ee9b11d9bff3138fa453421f209d64a6c80c0658a1725bf1": "2026-12-08T12:01:06.444851Z",
     "4463cb95428eaf300ee587f40119f86c8c974c95e1b040dcead989f3a4ad9624": "2026-12-08T15:01:08.114910Z",
     "34526a9f3abbd58ea348fd5386917d1b1fdee9a4457cba6cf42de94289b15564": "2026-12-08T17:30:56.153499Z",
-    "4d64f0d85632c6a3f80520a379af4a3c26ead0f03d6049f769a2f4af9c0fda16": "2026-12-08T18:40:49.968464Z"
+    "4d64f0d85632c6a3f80520a379af4a3c26ead0f03d6049f769a2f4af9c0fda16": "2026-12-08T18:40:49.968464Z",
+    "75ae1d73d3a7eb95fc7b6e8e9fee14092904c37f9a98d676a79d1ac42599457a": "2026-12-09T03:20:43.442879Z"
   },
-  "seen_events": {}
+  "seen_events": {
+    "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-09T03:20:43.442895Z",
+      "value": {},
+      "base": "rates:fed:raise:2026-12-09"
+    }
+  }
 }
