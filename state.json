@@ -988,7 +988,8 @@
     "https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc",
     "https://www.investing.com/news/economy-news/fed-policymakers-see-two-more-rate-hikes-in-2027-forecasts-show-5077190",
-    "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+    "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1904,7 +1905,8 @@
     "nvidia stock rises 2% amid speculation company will meet 10-q deadline": "L'action Nvidia progresse de 2 % alors que les spéculations vont bon train quant au respect par la société de la date limite de dépôt du formulaire 10-Q",
     "wall street ticks higher as chip gains offset megacap weakness; fed decision awaited - reuters": "Wall Street progresse légèrement, les hausses du secteur des semi-conducteurs compensant la faiblesse des grandes capitalisations ; la décision de la Fed est attendue - Reuters",
     "fed policymakers see two more rate hikes in 2027, forecasts show": "Les responsables de la Fed prévoient deux nouvelles hausses des taux en 2027, selon les prévisions",
-    "u.s. stocks fall after fed projects at least two rate hikes next year": "Les actions américaines reculent après que la Fed a annoncé au moins deux hausses de taux pour l'année prochaine"
+    "u.s. stocks fall after fed projects at least two rate hikes next year": "Les actions américaines reculent après que la Fed a annoncé au moins deux hausses de taux pour l'année prochaine",
+    "broadcom beats on earnings and revenue, issues strong guidance": "Broadcom dépasse les prévisions en matière de bénéfices et de chiffre d'affaires et publie des prévisions optimistes"
   },
   "seen_titles": {
     "75ae1d73d3a7eb95fc7b6e8e9fee14092904c37f9a98d676a79d1ac42599457a": "2026-12-09T03:20:43.442879Z",
@@ -1914,7 +1916,8 @@
     "3479158e54435bfb21b6345b6a3f602589c7b46865d8b4efd24264ae833e67e1": "2026-12-09T14:55:33.836735Z",
     "b8085e77216b88883f7ee81c64d90e18864799a2e21ee1a76d3ea6122810c157": "2026-12-09T15:35:36.973982Z",
     "99c4c03afbec79f24a5d289f3b1fc13ff60a572e069ffb4f7ea06e8588a3e8cd": "2026-12-09T19:20:41.739760Z",
-    "179a24f27cf73dac01900c848bb43d7ae25119a451a25cf6cc014d6e9a13d9ff": "2026-12-09T20:50:39.387952Z"
+    "179a24f27cf73dac01900c848bb43d7ae25119a451a25cf6cc014d6e9a13d9ff": "2026-12-09T20:50:39.387952Z",
+    "548f853e332fff5767a70a64d5cf23497c3aaf32340fb01bad2d0f83b3e9729f": "2026-12-09T21:20:43.553032Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
