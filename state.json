@@ -1001,7 +1001,8 @@
     "https://www.investing.com/news/economy-news/germannovember-inflation-confirmed-at-27-5078274",
     "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
     "https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/",
-    "https://www.investing.com/news/stock-market-news/citi-raises-airbus-stock-price-target-on-euro-decline-and-production-outlook-93CH-5078732"
+    "https://www.investing.com/news/stock-market-news/citi-raises-airbus-stock-price-target-on-euro-decline-and-production-outlook-93CH-5078732",
+    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1951,7 +1952,8 @@
     "181246597e7ef52886901212e8514d9e5c98833a2f4a6c56d5fa5740499f6c17": "2026-12-10T07:15:39.898819Z",
     "97cdbb5d32656c86880f7db9095986a383f0aa6a98d2eeb063fbd92cf5cff576": "2026-12-10T08:10:39.137573Z",
     "5a16ad75e26390422b3f3dffaf35f702ed0ff23d4e73476ca95d23886ed19aa4": "2026-12-10T09:05:45.131158Z",
-    "347d9f2d5148c85133aeda6b658c0b30c4324496ba1bbc46833f15fa9c7f92fd": "2026-12-10T11:01:12.668766Z"
+    "347d9f2d5148c85133aeda6b658c0b30c4324496ba1bbc46833f15fa9c7f92fd": "2026-12-10T11:01:12.668766Z",
+    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-10T11:15:44.611837Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
@@ -1990,6 +1992,11 @@
         "rate": "0"
       },
       "base": "rates:snb:hold:2026-12-10"
+    },
+    "rates:fed:raise:2026-12-10|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-10T11:15:44.611854Z",
+      "value": {},
+      "base": "rates:fed:raise:2026-12-10"
     }
   }
 }
