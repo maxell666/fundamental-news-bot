@@ -1002,7 +1002,8 @@
     "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
     "https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/",
     "https://www.investing.com/news/stock-market-news/citi-raises-airbus-stock-price-target-on-euro-decline-and-production-outlook-93CH-5078732",
-    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747"
+    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1931,11 +1932,10 @@
     "german november inflation confirmed at 2.7%": "L'inflation allemande en novembre confirmée à 2,7 %",
     "germany inflation eases further in november but core prices prove sticky": "L'inflation en Allemagne continue de ralentir en novembre, mais les prix sous-jacents restent tenaces",
     "snb leaves policy rate unchanged at 0% in december meeting, as widely expected": "Comme prévu, la BNS a maintenu son taux directeur à 0 % lors de sa réunion de décembre",
-    "citi raises airbus stock price target on euro decline and production outlook": "Citi relève son objectif de cours pour l'action Airbus en raison de la baisse de l'euro et des perspectives de production"
+    "citi raises airbus stock price target on euro decline and production outlook": "Citi relève son objectif de cours pour l'action Airbus en raison de la baisse de l'euro et des perspectives de production",
+    "ecb to hike rates on december 17 and again next quarter, economists say - reuters": "La BCE devrait relever ses taux le 17 décembre, puis à nouveau au trimestre prochain, selon les économistes - Reuters"
   },
   "seen_titles": {
-    "0774c0fa842e8e32e15d895dc228f8b08e533941eda59932d2d63e75c84a748e": "2026-12-09T12:40:42.956138Z",
-    "d68eb39ed32da54ed47d3c3ea29511b964c495a065877388b44c36b159046032": "2026-12-09T12:40:44.028467Z",
     "3479158e54435bfb21b6345b6a3f602589c7b46865d8b4efd24264ae833e67e1": "2026-12-09T14:55:33.836735Z",
     "b8085e77216b88883f7ee81c64d90e18864799a2e21ee1a76d3ea6122810c157": "2026-12-09T15:35:36.973982Z",
     "99c4c03afbec79f24a5d289f3b1fc13ff60a572e069ffb4f7ea06e8588a3e8cd": "2026-12-09T19:20:41.739760Z",
@@ -1953,19 +1953,10 @@
     "97cdbb5d32656c86880f7db9095986a383f0aa6a98d2eeb063fbd92cf5cff576": "2026-12-10T08:10:39.137573Z",
     "5a16ad75e26390422b3f3dffaf35f702ed0ff23d4e73476ca95d23886ed19aa4": "2026-12-10T09:05:45.131158Z",
     "347d9f2d5148c85133aeda6b658c0b30c4324496ba1bbc46833f15fa9c7f92fd": "2026-12-10T11:01:12.668766Z",
-    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-10T11:15:44.611837Z"
+    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-10T11:15:44.611837Z",
+    "f02e1ef72dbf310b82a29987c87d700d00dc5563a2b6a40dd1f5002aa860e4de": "2026-12-10T12:40:48.953815Z"
   },
   "seen_events": {
-    "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-09T12:40:42.956158Z",
-      "value": {},
-      "base": "rates:ecb:raise:2026-12-09"
-    },
-    "rates:fed:cut:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-09T12:40:44.028486Z",
-      "value": {},
-      "base": "rates:fed:cut:2026-12-09"
-    },
     "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-10T07:10:45.991691Z",
       "value": {},
@@ -1997,6 +1988,11 @@
       "sent_at": "2026-12-10T11:15:44.611854Z",
       "value": {},
       "base": "rates:fed:raise:2026-12-10"
+    },
+    "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-10T12:40:48.953832Z",
+      "value": {},
+      "base": "rates:ecb:raise:2026-12-09"
     }
   }
 }
