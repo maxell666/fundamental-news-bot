@@ -999,7 +999,8 @@
     "https://www.investing.com/news/economy-news/lower-gasoline-prices-likely-provided-some-relief-from-us-inflation-in-november-5078156",
     "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
     "https://www.investing.com/news/economy-news/germannovember-inflation-confirmed-at-27-5078274",
-    "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/"
+    "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
+    "https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1926,7 +1927,8 @@
     "lower gasoline prices likely provided some relief from us inflation in november": "La baisse des prix de l'essence a probablement contribué à atténuer quelque peu l'inflation aux États-Unis en novembre",
     "fed votes to raise interest rates for second time this year in bid to curb inflation": "La Fed vote une deuxième hausse des taux d'intérêt cette année afin de freiner l'inflation",
     "german november inflation confirmed at 2.7%": "L'inflation allemande en novembre confirmée à 2,7 %",
-    "germany inflation eases further in november but core prices prove sticky": "L'inflation en Allemagne continue de ralentir en novembre, mais les prix sous-jacents restent tenaces"
+    "germany inflation eases further in november but core prices prove sticky": "L'inflation en Allemagne continue de ralentir en novembre, mais les prix sous-jacents restent tenaces",
+    "snb leaves policy rate unchanged at 0% in december meeting, as widely expected": "Comme prévu, la BNS a maintenu son taux directeur à 0 % lors de sa réunion de décembre"
   },
   "seen_titles": {
     "a291c4effc0229a590ae2256572ac2874ec29b4b588e13cc3903a60c4ed0dea4": "2026-12-09T09:55:37.015484Z",
@@ -1946,7 +1948,8 @@
     "e612706886c1e8bed04daabf389cd9beee821b5380d5d61bd8521b1c839b0cb2": "2026-12-10T05:15:44.791650Z",
     "94eea2296ac83fe72c388bdd71d69fcb47596e23e26a28b554f36d1213bb23fd": "2026-12-10T07:10:45.991676Z",
     "181246597e7ef52886901212e8514d9e5c98833a2f4a6c56d5fa5740499f6c17": "2026-12-10T07:15:39.898819Z",
-    "97cdbb5d32656c86880f7db9095986a383f0aa6a98d2eeb063fbd92cf5cff576": "2026-12-10T08:10:39.137573Z"
+    "97cdbb5d32656c86880f7db9095986a383f0aa6a98d2eeb063fbd92cf5cff576": "2026-12-10T08:10:39.137573Z",
+    "5a16ad75e26390422b3f3dffaf35f702ed0ff23d4e73476ca95d23886ed19aa4": "2026-12-10T09:05:45.131158Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
@@ -1978,6 +1981,13 @@
         "period": "2026-11"
       },
       "base": "inflation:germany:core"
+    },
+    "rates:snb:hold:2026-12-10|77b99d6cad5316d15ca9cca1b917bc41a81e1bf3a9207775fc12d31288381d1e": {
+      "sent_at": "2026-12-10T09:05:45.131178Z",
+      "value": {
+        "rate": "0"
+      },
+      "base": "rates:snb:hold:2026-12-10"
     }
   }
 }
