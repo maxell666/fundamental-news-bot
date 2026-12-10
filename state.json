@@ -1004,7 +1004,8 @@
     "https://www.investing.com/news/stock-market-news/citi-raises-airbus-stock-price-target-on-euro-decline-and-production-outlook-93CH-5078732",
     "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg",
-    "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522"
+    "https://www.investing.com/news/economy-news/us-monthly-consumer-prices-fall-in-november-inflation-still-too-high-5079522",
+    "https://investinglive.com/news/us-november-core-cpi-vs-0-2-expected/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1935,7 +1936,8 @@
     "snb leaves policy rate unchanged at 0% in december meeting, as widely expected": "Comme prévu, la BNS a maintenu son taux directeur à 0 % lors de sa réunion de décembre",
     "citi raises airbus stock price target on euro decline and production outlook": "Citi relève son objectif de cours pour l'action Airbus en raison de la baisse de l'euro et des perspectives de production",
     "ecb to hike rates on december 17 and again next quarter, economists say - reuters": "La BCE devrait relever ses taux le 17 décembre, puis à nouveau au trimestre prochain, selon les économistes - Reuters",
-    "us monthly consumer prices fall in november; inflation still too high": "Les prix à la consommation mensuels aux États-Unis reculent en novembre ; l'inflation reste trop élevée"
+    "us monthly consumer prices fall in november; inflation still too high": "Les prix à la consommation mensuels aux États-Unis reculent en novembre ; l'inflation reste trop élevée",
+    "us november core cpi +0.2% vs +0.2% expected": "IPC sous-jacent américain de novembre : +0,2 % contre +0,2 % prévu"
   },
   "seen_titles": {
     "3479158e54435bfb21b6345b6a3f602589c7b46865d8b4efd24264ae833e67e1": "2026-12-09T14:55:33.836735Z",
@@ -1957,7 +1959,8 @@
     "347d9f2d5148c85133aeda6b658c0b30c4324496ba1bbc46833f15fa9c7f92fd": "2026-12-10T11:01:12.668766Z",
     "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-10T11:15:44.611837Z",
     "f02e1ef72dbf310b82a29987c87d700d00dc5563a2b6a40dd1f5002aa860e4de": "2026-12-10T12:40:48.953815Z",
-    "90e0f9638591d6068e81488076df820e5fe03b50c0da1e166182bcbc8ece13dd": "2026-12-10T14:01:15.795290Z"
+    "90e0f9638591d6068e81488076df820e5fe03b50c0da1e166182bcbc8ece13dd": "2026-12-10T14:01:15.795290Z",
+    "4f5b116278e9526582f35f2eeed5272d91c61c0926ce54ea7eb73e1004f9b5d5": "2026-12-10T14:10:45.496482Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
