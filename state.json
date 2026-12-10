@@ -1011,7 +1011,8 @@
     "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ",
     "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-    "https://www.investing.com/news/economy-news/trump-criticizes-fed-chair-warsh-over-rate-cut-reluctance-93CH-5080418"
+    "https://www.investing.com/news/economy-news/trump-criticizes-fed-chair-warsh-over-rate-cut-reluctance-93CH-5080418",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1949,10 +1950,10 @@
     "us stocks tumble amid fears over ai overspending and higher interest rates": "Les actions américaines s'effondrent sur fond de craintes liées à des dépenses excessives dans le domaine de l'IA et à une hausse des taux d'intérêt",
     "us stocks fall as tech shares slide and rate hike fears grow - reuters": "Les marchés boursiers américains reculent sous l'effet de la chute des valeurs technologiques et des craintes grandissantes liées à une hausse des taux d'intérêt - Reuters",
     "nvidia stock sinks below where it stood before huang’s surprise comeback": "Le cours de l'action Nvidia passe sous son niveau d'avant le retour surprise de Huang",
-    "trump criticizes fed chair warsh over rate cut reluctance": "Trump critique le président de la Fed, M. Warsh, pour sa réticence à baisser les taux"
+    "trump criticizes fed chair warsh over rate cut reluctance": "Trump critique le président de la Fed, M. Warsh, pour sa réticence à baisser les taux",
+    "fed raises rates, sees more hikes coming; warsh says inflation is too high - reuters": "La Fed relève ses taux et prévoit d'autres hausses ; Warsh estime que l'inflation est trop élevée - Reuters"
   },
   "seen_titles": {
-    "9cc6703a14c5fb11dfc4adacdd50ba664200e75ec6abf452403980944f954e81": "2026-12-09T22:15:43.164091Z",
     "f808e1ba791a06f1cac9cd07b80bc92a249621f514ceb8db08b113cb80ce87b4": "2026-12-09T22:55:33.598682Z",
     "7fdb7d0bb790a3199460fa01f51883098d322eca84def8d3c9d8fc9a6d4a1705": "2026-12-10T01:25:36.283593Z",
     "8a0eddec803867192012dd7277e9da431abf101b92d5095dbd6d8b5dca46f2d0": "2026-12-10T04:55:31.398889Z",
@@ -1971,7 +1972,8 @@
     "eebe4557b64cfe87c458f8099bb498a2b093130f22a90be5737d1005a83af1c8": "2026-12-10T17:30:57.726177Z",
     "982e462bbef2b35e1893d4e1ae3d3449ccb3a63beaa735212f24d3d61035778a": "2026-12-10T17:30:58.887038Z",
     "29f46d0ad8b7ae6f89691865d36be736dd201675532cface92445e15e08af02a": "2026-12-10T19:01:07.234364Z",
-    "c2b7ec7f0d7f18d2ab91b42b303c345888f28ce41fb9ee226db8e4022fb4bf52": "2026-12-10T21:40:40.830182Z"
+    "c2b7ec7f0d7f18d2ab91b42b303c345888f28ce41fb9ee226db8e4022fb4bf52": "2026-12-10T21:40:40.830182Z",
+    "9cc6703a14c5fb11dfc4adacdd50ba664200e75ec6abf452403980944f954e81": "2026-12-10T22:20:40.613152Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
