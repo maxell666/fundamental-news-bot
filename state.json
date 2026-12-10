@@ -1919,7 +1919,6 @@
     "broadcom raises fiscal 2027 ai revenue forecast on strong chip demand - reuters": "Broadcom revoit à la hausse ses prévisions de chiffre d'affaires liées à l'IA pour l'exercice 2027, grâce à une forte demande de puces - Reuters"
   },
   "seen_titles": {
-    "75ae1d73d3a7eb95fc7b6e8e9fee14092904c37f9a98d676a79d1ac42599457a": "2026-12-09T03:20:43.442879Z",
     "a291c4effc0229a590ae2256572ac2874ec29b4b588e13cc3903a60c4ed0dea4": "2026-12-09T09:55:37.015484Z",
     "0774c0fa842e8e32e15d895dc228f8b08e533941eda59932d2d63e75c84a748e": "2026-12-09T12:40:42.956138Z",
     "d68eb39ed32da54ed47d3c3ea29511b964c495a065877388b44c36b159046032": "2026-12-09T12:40:44.028467Z",
@@ -1935,11 +1934,6 @@
     "7fdb7d0bb790a3199460fa01f51883098d322eca84def8d3c9d8fc9a6d4a1705": "2026-12-10T01:25:36.283593Z"
   },
   "seen_events": {
-    "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-09T03:20:43.442895Z",
-      "value": {},
-      "base": "rates:fed:raise:2026-12-09"
-    },
     "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-09T12:40:42.956158Z",
       "value": {},
