@@ -997,7 +997,8 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA",
     "https://www.investing.com/news/stock-market-news/sk-hynix-samsung-shares-jump-tracking-micron-rally-broadcom-earnings-5078128",
     "https://www.investing.com/news/economy-news/lower-gasoline-prices-likely-provided-some-relief-from-us-inflation-in-november-5078156",
-    "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"
+    "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+    "https://www.investing.com/news/economy-news/germannovember-inflation-confirmed-at-27-5078274"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1922,7 +1923,8 @@
     "broadcom raises fiscal 2027 ai revenue forecast on strong chip demand - reuters": "Broadcom revoit à la hausse ses prévisions de chiffre d'affaires liées à l'IA pour l'exercice 2027, grâce à une forte demande de puces - Reuters",
     "sk hynix, samsung shares jump tracking micron rally, broadcom earnings": "Les actions de SK Hynix et Samsung s'envolent dans le sillage de la remontée de Micron et des résultats de Broadcom",
     "lower gasoline prices likely provided some relief from us inflation in november": "La baisse des prix de l'essence a probablement contribué à atténuer quelque peu l'inflation aux États-Unis en novembre",
-    "fed votes to raise interest rates for second time this year in bid to curb inflation": "La Fed vote une deuxième hausse des taux d'intérêt cette année afin de freiner l'inflation"
+    "fed votes to raise interest rates for second time this year in bid to curb inflation": "La Fed vote une deuxième hausse des taux d'intérêt cette année afin de freiner l'inflation",
+    "german november inflation confirmed at 2.7%": "L'inflation allemande en novembre confirmée à 2,7 %"
   },
   "seen_titles": {
     "a291c4effc0229a590ae2256572ac2874ec29b4b588e13cc3903a60c4ed0dea4": "2026-12-09T09:55:37.015484Z",
@@ -1940,7 +1942,8 @@
     "7fdb7d0bb790a3199460fa01f51883098d322eca84def8d3c9d8fc9a6d4a1705": "2026-12-10T01:25:36.283593Z",
     "8a0eddec803867192012dd7277e9da431abf101b92d5095dbd6d8b5dca46f2d0": "2026-12-10T04:55:31.398889Z",
     "e612706886c1e8bed04daabf389cd9beee821b5380d5d61bd8521b1c839b0cb2": "2026-12-10T05:15:44.791650Z",
-    "94eea2296ac83fe72c388bdd71d69fcb47596e23e26a28b554f36d1213bb23fd": "2026-12-10T07:10:45.991676Z"
+    "94eea2296ac83fe72c388bdd71d69fcb47596e23e26a28b554f36d1213bb23fd": "2026-12-10T07:10:45.991676Z",
+    "181246597e7ef52886901212e8514d9e5c98833a2f4a6c56d5fa5740499f6c17": "2026-12-10T07:15:39.898819Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
@@ -1957,6 +1960,14 @@
       "sent_at": "2026-12-10T07:10:45.991691Z",
       "value": {},
       "base": "rates:fed:raise:2026-12-09"
+    },
+    "inflation:germany:headline|a96e10c52bc96c8c5e8cb081949912d9c5e97f1288beaea4def350886a94d103": {
+      "sent_at": "2026-12-10T07:15:39.898838Z",
+      "value": {
+        "rate": "2.7",
+        "period": "2026-11"
+      },
+      "base": "inflation:germany:headline"
     }
   }
 }
