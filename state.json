@@ -1019,7 +1019,9 @@
     "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA",
     "https://www.investing.com/news/economy-news/uk-public-inflation-expectations-rise-boesavanta-survey-shows-5081439",
-    "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820"
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
+    "https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891",
+    "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1965,7 +1967,9 @@
     "oil prices fall 5% as political shifts in the u.s. and israel raise hopes of iran war de-escalation": "Les cours du pétrole reculent de 5 % alors que les changements politiques aux États-Unis et en Israël laissent entrevoir une désescalade du conflit avec l'Iran",
     "oil falls 5% after us house vote to curb iran war, netanyahu ouster - reuters": "Le prix du pétrole recule de 5 % après le vote de la Chambre des représentants américaine visant à freiner la guerre contre l'Iran et la destitution de Netanyahou - Reuters",
     "uk public inflation expectations rise, boe/savanta survey shows": "Les anticipations d'inflation du public britannique augmentent, selon une enquête de la BoE et de Savanta",
-    "nasdaq futures edge higher amid nvidia bounce, oil price drop": "Les contrats à terme sur le Nasdaq progressent légèrement grâce au rebond de Nvidia et à la baisse du prix du pétrole"
+    "nasdaq futures edge higher amid nvidia bounce, oil price drop": "Les contrats à terme sur le Nasdaq progressent légèrement grâce au rebond de Nvidia et à la baisse du prix du pétrole",
+    "boe to hike rates to 4.25% on december 17, majority view flips from hold: reuters poll": "La Banque d'Angleterre devrait relever ses taux à 4,25 % le 17 décembre, l'opinion majoritaire s'étant inversée par rapport à une position de statu quo : sondage Reuters",
+    "wall street futures edge higher as ai sector recovers ground": "Les contrats à terme de Wall Street progressent légèrement alors que le secteur de l'IA regagne du terrain"
   },
   "seen_titles": {
     "f02e1ef72dbf310b82a29987c87d700d00dc5563a2b6a40dd1f5002aa860e4de": "2026-12-10T12:40:48.953815Z",
@@ -1984,7 +1988,9 @@
     "ef97e1a37af19b8050356796c8044868cfd05b49e84f63edd92da1dd40cab6ca": "2026-12-11T08:45:48.105077Z",
     "8774854deeab3ce269adc8d967089b66509ec85b9d803897ef0717190f621499": "2026-12-11T08:45:49.045093Z",
     "514d8eb6f02f1cdca364b65685eb736765cd5afe4d70a9cadd48f4b2c3702dff": "2026-12-11T10:01:07.223038Z",
-    "9c980c6e31464d3927efb00a84a9cec15f507938b07ba52e9ccb78e90d85da5b": "2026-12-11T11:55:34.490209Z"
+    "9c980c6e31464d3927efb00a84a9cec15f507938b07ba52e9ccb78e90d85da5b": "2026-12-11T11:55:34.490209Z",
+    "7adc0ef9d4b43f33e0a30a7ec8b1b7d166fd3854a0cdbdbc11d0a04bdd21d45f": "2026-12-11T12:40:40.803425Z",
+    "795a89ab220e6a019d207dca5468188ac99c54adc4ecda910c2f4e2b2b86fa1c": "2026-12-11T12:40:41.784557Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
@@ -2015,6 +2021,13 @@
     "rates:boe:raise:2026-12-11|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-11T06:01:15.806368Z",
       "value": {},
+      "base": "rates:boe:raise:2026-12-11"
+    },
+    "rates:boe:raise:2026-12-11|adc49746c8683f0f696940d4407bdc321e91f2ddec71223b8302ffdac78492e6": {
+      "sent_at": "2026-12-11T12:40:40.803441Z",
+      "value": {
+        "rate": "4.25"
+      },
       "base": "rates:boe:raise:2026-12-11"
     }
   }
