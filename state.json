@@ -1013,7 +1013,8 @@
     "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
     "https://www.investing.com/news/economy-news/trump-criticizes-fed-chair-warsh-over-rate-cut-reluctance-93CH-5080418",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ",
-    "https://www.investing.com/news/economy-news/standard-chartered-says-bank-of-england-to-raise-interest-rates-next-week-5081076"
+    "https://www.investing.com/news/economy-news/standard-chartered-says-bank-of-england-to-raise-interest-rates-next-week-5081076",
+    "https://investinglive.com/news/uk-october-monthly-gdp-0-0-vs-0-1-m-m-expected/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1953,7 +1954,8 @@
     "nvidia stock sinks below where it stood before huang’s surprise comeback": "Le cours de l'action Nvidia passe sous son niveau d'avant le retour surprise de Huang",
     "trump criticizes fed chair warsh over rate cut reluctance": "Trump critique le président de la Fed, M. Warsh, pour sa réticence à baisser les taux",
     "fed raises rates, sees more hikes coming; warsh says inflation is too high - reuters": "La Fed relève ses taux et prévoit d'autres hausses ; Warsh estime que l'inflation est trop élevée - Reuters",
-    "standard chartered says bank of england to raise interest rates next week": "Selon Standard Chartered, la Banque d'Angleterre devrait relever ses taux d'intérêt la semaine prochaine"
+    "standard chartered says bank of england to raise interest rates next week": "Selon Standard Chartered, la Banque d'Angleterre devrait relever ses taux d'intérêt la semaine prochaine",
+    "uk october monthly gdp 0.0% vs +0.1% m/m expected": "PIB mensuel du Royaume-Uni en octobre : 0,0 % contre +0,1 % en glissement mensuel prévu"
   },
   "seen_titles": {
     "94eea2296ac83fe72c388bdd71d69fcb47596e23e26a28b554f36d1213bb23fd": "2026-12-10T07:10:45.991676Z",
@@ -1972,7 +1974,8 @@
     "29f46d0ad8b7ae6f89691865d36be736dd201675532cface92445e15e08af02a": "2026-12-10T19:01:07.234364Z",
     "c2b7ec7f0d7f18d2ab91b42b303c345888f28ce41fb9ee226db8e4022fb4bf52": "2026-12-10T21:40:40.830182Z",
     "9cc6703a14c5fb11dfc4adacdd50ba664200e75ec6abf452403980944f954e81": "2026-12-10T22:20:40.613152Z",
-    "11df1db27abed4ddf77e6386d5eb5f85a5f2be6417a59d8b90234f2cdee0f36c": "2026-12-11T06:01:15.806351Z"
+    "11df1db27abed4ddf77e6386d5eb5f85a5f2be6417a59d8b90234f2cdee0f36c": "2026-12-11T06:01:15.806351Z",
+    "c106a32679f9d2eca60c6611f8222e4a7575237197d9d384763cf7ed187d43e1": "2026-12-11T07:05:43.536474Z"
   },
   "seen_events": {
     "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
