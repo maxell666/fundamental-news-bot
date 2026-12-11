@@ -1974,7 +1974,6 @@
     "oil falls over 5% after us house vote to curb iran war, netanyahu ouster": "Le prix du pétrole chute de plus de 5 % après le vote de la Chambre des représentants américaine visant à mettre un frein à la guerre en Iran et à la destitution de Netanyahou"
   },
   "seen_titles": {
-    "90e0f9638591d6068e81488076df820e5fe03b50c0da1e166182bcbc8ece13dd": "2026-12-10T14:01:15.795290Z",
     "4f5b116278e9526582f35f2eeed5272d91c61c0926ce54ea7eb73e1004f9b5d5": "2026-12-10T14:10:45.496482Z",
     "1cea703ee208ee4b8e62ec0f309f93c1444463cd4b093c68378cdd872b58dba3": "2026-12-10T15:01:14.146966Z",
     "27dd29180fe359e1efd041f84dfe2bb3525c3bdadeead6bd91b38a1251d386bf": "2026-12-10T15:20:41.027914Z",
@@ -1995,14 +1994,6 @@
     "913d52121ff3a00da65d29d32449cbb206f6f2e975d10ad3068de4f8d1e5dc62": "2026-12-11T13:01:07.535490Z"
   },
   "seen_events": {
-    "inflation:us:headline|9c92cfe05a67a1925b0dacdaeb18bc89eb7d41ab2704c9da90181c4a14ed8312": {
-      "sent_at": "2026-12-10T14:01:15.795306Z",
-      "value": {
-        "frequency": "mom",
-        "period": "2026-11"
-      },
-      "base": "inflation:us:headline"
-    },
     "rates:boe:hold:2026-12-10|6d20be6b281da87f5acae3632a8ecefcd020dbfac66f1f16a1fc39044765839b": {
       "sent_at": "2026-12-10T15:01:14.147003Z",
       "value": {
