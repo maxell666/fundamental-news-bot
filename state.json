@@ -1958,8 +1958,6 @@
     "uk october monthly gdp 0.0% vs +0.1% m/m expected": "PIB mensuel du Royaume-Uni en octobre : 0,0 % contre +0,1 % en glissement mensuel prévu"
   },
   "seen_titles": {
-    "94eea2296ac83fe72c388bdd71d69fcb47596e23e26a28b554f36d1213bb23fd": "2026-12-10T07:10:45.991676Z",
-    "181246597e7ef52886901212e8514d9e5c98833a2f4a6c56d5fa5740499f6c17": "2026-12-10T07:15:39.898819Z",
     "97cdbb5d32656c86880f7db9095986a383f0aa6a98d2eeb063fbd92cf5cff576": "2026-12-10T08:10:39.137573Z",
     "5a16ad75e26390422b3f3dffaf35f702ed0ff23d4e73476ca95d23886ed19aa4": "2026-12-10T09:05:45.131158Z",
     "347d9f2d5148c85133aeda6b658c0b30c4324496ba1bbc46833f15fa9c7f92fd": "2026-12-10T11:01:12.668766Z",
@@ -1978,19 +1976,6 @@
     "c106a32679f9d2eca60c6611f8222e4a7575237197d9d384763cf7ed187d43e1": "2026-12-11T07:05:43.536474Z"
   },
   "seen_events": {
-    "rates:fed:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-10T07:10:45.991691Z",
-      "value": {},
-      "base": "rates:fed:raise:2026-12-09"
-    },
-    "inflation:germany:headline|a96e10c52bc96c8c5e8cb081949912d9c5e97f1288beaea4def350886a94d103": {
-      "sent_at": "2026-12-10T07:15:39.898838Z",
-      "value": {
-        "rate": "2.7",
-        "period": "2026-11"
-      },
-      "base": "inflation:germany:headline"
-    },
     "inflation:germany:core|07d1158094507e718b8195167adf9db8f2545b94e4b433fa9161f4c89d5854c2": {
       "sent_at": "2026-12-10T08:10:39.137591Z",
       "value": {
