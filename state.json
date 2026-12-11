@@ -1960,7 +1960,6 @@
     "oil slides more than 3% as netanyahu exit, supply outlook weigh": "Le prix du pétrole recule de plus de 3 % sous l'effet du départ de Netanyahou et des perspectives d'approvisionnement"
   },
   "seen_titles": {
-    "97cdbb5d32656c86880f7db9095986a383f0aa6a98d2eeb063fbd92cf5cff576": "2026-12-10T08:10:39.137573Z",
     "5a16ad75e26390422b3f3dffaf35f702ed0ff23d4e73476ca95d23886ed19aa4": "2026-12-10T09:05:45.131158Z",
     "347d9f2d5148c85133aeda6b658c0b30c4324496ba1bbc46833f15fa9c7f92fd": "2026-12-10T11:01:12.668766Z",
     "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-10T11:15:44.611837Z",
@@ -1979,13 +1978,6 @@
     "a44d11784a0260bea60378eb235d6d04ac79a95acd581c7b19bcc4e1b7e92fb1": "2026-12-11T07:20:41.507402Z"
   },
   "seen_events": {
-    "inflation:germany:core|07d1158094507e718b8195167adf9db8f2545b94e4b433fa9161f4c89d5854c2": {
-      "sent_at": "2026-12-10T08:10:39.137591Z",
-      "value": {
-        "period": "2026-11"
-      },
-      "base": "inflation:germany:core"
-    },
     "rates:snb:hold:2026-12-10|77b99d6cad5316d15ca9cca1b917bc41a81e1bf3a9207775fc12d31288381d1e": {
       "sent_at": "2026-12-10T09:05:45.131178Z",
       "value": {
