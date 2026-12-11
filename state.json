@@ -1023,7 +1023,8 @@
     "https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891",
     "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
     "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
-    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5082106"
+    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5082106",
+    "https://www.investing.com/news/economy-news/chicago-feds-goolsbee-backs-rate-hikes-warns-inflation-is-overheating-5082360"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1972,7 +1973,8 @@
     "nasdaq futures edge higher amid nvidia bounce, oil price drop": "Les contrats à terme sur le Nasdaq progressent légèrement grâce au rebond de Nvidia et à la baisse du prix du pétrole",
     "boe to hike rates to 4.25% on december 17, majority view flips from hold: reuters poll": "La Banque d'Angleterre devrait relever ses taux à 4,25 % le 17 décembre, l'opinion majoritaire s'étant inversée par rapport à une position de statu quo : sondage Reuters",
     "wall street futures edge higher as ai sector recovers ground": "Les contrats à terme de Wall Street progressent légèrement alors que le secteur de l'IA regagne du terrain",
-    "oil falls over 5% after us house vote to curb iran war, netanyahu ouster": "Le prix du pétrole chute de plus de 5 % après le vote de la Chambre des représentants américaine visant à mettre un frein à la guerre en Iran et à la destitution de Netanyahou"
+    "oil falls over 5% after us house vote to curb iran war, netanyahu ouster": "Le prix du pétrole chute de plus de 5 % après le vote de la Chambre des représentants américaine visant à mettre un frein à la guerre en Iran et à la destitution de Netanyahou",
+    "chicago fed’s goolsbee backs rate hikes, warns inflation is overheating": "Goolsbee, de la Fed de Chicago, soutient les hausses de taux et met en garde contre une surchauffe de l'inflation"
   },
   "seen_titles": {
     "eebe4557b64cfe87c458f8099bb498a2b093130f22a90be5737d1005a83af1c8": "2026-12-10T17:30:57.726177Z",
@@ -1990,7 +1992,8 @@
     "7adc0ef9d4b43f33e0a30a7ec8b1b7d166fd3854a0cdbdbc11d0a04bdd21d45f": "2026-12-11T12:40:40.803425Z",
     "795a89ab220e6a019d207dca5468188ac99c54adc4ecda910c2f4e2b2b86fa1c": "2026-12-11T12:40:41.784557Z",
     "913d52121ff3a00da65d29d32449cbb206f6f2e975d10ad3068de4f8d1e5dc62": "2026-12-11T13:01:07.535490Z",
-    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-11T14:21:03.131743Z"
+    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-11T14:21:03.131743Z",
+    "a6c30146f9d566725538edaf71d6a7624af366c0bd859807b17064367f11748d": "2026-12-11T16:01:09.583777Z"
   },
   "seen_events": {
     "rates:fed:cut:2026-12-10|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
