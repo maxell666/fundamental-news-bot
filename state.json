@@ -1021,7 +1021,8 @@
     "https://www.investing.com/news/economy-news/uk-public-inflation-expectations-rise-boesavanta-survey-shows-5081439",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
     "https://www.investing.com/news/economy-news/boe-to-hike-rates-to-425-on-december-17-majority-view-flips-from-hold-reuters-poll-5081891",
-    "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
+    "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+    "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1969,7 +1970,8 @@
     "uk public inflation expectations rise, boe/savanta survey shows": "Les anticipations d'inflation du public britannique augmentent, selon une enquête de la BoE et de Savanta",
     "nasdaq futures edge higher amid nvidia bounce, oil price drop": "Les contrats à terme sur le Nasdaq progressent légèrement grâce au rebond de Nvidia et à la baisse du prix du pétrole",
     "boe to hike rates to 4.25% on december 17, majority view flips from hold: reuters poll": "La Banque d'Angleterre devrait relever ses taux à 4,25 % le 17 décembre, l'opinion majoritaire s'étant inversée par rapport à une position de statu quo : sondage Reuters",
-    "wall street futures edge higher as ai sector recovers ground": "Les contrats à terme de Wall Street progressent légèrement alors que le secteur de l'IA regagne du terrain"
+    "wall street futures edge higher as ai sector recovers ground": "Les contrats à terme de Wall Street progressent légèrement alors que le secteur de l'IA regagne du terrain",
+    "oil falls over 5% after us house vote to curb iran war, netanyahu ouster": "Le prix du pétrole chute de plus de 5 % après le vote de la Chambre des représentants américaine visant à mettre un frein à la guerre en Iran et à la destitution de Netanyahou"
   },
   "seen_titles": {
     "90e0f9638591d6068e81488076df820e5fe03b50c0da1e166182bcbc8ece13dd": "2026-12-10T14:01:15.795290Z",
@@ -1989,7 +1991,8 @@
     "514d8eb6f02f1cdca364b65685eb736765cd5afe4d70a9cadd48f4b2c3702dff": "2026-12-11T10:01:07.223038Z",
     "9c980c6e31464d3927efb00a84a9cec15f507938b07ba52e9ccb78e90d85da5b": "2026-12-11T11:55:34.490209Z",
     "7adc0ef9d4b43f33e0a30a7ec8b1b7d166fd3854a0cdbdbc11d0a04bdd21d45f": "2026-12-11T12:40:40.803425Z",
-    "795a89ab220e6a019d207dca5468188ac99c54adc4ecda910c2f4e2b2b86fa1c": "2026-12-11T12:40:41.784557Z"
+    "795a89ab220e6a019d207dca5468188ac99c54adc4ecda910c2f4e2b2b86fa1c": "2026-12-11T12:40:41.784557Z",
+    "913d52121ff3a00da65d29d32449cbb206f6f2e975d10ad3068de4f8d1e5dc62": "2026-12-11T13:01:07.535490Z"
   },
   "seen_events": {
     "inflation:us:headline|9c92cfe05a67a1925b0dacdaeb18bc89eb7d41ab2704c9da90181c4a14ed8312": {
