@@ -1972,7 +1972,6 @@
     "wall street futures edge higher as ai sector recovers ground": "Les contrats à terme de Wall Street progressent légèrement alors que le secteur de l'IA regagne du terrain"
   },
   "seen_titles": {
-    "f02e1ef72dbf310b82a29987c87d700d00dc5563a2b6a40dd1f5002aa860e4de": "2026-12-10T12:40:48.953815Z",
     "90e0f9638591d6068e81488076df820e5fe03b50c0da1e166182bcbc8ece13dd": "2026-12-10T14:01:15.795290Z",
     "4f5b116278e9526582f35f2eeed5272d91c61c0926ce54ea7eb73e1004f9b5d5": "2026-12-10T14:10:45.496482Z",
     "1cea703ee208ee4b8e62ec0f309f93c1444463cd4b093c68378cdd872b58dba3": "2026-12-10T15:01:14.146966Z",
@@ -1993,11 +1992,6 @@
     "795a89ab220e6a019d207dca5468188ac99c54adc4ecda910c2f4e2b2b86fa1c": "2026-12-11T12:40:41.784557Z"
   },
   "seen_events": {
-    "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-10T12:40:48.953832Z",
-      "value": {},
-      "base": "rates:ecb:raise:2026-12-09"
-    },
     "inflation:us:headline|9c92cfe05a67a1925b0dacdaeb18bc89eb7d41ab2704c9da90181c4a14ed8312": {
       "sent_at": "2026-12-10T14:01:15.795306Z",
       "value": {
