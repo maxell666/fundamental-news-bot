@@ -1966,7 +1966,6 @@
     "uk public inflation expectations rise, boe/savanta survey shows": "Les anticipations d'inflation du public britannique augmentent, selon une enquête de la BoE et de Savanta"
   },
   "seen_titles": {
-    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-10T11:15:44.611837Z",
     "f02e1ef72dbf310b82a29987c87d700d00dc5563a2b6a40dd1f5002aa860e4de": "2026-12-10T12:40:48.953815Z",
     "90e0f9638591d6068e81488076df820e5fe03b50c0da1e166182bcbc8ece13dd": "2026-12-10T14:01:15.795290Z",
     "4f5b116278e9526582f35f2eeed5272d91c61c0926ce54ea7eb73e1004f9b5d5": "2026-12-10T14:10:45.496482Z",
@@ -1985,11 +1984,6 @@
     "514d8eb6f02f1cdca364b65685eb736765cd5afe4d70a9cadd48f4b2c3702dff": "2026-12-11T10:01:07.223038Z"
   },
   "seen_events": {
-    "rates:fed:raise:2026-12-10|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-10T11:15:44.611854Z",
-      "value": {},
-      "base": "rates:fed:raise:2026-12-10"
-    },
     "rates:ecb:raise:2026-12-09|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-10T12:40:48.953832Z",
       "value": {},
