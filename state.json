@@ -1029,7 +1029,8 @@
     "https://www.investing.com/news/economy-news/feds-waller-says-he-read-email-on-rate-demands-from-trump-and-deleted-it-5082578",
     "https://www.investing.com/news/economy-news/feds-cook-says-financial-system-resilient-amid-volatility-5082537",
     "https://investinglive.com/central-banks/fed-s-cook-says-at-least-two-or-three-more-rate-hikes-are-in-order/",
-    "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324"
+    "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1984,14 +1985,24 @@
     "fed’s waller says he read email on rate demands from trump, and \"deleted it\"": "Waller, membre de la Fed, affirme avoir lu un e-mail de Trump concernant les demandes relatives aux taux d'intérêt, et l'avoir « supprimé »",
     "fed’s cook says central bank has more rate hikes ahead of it": "M. Cook, de la Fed, affirme que la banque centrale prévoit encore d'autres hausses de taux",
     "fed’s cook says at least two or three more rate hikes are in order": "M. Cook, de la Fed, estime qu'au moins deux ou trois hausses supplémentaires des taux sont nécessaires",
-    "iran widens shipping attacks beyond hormuz to fujairah anchorage": "L'Iran étend ses attaques contre les navires au-delà du détroit d'Ormuz jusqu'au mouillage de Fujaïrah"
+    "iran widens shipping attacks beyond hormuz to fujairah anchorage": "L'Iran étend ses attaques contre les navires au-delà du détroit d'Ormuz jusqu'au mouillage de Fujaïrah",
+    "boe to hike rates to 4.25% on december 17, majority view flips from hold - reuters": "La Banque d'Angleterre devrait relever ses taux à 4,25 % le 17 décembre, l'opinion majoritaire s'étant inversée par rapport à une position de statu quo - Reuters"
   },
   "seen_titles": {
     "f7eea10dc49097a7f6bf8517cb27a9de5106ac5ddc1e1101d6426e45b9a47d6a": "2026-12-11T18:25:44.750037Z",
     "7384735404511846bae4e943818e4a657f6a8d8b3ebf585194c095dbc0f0c8e6": "2026-12-11T20:20:49.027330Z",
     "f01486b13e1740f6dffe7ff82fa6161e625222c7ec841d7f695c0e7a1beb1f3b": "2026-12-11T21:01:06.619913Z",
     "ed77bd19a2da812208c36fe76a44f4699c351d237e5b36c469f56eb710d669c3": "2026-12-11T21:05:31.559666Z",
-    "3bfc557d7c57a09bd66acd9e3b0557b1950eecc07aecd63ceb5a812e4a656709": "2026-12-12T16:45:42.430037Z"
+    "3bfc557d7c57a09bd66acd9e3b0557b1950eecc07aecd63ceb5a812e4a656709": "2026-12-12T16:45:42.430037Z",
+    "6daa17975854f72b0ed63581ab154f0a5a2d5a35c1374d9a7bb9fbe86ef4d6bc": "2026-12-12T16:50:40.884287Z"
   },
-  "seen_events": {}
+  "seen_events": {
+    "rates:boe:raise:2026-12-11|adc49746c8683f0f696940d4407bdc321e91f2ddec71223b8302ffdac78492e6": {
+      "sent_at": "2026-12-12T16:50:40.884302Z",
+      "value": {
+        "rate": "4.25"
+      },
+      "base": "rates:boe:raise:2026-12-11"
+    }
+  }
 }
