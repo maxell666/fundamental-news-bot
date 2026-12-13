@@ -1993,17 +1993,8 @@
     "vietnam to scrap tariffs on us industrial goods under trade deal": "Le Vietnam va supprimer les droits de douane sur les produits industriels américains dans le cadre d'un accord commercial"
   },
   "seen_titles": {
-    "6daa17975854f72b0ed63581ab154f0a5a2d5a35c1374d9a7bb9fbe86ef4d6bc": "2026-12-12T16:50:40.884287Z",
     "54ae1674c109dcab48e6145195a161e99e8de56c547d762ef2ef2219d325460b": "2026-12-13T00:45:40.889943Z",
     "605bc5730d2cad166c862d659da7a6c3efefd3fec661a0f5182c48ce753dd49a": "2026-12-13T15:35:44.155626Z"
   },
-  "seen_events": {
-    "rates:boe:raise:2026-12-11|adc49746c8683f0f696940d4407bdc321e91f2ddec71223b8302ffdac78492e6": {
-      "sent_at": "2026-12-12T16:50:40.884302Z",
-      "value": {
-        "rate": "4.25"
-      },
-      "base": "rates:boe:raise:2026-12-11"
-    }
-  }
+  "seen_events": {}
 }
