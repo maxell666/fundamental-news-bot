@@ -1041,7 +1041,9 @@
     "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
     "https://www.investing.com/news/economy-news/us-stock-futures-muted-as-ai-stocks-steady-after-selloff-5084882",
-    "https://investinglive.com/news/goldman-sachs-trims-2027-us-gdp-forecast-to-2-0-from-2-3/"
+    "https://investinglive.com/news/goldman-sachs-trims-2027-us-gdp-forecast-to-2-0-from-2-3/",
+    "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2008,7 +2010,9 @@
     "boeing shares slide as ge engine fix raises fresh 777x uncertainty": "Les actions Boeing chutent alors que la réparation des moteurs GE suscite de nouvelles incertitudes concernant le 777X",
     "nasdaq rises nearly 1% as u.s. stocks kick off busy trading week with gains": "Le Nasdaq progresse de près de 1 % alors que les marchés boursiers américains entament une semaine de négociation chargée sur une note positive",
     "wall street falls with chip stocks; ai concerns persist": "Wall Street recule sous l'effet des valeurs du secteur des semi-conducteurs ; les inquiétudes liées à l'IA persistent",
-    "goldman sachs trims 2027 us gdp forecast to 2.0% from 2.3%": "Goldman Sachs revoit à la baisse ses prévisions de PIB américain pour 2027, les ramenant de 2,3 % à 2,0 %"
+    "goldman sachs trims 2027 us gdp forecast to 2.0% from 2.3%": "Goldman Sachs revoit à la baisse ses prévisions de PIB américain pour 2027, les ramenant de 2,3 % à 2,0 %",
+    "oracle stock pops on earnings beat and 80% jump in cloud revenue": "Le cours de l'action Oracle s'envole grâce à des résultats supérieurs aux prévisions et à une hausse de 80 % du chiffre d'affaires lié au cloud",
+    "wall street falls with chip stocks; ai concerns linger - reuters": "Wall Street recule sous l'effet des valeurs du secteur des semi-conducteurs ; les inquiétudes liées à l'IA persistent - Reuters"
   },
   "seen_titles": {
     "31551bb919e5c591fc00bc49bf048c44a8e4c2550fbfbb37028de5d6aaa582a9": "2026-12-13T23:10:44.733262Z",
@@ -2018,7 +2022,9 @@
     "4aac8f55506eb98ed2e2e96a2276ae5d98c55a808a2fe69007368b5db3f1979b": "2026-12-14T15:10:40.585109Z",
     "a5a009097027b3d5be6d3ca851fbe2ef715bf378f58bbe072c0b66424b736761": "2026-12-14T15:45:46.174316Z",
     "7ef6cd02d1258d1462fc48e10bb5cec23f666cc1017119cabd503ae777a044ed": "2026-12-14T20:40:48.522665Z",
-    "cb251b9100269bdf76b0973292ea5655cda8408a053e0ca1e1e2570b06c375d2": "2026-12-14T21:05:34.966243Z"
+    "cb251b9100269bdf76b0973292ea5655cda8408a053e0ca1e1e2570b06c375d2": "2026-12-14T21:05:34.966243Z",
+    "ff2292776ac0ef7bf3a0bdd7a8bb8bd2bec84e20cc10e22b8efab313d0bf77c4": "2026-12-14T21:10:43.359783Z",
+    "959eec85504671a3e772f58f10add1fe232c3c0f9db43bffbd66fef25832d34c": "2026-12-14T21:10:44.244243Z"
   },
   "seen_events": {
     "rates:boe:raise:2026-12-14|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
