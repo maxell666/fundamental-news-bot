@@ -1036,7 +1036,8 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR",
     "https://investinglive.com/central-banks/fed-s-kashkari-says-inflation-is-still-way-too-high-after-two-hikes-more-seen-in-2027/",
     "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-again-to-tackle-iran-war-inflation-risks-5084397",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ"
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ",
+    "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -1998,14 +1999,16 @@
     "vietnam to cut tariffs on us industrial goods to zero, us trade chief says - reuters": "Le Vietnam va ramener à zéro les droits de douane sur les produits industriels américains, selon le responsable américain du commerce - Reuters",
     "fed's kashkari says inflation is 'still way too high' after two hikes, more seen in 2027": "Kashkari, de la Fed, estime que l'inflation reste « bien trop élevée » après deux hausses des taux, et que d'autres sont à prévoir en 2027",
     "bank of england set to raise rates again to tackle iran war inflation risks": "La Banque d'Angleterre s'apprête à relever une nouvelle fois ses taux pour faire face aux risques d'inflation liés à la guerre en Iran",
-    "global stocks rise, euro stays near 21-month low ahead of central bank meetings - reuters": "Les marchés boursiers mondiaux progressent, l'euro reste proche de son plus bas niveau depuis 21 mois à la veille des réunions des banques centrales - Reuters"
+    "global stocks rise, euro stays near 21-month low ahead of central bank meetings - reuters": "Les marchés boursiers mondiaux progressent, l'euro reste proche de son plus bas niveau depuis 21 mois à la veille des réunions des banques centrales - Reuters",
+    "st. louis fed president musalem sees 'a few more' rate hikes to control inflation": "Le président de la Fed de Saint-Louis, M. Musalem, prévoit « encore quelques » hausses des taux d'intérêt pour maîtriser l'inflation"
   },
   "seen_titles": {
     "605bc5730d2cad166c862d659da7a6c3efefd3fec661a0f5182c48ce753dd49a": "2026-12-13T15:35:44.155626Z",
     "06c79f50fe8c7b9fcdb1f492295b306484257d3c037b274ffe904ad79d7c0583": "2026-12-13T17:45:41.878318Z",
     "31551bb919e5c591fc00bc49bf048c44a8e4c2550fbfbb37028de5d6aaa582a9": "2026-12-13T23:10:44.733262Z",
     "e5f79f73de7be6a516cc251aeb52c933506d4a7db657d433ff2b5b5f5ee91ef2": "2026-12-14T06:40:44.008056Z",
-    "af4ba5f77d33dc8f3abf49d3100d9af14c414bc1d01d527aa2769e895db968dc": "2026-12-14T10:20:41.659269Z"
+    "af4ba5f77d33dc8f3abf49d3100d9af14c414bc1d01d527aa2769e895db968dc": "2026-12-14T10:20:41.659269Z",
+    "fd27aa2f7e8a44da53eebed5fa57f55a3394d95580d5b05c508fd66c9b96e9ea": "2026-12-14T14:10:41.297308Z"
   },
   "seen_events": {
     "rates:boe:raise:2026-12-14|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
