@@ -2019,7 +2019,6 @@
     "oracle forecasts third-quarter revenue above estimates on ai cloud demand": "Oracle prévoit un chiffre d'affaires au troisième trimestre supérieur aux estimations, grâce à la demande en services cloud liés à l'IA"
   },
   "seen_titles": {
-    "e5f79f73de7be6a516cc251aeb52c933506d4a7db657d433ff2b5b5f5ee91ef2": "2026-12-14T06:40:44.008056Z",
     "af4ba5f77d33dc8f3abf49d3100d9af14c414bc1d01d527aa2769e895db968dc": "2026-12-14T10:20:41.659269Z",
     "fd27aa2f7e8a44da53eebed5fa57f55a3394d95580d5b05c508fd66c9b96e9ea": "2026-12-14T14:10:41.297308Z",
     "4aac8f55506eb98ed2e2e96a2276ae5d98c55a808a2fe69007368b5db3f1979b": "2026-12-14T15:10:40.585109Z",
@@ -2031,11 +2030,5 @@
     "d079913fe68a4d188e3652fd77a05d5f7c8b29799b548ef157f72e936ae26aff": "2026-12-14T21:20:40.113601Z",
     "b0c49f69a0387f3b675ecf834424f897b03d9af929bb9acfb8cdbe88e1f8cafe": "2026-12-14T21:20:41.407110Z"
   },
-  "seen_events": {
-    "rates:boe:raise:2026-12-14|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-14T06:40:44.008076Z",
-      "value": {},
-      "base": "rates:boe:raise:2026-12-14"
-    }
-  }
+  "seen_events": {}
 }
