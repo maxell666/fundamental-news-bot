@@ -1066,7 +1066,8 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ",
     "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
     "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
-    "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo"
+    "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
+    "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2058,7 +2059,8 @@
     "fed's williams says 'some further' policy tightening likely in 2027 - reuters": "M. Williams, de la Fed, estime qu'un « nouveau resserrement » de la politique monétaire est probable en 2027 - Reuters",
     "uk wage growth grinds to halt and unemployment rises": "La croissance des salaires au Royaume-Uni marque le pas et le chômage augmente",
     "goldman sachs shifts fed rate hike forecast to january after williams’ remarks": "Goldman Sachs repousse à janvier ses prévisions concernant la hausse des taux de la Fed, suite aux déclarations de Williams",
-    "uk inflation rate remains at 3.6%": "Le taux d'inflation au Royaume-Uni reste à 3,6 %"
+    "uk inflation rate remains at 3.6%": "Le taux d'inflation au Royaume-Uni reste à 3,6 %",
+    "uk inflation unexpectedly holds at 3.6% in november": "L'inflation au Royaume-Uni se maintient de manière inattendue à 3,6 % en novembre"
   },
   "seen_titles": {
     "6b7181df932f39f66d6e66f40c46e9d53b4ddcb6a8927a64858082bdb592d42f": "2026-12-15T08:25:32.694830Z",
@@ -2079,13 +2081,22 @@
     "f258aed08cd1d5d64e5636f08d67cb074bd6306ed6509fac5f19db04ab9c5cef": "2026-12-15T23:45:40.905157Z",
     "d116758307db5c244bff6b8cb2a20175aa257f5016ed2f40b030c4a63fcee1a8": "2026-12-16T00:05:31.535471Z",
     "c4c66ab6a819bb90d8e17b56dbf976ebd4ff8fdefc9a0d1c9a00ded2f1113e88": "2026-12-16T05:10:37.253215Z",
-    "73b2c7354a87d5e4d405cec5c9643021fe335ee06977268ba067a0f1cb16edd8": "2026-12-16T07:15:41.965141Z"
+    "73b2c7354a87d5e4d405cec5c9643021fe335ee06977268ba067a0f1cb16edd8": "2026-12-16T07:15:41.965141Z",
+    "18a924c38bc1e675834622fc4da402f679fea7597577ced12c5bf4dc17baa81c": "2026-12-16T07:30:54.637191Z"
   },
   "seen_events": {
     "inflation:uk:headline|6a1470f1ddbe69c187466913fdef3e3c4c7d412417921ad6e52c91f10e404dbf": {
       "sent_at": "2026-12-16T07:15:41.965161Z",
       "value": {
         "rate": "3.6"
+      },
+      "base": "inflation:uk:headline"
+    },
+    "inflation:uk:headline|cfa1cb986bfd6e975e6625caba32fd91be1fd4ef4ffbd4e4d2e73c10d2989700": {
+      "sent_at": "2026-12-16T07:30:54.637212Z",
+      "value": {
+        "rate": "3.6",
+        "period": "2026-11"
       },
       "base": "inflation:uk:headline"
     }
