@@ -1067,7 +1067,8 @@
     "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
     "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
     "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
-    "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075"
+    "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
+    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2077,7 +2078,8 @@
     "d116758307db5c244bff6b8cb2a20175aa257f5016ed2f40b030c4a63fcee1a8": "2026-12-16T00:05:31.535471Z",
     "c4c66ab6a819bb90d8e17b56dbf976ebd4ff8fdefc9a0d1c9a00ded2f1113e88": "2026-12-16T05:10:37.253215Z",
     "73b2c7354a87d5e4d405cec5c9643021fe335ee06977268ba067a0f1cb16edd8": "2026-12-16T07:15:41.965141Z",
-    "18a924c38bc1e675834622fc4da402f679fea7597577ced12c5bf4dc17baa81c": "2026-12-16T07:30:54.637191Z"
+    "18a924c38bc1e675834622fc4da402f679fea7597577ced12c5bf4dc17baa81c": "2026-12-16T07:30:54.637191Z",
+    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-16T11:50:49.046695Z"
   },
   "seen_events": {
     "inflation:uk:headline|6a1470f1ddbe69c187466913fdef3e3c4c7d412417921ad6e52c91f10e404dbf": {
@@ -2094,6 +2096,11 @@
         "period": "2026-11"
       },
       "base": "inflation:uk:headline"
+    },
+    "rates:fed:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-16T11:50:49.046716Z",
+      "value": {},
+      "base": "rates:fed:raise:2026-12-16"
     }
   }
 }
