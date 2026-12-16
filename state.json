@@ -1068,7 +1068,8 @@
     "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
     "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo",
     "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
-    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590"
+    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5089590",
+    "https://www.investing.com/news/economy-news/fed-survey-shows-cfos-expect-higher-inflation-in-2027-5089869"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2061,7 +2062,8 @@
     "uk wage growth grinds to halt and unemployment rises": "La croissance des salaires au Royaume-Uni marque le pas et le chômage augmente",
     "goldman sachs shifts fed rate hike forecast to january after williams’ remarks": "Goldman Sachs repousse à janvier ses prévisions concernant la hausse des taux de la Fed, suite aux déclarations de Williams",
     "uk inflation rate remains at 3.6%": "Le taux d'inflation au Royaume-Uni reste à 3,6 %",
-    "uk inflation unexpectedly holds at 3.6% in november": "L'inflation au Royaume-Uni se maintient de manière inattendue à 3,6 % en novembre"
+    "uk inflation unexpectedly holds at 3.6% in november": "L'inflation au Royaume-Uni se maintient de manière inattendue à 3,6 % en novembre",
+    "fed survey shows cfos expect higher inflation in 2027": "Une enquête de la Fed révèle que les directeurs financiers s'attendent à une hausse de l'inflation en 2027"
   },
   "seen_titles": {
     "550ceafe6e9c854a895365992afa977973d30e43536121e71f2644c9d49a7e65": "2026-12-15T14:05:31.923781Z",
@@ -2079,7 +2081,8 @@
     "c4c66ab6a819bb90d8e17b56dbf976ebd4ff8fdefc9a0d1c9a00ded2f1113e88": "2026-12-16T05:10:37.253215Z",
     "73b2c7354a87d5e4d405cec5c9643021fe335ee06977268ba067a0f1cb16edd8": "2026-12-16T07:15:41.965141Z",
     "18a924c38bc1e675834622fc4da402f679fea7597577ced12c5bf4dc17baa81c": "2026-12-16T07:30:54.637191Z",
-    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-16T11:50:49.046695Z"
+    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-16T11:50:49.046695Z",
+    "5ab359133d56325c191dd9627ae22d2a84d5752e930177accd64e870c70b1cd6": "2026-12-16T12:50:43.288899Z"
   },
   "seen_events": {
     "inflation:uk:headline|6a1470f1ddbe69c187466913fdef3e3c4c7d412417921ad6e52c91f10e404dbf": {
