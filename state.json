@@ -1086,7 +1086,8 @@
     "https://investinglive.com/news/eurozone-november-final-cpi-3-7-vs-3-7-y-y-prelim/",
     "https://investinglive.com/news/eurozone-inflation-eases-as-wage-growth-picks-up-ahead-of-ecb-decision/",
     "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "https://www.investing.com/news/stock-market-news/moderna-stock-soars-on-encouraging-interim-bladder-cancer-vaccine-data-with-merck-5092382"
+    "https://www.investing.com/news/stock-market-news/moderna-stock-soars-on-encouraging-interim-bladder-cancer-vaccine-data-with-merck-5092382",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTY3emtxamRPMUg3cV91ZlZWOFppSS0xWTU5dkZGQ0dMaTRkTHkybFptTU5QeHduNjBOWFZ4S1BPMGVwYnF4ajdmQlYwcnFPUmpTdEhWRjYyR285WGNfU2tZX3JnTXl0S1kyYmNCRk9ieEdhU1d1dkZWbVRpaEJJaWJCYU0wYWhkbzlBdGtSdlNoZklGRWNiXzdwdw"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2097,10 +2098,10 @@
     "eurozone november final cpi +3.7% vs +3.7% y/y prelim": "IPC définitif de la zone euro pour novembre : +3,7 % contre +3,7 % en glissement annuel (chiffre préliminaire)",
     "eurozone inflation eases as wage growth picks up ahead of ecb decision": "L'inflation dans la zone euro ralentit alors que la croissance des salaires s'accélère à la veille de la décision de la BCE",
     "bank of england holds interest rates at 4%, against expectations": "La Banque d'Angleterre maintient ses taux d'intérêt à 4 %, contrairement aux prévisions",
-    "moderna stock soars on encouraging interim bladder cancer vaccine data with merck": "Le cours de l'action Moderna s'envole grâce aux résultats intermédiaires encourageants obtenus avec Merck concernant un vaccin contre le cancer de la vessie"
+    "moderna stock soars on encouraging interim bladder cancer vaccine data with merck": "Le cours de l'action Moderna s'envole grâce aux résultats intermédiaires encourageants obtenus avec Merck concernant un vaccin contre le cancer de la vessie",
+    "fed survey shows cfos expect higher inflation in 2027 - reuters": "Une enquête de la Fed révèle que les directeurs financiers s'attendent à une hausse de l'inflation en 2027 - Reuters"
   },
   "seen_titles": {
-    "5ab359133d56325c191dd9627ae22d2a84d5752e930177accd64e870c70b1cd6": "2026-12-16T12:50:43.288899Z",
     "e116186a93fb80bf60e97b02cf0d83ac7db3d9a59533ebfb06823081e8987dd3": "2026-12-16T14:10:43.325735Z",
     "68f3a2b20bee8719272b441dc48278ff32e9ce32fc78b1fe2d24982ef4f95ceb": "2026-12-16T14:10:44.828042Z",
     "7e8b644f3ba11d68fa0d2678a7add73537e2ad64a18c24f60149075cb6b9a5d1": "2026-12-16T14:25:33.447344Z",
@@ -2117,7 +2118,8 @@
     "6a7a3efa6ddb40d6495a0d0c0f2b59b94cf569c1c0088045b58461f8c218316a": "2026-12-17T10:05:32.714316Z",
     "cc8e2ca0f803fc8fd5b87aef505a9190883652ce85efdc16371987c4833a75b9": "2026-12-17T11:05:37.890450Z",
     "5c4925589fd1f9d30f2fb1c223ca0d7db026faaa032e873ec1eaba48585c787d": "2026-12-17T12:05:40.095036Z",
-    "ebb5539a05f9d2b10f16f180fb995d9b38c17b0a75ddc6e0859469287d8db2fb": "2026-12-17T12:30:59.493925Z"
+    "ebb5539a05f9d2b10f16f180fb995d9b38c17b0a75ddc6e0859469287d8db2fb": "2026-12-17T12:30:59.493925Z",
+    "5ab359133d56325c191dd9627ae22d2a84d5752e930177accd64e870c70b1cd6": "2026-12-17T12:55:35.192589Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
