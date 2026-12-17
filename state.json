@@ -1084,7 +1084,8 @@
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ",
     "https://www.investing.com/news/stock-market-news/essilorluxottica-stock-goldman-sachs-cuts-price-target-on-weaker-expected-revenue-growth-93CH-5091978",
     "https://investinglive.com/news/eurozone-november-final-cpi-3-7-vs-3-7-y-y-prelim/",
-    "https://investinglive.com/news/eurozone-inflation-eases-as-wage-growth-picks-up-ahead-of-ecb-decision/"
+    "https://investinglive.com/news/eurozone-inflation-eases-as-wage-growth-picks-up-ahead-of-ecb-decision/",
+    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2093,7 +2094,8 @@
     "us stocks jump with tech; us yields, dollar also rise - reuters": "Les actions américaines bondissent grâce au secteur technologique ; les taux américains et le dollar progressent également - Reuters",
     "essilorluxottica stock: goldman sachs cuts price target on weaker expected revenue growth": "Action EssilorLuxottica : Goldman Sachs abaisse son objectif de cours en raison d'une croissance du chiffre d'affaires qui s'annonce plus faible",
     "eurozone november final cpi +3.7% vs +3.7% y/y prelim": "IPC définitif de la zone euro pour novembre : +3,7 % contre +3,7 % en glissement annuel (chiffre préliminaire)",
-    "eurozone inflation eases as wage growth picks up ahead of ecb decision": "L'inflation dans la zone euro ralentit alors que la croissance des salaires s'accélère à la veille de la décision de la BCE"
+    "eurozone inflation eases as wage growth picks up ahead of ecb decision": "L'inflation dans la zone euro ralentit alors que la croissance des salaires s'accélère à la veille de la décision de la BCE",
+    "bank of england holds interest rates at 4%, against expectations": "La Banque d'Angleterre maintient ses taux d'intérêt à 4 %, contrairement aux prévisions"
   },
   "seen_titles": {
     "5ab359133d56325c191dd9627ae22d2a84d5752e930177accd64e870c70b1cd6": "2026-12-16T12:50:43.288899Z",
@@ -2111,7 +2113,8 @@
     "35beb04b2c7358254609b0668a7f3dadb685267da272fc9b55d2f26c9c073401": "2026-12-17T04:40:39.539723Z",
     "d84d62bec172cc9365558dcbf8c4969fcec32d488c71b11996f5653b480182df": "2026-12-17T10:01:06.342426Z",
     "6a7a3efa6ddb40d6495a0d0c0f2b59b94cf569c1c0088045b58461f8c218316a": "2026-12-17T10:05:32.714316Z",
-    "cc8e2ca0f803fc8fd5b87aef505a9190883652ce85efdc16371987c4833a75b9": "2026-12-17T11:05:37.890450Z"
+    "cc8e2ca0f803fc8fd5b87aef505a9190883652ce85efdc16371987c4833a75b9": "2026-12-17T11:05:37.890450Z",
+    "5c4925589fd1f9d30f2fb1c223ca0d7db026faaa032e873ec1eaba48585c787d": "2026-12-17T12:05:40.095036Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
@@ -2123,6 +2126,13 @@
       "sent_at": "2026-12-17T00:31:04.739186Z",
       "value": {},
       "base": "rates:boe:raise:2026-12-17"
+    },
+    "rates:boe:hold:2026-12-17|6d20be6b281da87f5acae3632a8ecefcd020dbfac66f1f16a1fc39044765839b": {
+      "sent_at": "2026-12-17T12:05:40.095055Z",
+      "value": {
+        "rate": "4"
+      },
+      "base": "rates:boe:hold:2026-12-17"
     }
   }
 }
