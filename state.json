@@ -1108,7 +1108,9 @@
     "https://www.investing.com/news/earnings/micron-earnings-beat-by-149-revenue-topped-estimates-5093501",
     "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
     "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
-    "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/"
+    "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/",
+    "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
+    "https://www.investing.com/news/commodities-news/oil-extends-climb-on-iran-shipping-attacks-surprise-us-inventory-draw-5091350"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2141,7 +2143,9 @@
     "micron earnings beat by $1.49, revenue topped estimates": "Les bénéfices de Micron ont dépassé les prévisions de 1,49 dollar, tandis que son chiffre d'affaires a dépassé les estimations",
     "micron forecasts second-quarter revenue above estimates on steady memory chip demand": "Micron prévoit pour le deuxième trimestre un chiffre d'affaires supérieur aux estimations, grâce à une demande soutenue en puces mémoire",
     "stocks surge, nasdaq jumps about 4% as tech powers rally": "Les actions s'envolent, le Nasdaq bondit d'environ 4 % grâce à la forte hausse du secteur technologique",
-    "investinglive americas market news wrap: nvidia leads a monster stock market rebound": "investingLive : tour d'horizon des actualités boursières en Amérique : Nvidia à la tête d'un rebond boursier spectaculaire"
+    "investinglive americas market news wrap: nvidia leads a monster stock market rebound": "investingLive : tour d'horizon des actualités boursières en Amérique : Nvidia à la tête d'un rebond boursier spectaculaire",
+    "nasdaq rises 4% as ai-linked shares rally, euro up after ecb hike": "Le Nasdaq progresse de 4 % grâce à la remontée des titres liés à l'IA ; l'euro s'apprécie après la hausse des taux de la BCE",
+    "oil gains nearly 4%, settles at highest level in a week amid surge in ship attacks": "Le prix du pétrole progresse de près de 4 % et clôture à son plus haut niveau depuis une semaine, sur fond de recrudescence des attaques contre des navires"
   },
   "seen_titles": {
     "eb00c12a9d75ca0d234090127b9df2cdd567c8778011d814ae739db34d069082": "2026-12-16T23:25:35.547645Z",
@@ -2173,7 +2177,9 @@
     "f5f2bb84008b704dc16f3e02442d9a9e33f6c07820e97e0163ab41f433857838": "2026-12-17T21:20:45.485026Z",
     "bc8a0cbf7a270bc5e21f0f88b7cd26c7d88c18136300f6288d9e42b78e06b69b": "2026-12-17T21:20:46.441962Z",
     "b731d999d526e3e071dc07c0fefb8be2bc6fcb73cfccf9cc91770a60ef084f92": "2026-12-17T21:20:47.334054Z",
-    "72c692d2747f891037bf89a849eba2f46aea14748557612b7178d827378ba00a": "2026-12-17T22:05:50.877273Z"
+    "72c692d2747f891037bf89a849eba2f46aea14748557612b7178d827378ba00a": "2026-12-17T22:05:50.877273Z",
+    "4773ff012b83ca0222d53087b7f9d11e43441414e2bcaef640c73fb0851603f9": "2026-12-17T22:40:42.650737Z",
+    "63b2b70aeb406cae3ce452e5e552451e916e36c5e993ff0580fc915958d500b2": "2026-12-17T22:40:43.750704Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
