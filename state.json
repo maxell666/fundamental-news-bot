@@ -2090,7 +2090,6 @@
     "us stocks jump with tech; us yields, dollar also rise - reuters": "Les actions américaines bondissent grâce au secteur technologique ; les taux américains et le dollar progressent également - Reuters"
   },
   "seen_titles": {
-    "73b2c7354a87d5e4d405cec5c9643021fe335ee06977268ba067a0f1cb16edd8": "2026-12-16T07:15:41.965141Z",
     "18a924c38bc1e675834622fc4da402f679fea7597577ced12c5bf4dc17baa81c": "2026-12-16T07:30:54.637191Z",
     "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-16T11:50:49.046695Z",
     "5ab359133d56325c191dd9627ae22d2a84d5752e930177accd64e870c70b1cd6": "2026-12-16T12:50:43.288899Z",
@@ -2108,13 +2107,6 @@
     "35beb04b2c7358254609b0668a7f3dadb685267da272fc9b55d2f26c9c073401": "2026-12-17T04:40:39.539723Z"
   },
   "seen_events": {
-    "inflation:uk:headline|6a1470f1ddbe69c187466913fdef3e3c4c7d412417921ad6e52c91f10e404dbf": {
-      "sent_at": "2026-12-16T07:15:41.965161Z",
-      "value": {
-        "rate": "3.6"
-      },
-      "base": "inflation:uk:headline"
-    },
     "inflation:uk:headline|cfa1cb986bfd6e975e6625caba32fd91be1fd4ef4ffbd4e4d2e73c10d2989700": {
       "sent_at": "2026-12-16T07:30:54.637212Z",
       "value": {
