@@ -1104,7 +1104,10 @@
     "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
     "https://www.investing.com/news/economy-news/ecb-raises-rates-and-opens-door-to-further-hike-as-inflation-rises-5093243",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs",
-    "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+    "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+    "https://www.investing.com/news/earnings/micron-earnings-beat-by-149-revenue-topped-estimates-5093501",
+    "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
+    "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2133,7 +2136,10 @@
     "boe rate pause, ecb hike open door to possible policy divergence from fed": "La pause de la Banque d'Angleterre en matière de taux et la hausse de la BCE ouvrent la voie à une éventuelle divergence de politique monétaire par rapport à la Fed",
     "ecb raises rates and opens door to further hike as inflation rises": "La BCE relève ses taux et laisse entrevoir de nouvelles hausses face à la montée de l'inflation",
     "stocks surge, nasdaq jumps nearly 4% as tech rally heats up - reuters": "Les actions s'envolent, le Nasdaq bondit de près de 4 % alors que la reprise du secteur technologique s'accélère - Reuters",
-    "micron beats on earnings as revenue more than quadruples": "Micron dépasse les prévisions de bénéfices alors que son chiffre d'affaires a plus que quadruplé"
+    "micron beats on earnings as revenue more than quadruples": "Micron dépasse les prévisions de bénéfices alors que son chiffre d'affaires a plus que quadruplé",
+    "micron earnings beat by $1.49, revenue topped estimates": "Les bénéfices de Micron ont dépassé les prévisions de 1,49 dollar, tandis que son chiffre d'affaires a dépassé les estimations",
+    "micron forecasts second-quarter revenue above estimates on steady memory chip demand": "Micron prévoit pour le deuxième trimestre un chiffre d'affaires supérieur aux estimations, grâce à une demande soutenue en puces mémoire",
+    "stocks surge, nasdaq jumps about 4% as tech powers rally": "Les actions s'envolent, le Nasdaq bondit d'environ 4 % grâce à la forte hausse du secteur technologique"
   },
   "seen_titles": {
     "6814c404ede5878d81131da20f6b8a899705afa854c013dc31a075e1dbb12822": "2026-12-16T21:40:43.795737Z",
@@ -2162,7 +2168,10 @@
     "5a5cbb88e527b841b8f46cae9460db9410e88ca2a9c116c0e8c24f6646edeccc": "2026-12-17T17:50:52.221770Z",
     "ac262a65ccd8d9977c1b901a55926543ebaf158be5467c9438d1d07ced1dc8d9": "2026-12-17T18:10:47.920810Z",
     "adc1861a37e476ea1135b18ff6e6992376d8add0799fd9dac3cbc35d15c2ff2c": "2026-12-17T20:05:41.193365Z",
-    "9649d966ed1c1538f9a42a51843a57f08b3159949c523827ff58eb129d7a3f1e": "2026-12-17T21:16:03.639683Z"
+    "9649d966ed1c1538f9a42a51843a57f08b3159949c523827ff58eb129d7a3f1e": "2026-12-17T21:16:03.639683Z",
+    "f5f2bb84008b704dc16f3e02442d9a9e33f6c07820e97e0163ab41f433857838": "2026-12-17T21:20:45.485026Z",
+    "bc8a0cbf7a270bc5e21f0f88b7cd26c7d88c18136300f6288d9e42b78e06b69b": "2026-12-17T21:20:46.441962Z",
+    "b731d999d526e3e071dc07c0fefb8be2bc6fcb73cfccf9cc91770a60ef084f92": "2026-12-17T21:20:47.334054Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
