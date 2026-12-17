@@ -1093,7 +1093,8 @@
     "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688",
     "https://www.investing.com/news/stock-market-news/wells-fargo-cuts-micron-price-target-39-ahead-of-earnings-5092627",
     "https://www.investing.com/news/economy-news/instant-view-ecb-raises-rates-for-third-time-this-year-5092678",
-    "https://investinglive.com/central-banks/fed-s-hammack-sees-a-few-more-rate-hikes-in-2027-as-concerns-over-inflationary-mindset-grow/"
+    "https://investinglive.com/central-banks/fed-s-hammack-sees-a-few-more-rate-hikes-in-2027-as-concerns-over-inflationary-mindset-grow/",
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2111,7 +2112,8 @@
     "moderna and merck say mid-stage bladder cancer vaccine trial results encouraging, shares jump": "Moderna et Merck annoncent des résultats encourageants pour leur essai clinique de phase intermédiaire sur un vaccin contre le cancer de la vessie ; leurs actions s'envolent",
     "wells fargo cuts micron price target 39% ahead of earnings": "Wells Fargo abaisse de 39 % son objectif de cours pour Micron avant la publication des résultats",
     "ecb raises rates for third time this year": "La BCE relève ses taux pour la troisième fois cette année",
-    "fed’s hammack sees a few more rate hikes in 2027 as concerns over inflationary mindset grow": "M. Hammack, de la Fed, prévoit quelques hausses supplémentaires des taux en 2027, alors que les inquiétudes concernant la mentalité inflationniste s'intensifient"
+    "fed’s hammack sees a few more rate hikes in 2027 as concerns over inflationary mindset grow": "M. Hammack, de la Fed, prévoit quelques hausses supplémentaires des taux en 2027, alors que les inquiétudes concernant la mentalité inflationniste s'intensifient",
+    "u.s. stocks surge at the open as revived ai optimism boosts tech stocks": "Les actions américaines s'envolent à l'ouverture, l'optimisme retrouvé autour de l'IA stimulant les valeurs technologiques"
   },
   "seen_titles": {
     "49d03fb9c144f661e2ec2a868e5ecb5a943592bc3960f39bcd60708ff030cd57": "2026-12-16T15:10:38.121780Z",
@@ -2134,7 +2136,8 @@
     "96b3c5057698c1ce2f744e832badae8f9a995e756d362954e7f0c9a3ab85646d": "2026-12-17T13:45:47.261758Z",
     "f14dd33d8775511a950c75a27f5fdcca5714fd0e069ba945800a9fb3a81601bb": "2026-12-17T13:45:48.149722Z",
     "7eba743931027fa3cd83fe0314e7d29512d7cf5cda3b438325974eebf524f844": "2026-12-17T14:05:41.455264Z",
-    "4205298d209a2967898df99bb34b6ade372bb9a161def135833cc39449f1e3bb": "2026-12-17T14:05:42.584909Z"
+    "4205298d209a2967898df99bb34b6ade372bb9a161def135833cc39449f1e3bb": "2026-12-17T14:05:42.584909Z",
+    "0f473055522a2a79bf45a0a576ce95aaf7ed21f090aefdbb91047c8a7c98d517": "2026-12-17T14:50:55.465347Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
