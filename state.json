@@ -1079,7 +1079,8 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3BLRV9PT2NXMXNkQW5hNEJiYmVjQzQ0bHhLU20yNHVfaFBXSzAwOTQ0bXZmM3RqSi1VNGN1RU5EeUhrOGs4STMzRUNMTnVzN1FZcXJuTnNhOWZueEZBeDJrV2ctMGo1UGhiM2x3R1dLdnRZTHphd0l3SDVBLTRGYlFGTGpVYVRxdmJDMWszR04zMEljWUdUTE9DV09kMlFfaUJnZzB2cVFmZjZXNjRRTA",
     "https://www.investing.com/news/economy-news/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap-5089522",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA",
-    "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253"
+    "https://www.investing.com/news/economy-news/ecb-to-hike-rates-again-as-investors-look-ahead-to-2027-5091253",
+    "https://www.investing.com/news/economy-news/bank-of-england-set-to-raise-rates-even-as-slowdown-signs-gather-5091335"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2083,7 +2084,8 @@
     "fed's bowman says she is closely watching inflation for clues for next rate move - reuters": "Mme Bowman, de la Fed, déclare surveiller de près l'inflation pour y trouver des indices sur la prochaine décision en matière de taux - Reuters",
     "us stocks jump, powered by tech shares": "Les actions américaines bondissent, portées par les valeurs technologiques",
     "us stocks rally, powered by tech shares - reuters": "Les actions américaines rebondissent, portées par les valeurs technologiques - Reuters",
-    "ecb to hike rates again as investors look ahead to 2027": "La BCE s'apprête à relever à nouveau ses taux alors que les investisseurs se tournent vers 2027"
+    "ecb to hike rates again as investors look ahead to 2027": "La BCE s'apprête à relever à nouveau ses taux alors que les investisseurs se tournent vers 2027",
+    "bank of england set to raise rates even as slowdown signs gather": "La Banque d'Angleterre s'apprête à relever ses taux malgré la multiplication des signes de ralentissement"
   },
   "seen_titles": {
     "c4c66ab6a819bb90d8e17b56dbf976ebd4ff8fdefc9a0d1c9a00ded2f1113e88": "2026-12-16T05:10:37.253215Z",
@@ -2100,7 +2102,8 @@
     "c8a0f7b0c71a5927f34a101fc6f03681cc9ed3eb0de49c79a1bc1dc5f107537c": "2026-12-16T17:35:38.144528Z",
     "eee47910eae43dbb35c70e9af1ee08fae1af7f8dd777f5e1be0d68b364bbc633": "2026-12-16T20:10:40.236715Z",
     "6814c404ede5878d81131da20f6b8a899705afa854c013dc31a075e1dbb12822": "2026-12-16T21:40:43.795737Z",
-    "eb00c12a9d75ca0d234090127b9df2cdd567c8778011d814ae739db34d069082": "2026-12-16T23:25:35.547645Z"
+    "eb00c12a9d75ca0d234090127b9df2cdd567c8778011d814ae739db34d069082": "2026-12-16T23:25:35.547645Z",
+    "f2d383b9a2ca41b1903f304065f0b73fa7dd3b97dd9183e813d7abcd14744fc4": "2026-12-17T00:31:04.739168Z"
   },
   "seen_events": {
     "inflation:uk:headline|6a1470f1ddbe69c187466913fdef3e3c4c7d412417921ad6e52c91f10e404dbf": {
@@ -2127,6 +2130,11 @@
       "sent_at": "2026-12-16T23:25:35.547661Z",
       "value": {},
       "base": "rates:ecb:raise:2026-12-16"
+    },
+    "rates:boe:raise:2026-12-17|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-17T00:31:04.739186Z",
+      "value": {},
+      "base": "rates:boe:raise:2026-12-17"
     }
   }
 }
