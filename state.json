@@ -1101,7 +1101,8 @@
     "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y",
     "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
-    "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231"
+    "https://www.investing.com/news/economy-news/boe-rate-pause-ecb-hike-open-door-to-possible-policy-divergence-from-fed-5093231",
+    "https://www.investing.com/news/economy-news/ecb-raises-rates-and-opens-door-to-further-hike-as-inflation-rises-5093243"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2127,7 +2128,8 @@
     "oil prices surge 3% as iran escalates attacks on middle east tankers": "Les cours du pétrole bondissent de 3 % alors que l'Iran intensifie ses attaques contre des pétroliers au Moyen-Orient",
     "eu sanctions russian businessman who helped fund trump jr's bahamas wedding - reuters": "L'UE sanctionne un homme d'affaires russe qui a contribué au financement du mariage de Donald Trump Jr. aux Bahamas - Reuters",
     "nvidia shares jump as lutnick defends china chip controls": "Les actions de Nvidia s'envolent alors que Lutnick défend les mesures de contrôle sur les puces destinées à la Chine",
-    "boe rate pause, ecb hike open door to possible policy divergence from fed": "La pause de la Banque d'Angleterre en matière de taux et la hausse de la BCE ouvrent la voie à une éventuelle divergence de politique monétaire par rapport à la Fed"
+    "boe rate pause, ecb hike open door to possible policy divergence from fed": "La pause de la Banque d'Angleterre en matière de taux et la hausse de la BCE ouvrent la voie à une éventuelle divergence de politique monétaire par rapport à la Fed",
+    "ecb raises rates and opens door to further hike as inflation rises": "La BCE relève ses taux et laisse entrevoir de nouvelles hausses face à la montée de l'inflation"
   },
   "seen_titles": {
     "eee47910eae43dbb35c70e9af1ee08fae1af7f8dd777f5e1be0d68b364bbc633": "2026-12-16T20:10:40.236715Z",
@@ -2154,7 +2156,8 @@
     "28703ac45bdb0475cda9735744cdbca7b9a73e7b84f56bbe8c6b2565ff801c43": "2026-12-17T16:15:48.826230Z",
     "d03a6a08ec74bc89f39204dff1e25d9f9fb3c0824c58858db798ea3f669ca017": "2026-12-17T16:45:54.819376Z",
     "285a4c777c52e1efdbfc9543aefa4ef641c419be774763afaf1b227f51391a5e": "2026-12-17T17:30:57.355257Z",
-    "5a5cbb88e527b841b8f46cae9460db9410e88ca2a9c116c0e8c24f6646edeccc": "2026-12-17T17:50:52.221770Z"
+    "5a5cbb88e527b841b8f46cae9460db9410e88ca2a9c116c0e8c24f6646edeccc": "2026-12-17T17:50:52.221770Z",
+    "ac262a65ccd8d9977c1b901a55926543ebaf158be5467c9438d1d07ced1dc8d9": "2026-12-17T18:10:47.920810Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
