@@ -1091,7 +1091,9 @@
     "https://www.investing.com/news/economy-news/feds-hammack-says-a-few-more-rate-hikes-needed-5092442",
     "https://www.investing.com/news/economy-news/ecb-raises-interest-rates-amid-persistent-energy-price-shock-5092576",
     "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688",
-    "https://www.investing.com/news/stock-market-news/wells-fargo-cuts-micron-price-target-39-ahead-of-earnings-5092627"
+    "https://www.investing.com/news/stock-market-news/wells-fargo-cuts-micron-price-target-39-ahead-of-earnings-5092627",
+    "https://www.investing.com/news/economy-news/instant-view-ecb-raises-rates-for-third-time-this-year-5092678",
+    "https://investinglive.com/central-banks/fed-s-hammack-sees-a-few-more-rate-hikes-in-2027-as-concerns-over-inflationary-mindset-grow/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2107,7 +2109,9 @@
     "fed’s hammack says ’a few more’ rate hikes needed": "M. Hammack, de la Fed, estime que « quelques hausses supplémentaires » des taux sont nécessaires",
     "ecb raises interest rates amid \"persistent\" energy price shock": "La BCE relève ses taux d'intérêt face à un choc « persistant » des prix de l'énergie",
     "moderna and merck say mid-stage bladder cancer vaccine trial results encouraging, shares jump": "Moderna et Merck annoncent des résultats encourageants pour leur essai clinique de phase intermédiaire sur un vaccin contre le cancer de la vessie ; leurs actions s'envolent",
-    "wells fargo cuts micron price target 39% ahead of earnings": "Wells Fargo abaisse de 39 % son objectif de cours pour Micron avant la publication des résultats"
+    "wells fargo cuts micron price target 39% ahead of earnings": "Wells Fargo abaisse de 39 % son objectif de cours pour Micron avant la publication des résultats",
+    "ecb raises rates for third time this year": "La BCE relève ses taux pour la troisième fois cette année",
+    "fed’s hammack sees a few more rate hikes in 2027 as concerns over inflationary mindset grow": "M. Hammack, de la Fed, prévoit quelques hausses supplémentaires des taux en 2027, alors que les inquiétudes concernant la mentalité inflationniste s'intensifient"
   },
   "seen_titles": {
     "e116186a93fb80bf60e97b02cf0d83ac7db3d9a59533ebfb06823081e8987dd3": "2026-12-16T14:10:43.325735Z",
@@ -2131,7 +2135,9 @@
     "a87b4ce664b7ff7503736483e82547bb356180e6335d999c9f96463a396b9f61": "2026-12-17T13:10:41.491369Z",
     "803cddf2c3fd1ee485245024343748c0c7a852be77ef68c1788a7cb270d0f362": "2026-12-17T13:25:39.119341Z",
     "96b3c5057698c1ce2f744e832badae8f9a995e756d362954e7f0c9a3ab85646d": "2026-12-17T13:45:47.261758Z",
-    "f14dd33d8775511a950c75a27f5fdcca5714fd0e069ba945800a9fb3a81601bb": "2026-12-17T13:45:48.149722Z"
+    "f14dd33d8775511a950c75a27f5fdcca5714fd0e069ba945800a9fb3a81601bb": "2026-12-17T13:45:48.149722Z",
+    "7eba743931027fa3cd83fe0314e7d29512d7cf5cda3b438325974eebf524f844": "2026-12-17T14:05:41.455264Z",
+    "4205298d209a2967898df99bb34b6ade372bb9a161def135833cc39449f1e3bb": "2026-12-17T14:05:42.584909Z"
   },
   "seen_events": {
     "rates:ecb:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
@@ -2154,6 +2160,13 @@
     "rates:ecb:raise:2026-12-17|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-17T13:25:39.119357Z",
       "value": {},
+      "base": "rates:ecb:raise:2026-12-17"
+    },
+    "rates:ecb:raise:2026-12-17|6e16566ab1b46ee7307381b68c5d6e806d6cba49049747b26f6d0adb0b5b25c9": {
+      "sent_at": "2026-12-17T14:05:41.455283Z",
+      "value": {
+        "change_bps": "25"
+      },
       "base": "rates:ecb:raise:2026-12-17"
     }
   }
