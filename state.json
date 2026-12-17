@@ -2096,7 +2096,6 @@
     "eurozone inflation eases as wage growth picks up ahead of ecb decision": "L'inflation dans la zone euro ralentit alors que la croissance des salaires s'accélère à la veille de la décision de la BCE"
   },
   "seen_titles": {
-    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-16T11:50:49.046695Z",
     "5ab359133d56325c191dd9627ae22d2a84d5752e930177accd64e870c70b1cd6": "2026-12-16T12:50:43.288899Z",
     "e116186a93fb80bf60e97b02cf0d83ac7db3d9a59533ebfb06823081e8987dd3": "2026-12-16T14:10:43.325735Z",
     "68f3a2b20bee8719272b441dc48278ff32e9ce32fc78b1fe2d24982ef4f95ceb": "2026-12-16T14:10:44.828042Z",
@@ -2115,11 +2114,6 @@
     "cc8e2ca0f803fc8fd5b87aef505a9190883652ce85efdc16371987c4833a75b9": "2026-12-17T11:05:37.890450Z"
   },
   "seen_events": {
-    "rates:fed:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-16T11:50:49.046716Z",
-      "value": {},
-      "base": "rates:fed:raise:2026-12-16"
-    },
     "rates:ecb:raise:2026-12-16|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-16T23:25:35.547661Z",
       "value": {},
