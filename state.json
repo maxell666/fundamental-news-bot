@@ -1120,7 +1120,8 @@
     "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
     "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
     "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
-    "https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302"
+    "https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2165,10 +2166,10 @@
     "micron shares slide as export curbs, weak china demand cloud outlook": "Le cours de l'action Micron recule alors que les restrictions à l'exportation et la faiblesse de la demande chinoise assombrissent les perspectives",
     "new york fed president williams says ai-driven inflation likely will require higher interest rates": "Le président de la Fed de New York, M. Williams, estime que l'inflation liée à l'intelligence artificielle nécessitera probablement une hausse des taux d'intérêt",
     "micron shares drop despite record quarter, strong outlook": "Les actions de Micron chutent malgré un trimestre record et des perspectives favorables",
-    "fed’s williams says demand-driven inflation calls for tighter monetary policy - cnbc": "M. Williams, de la Fed, estime que l'inflation tirée par la demande justifie un resserrement de la politique monétaire - CNBC"
+    "fed’s williams says demand-driven inflation calls for tighter monetary policy - cnbc": "M. Williams, de la Fed, estime que l'inflation tirée par la demande justifie un resserrement de la politique monétaire - CNBC",
+    "nvidia shares jump as lutnick defends china chip controls - reuters": "Les actions de Nvidia s'envolent alors que Lutnick défend les mesures de contrôle sur les puces en Chine - Reuters"
   },
   "seen_titles": {
-    "285a4c777c52e1efdbfc9543aefa4ef641c419be774763afaf1b227f51391a5e": "2026-12-17T17:30:57.355257Z",
     "5a5cbb88e527b841b8f46cae9460db9410e88ca2a9c116c0e8c24f6646edeccc": "2026-12-17T17:50:52.221770Z",
     "ac262a65ccd8d9977c1b901a55926543ebaf158be5467c9438d1d07ced1dc8d9": "2026-12-17T18:10:47.920810Z",
     "adc1861a37e476ea1135b18ff6e6992376d8add0799fd9dac3cbc35d15c2ff2c": "2026-12-17T20:05:41.193365Z",
@@ -2188,7 +2189,8 @@
     "fef369951f4056e64e79cc672f87eb7339032ca33c74730564f502b37ad3d8da": "2026-12-18T11:21:00.164603Z",
     "c87a10dd190ab1c505389e342b637a910afe1b9cb21b1fbfc2c0fc0ac0031d13": "2026-12-18T14:40:47.595643Z",
     "d171156aa9cc2656292db95fd79d064df8126bd596873d1f4f629863a83ef488": "2026-12-18T14:55:41.485306Z",
-    "fc55567a4aef0eff27e80bb9926d1d6ac4d2eb3d112e741101baa09cd723e501": "2026-12-18T15:35:38.297952Z"
+    "fc55567a4aef0eff27e80bb9926d1d6ac4d2eb3d112e741101baa09cd723e501": "2026-12-18T15:35:38.297952Z",
+    "285a4c777c52e1efdbfc9543aefa4ef641c419be774763afaf1b227f51391a5e": "2026-12-18T17:31:00.420634Z"
   },
   "seen_events": {
     "rates:boe:raise:2026-12-17|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
