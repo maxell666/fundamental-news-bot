@@ -1117,7 +1117,8 @@
     "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
     "https://www.investing.com/news/economy-news/bundesbank-sees-sharply-higher-german-inflation-5094618",
     "https://www.investing.com/news/economy-news/ecbs-kazimir-says-more-policy-tightening-may-be-needed-5094620",
-    "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765"
+    "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
+    "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2159,7 +2160,8 @@
     "grand theft auto vi drives surprise rise in uk retail sales": "« Grand Theft Auto VI » à l'origine d'une hausse inattendue des ventes au détail au Royaume-Uni",
     "bundesbank sees sharply higher german inflation": "La Bundesbank prévoit une forte hausse de l'inflation en Allemagne",
     "ecb’s kazimir says more policy tightening may be needed": "M. Kazimir, de la BCE, estime qu'un resserrement supplémentaire de la politique monétaire pourrait s'avérer nécessaire",
-    "micron shares slide as export curbs, weak china demand cloud outlook": "Le cours de l'action Micron recule alors que les restrictions à l'exportation et la faiblesse de la demande chinoise assombrissent les perspectives"
+    "micron shares slide as export curbs, weak china demand cloud outlook": "Le cours de l'action Micron recule alors que les restrictions à l'exportation et la faiblesse de la demande chinoise assombrissent les perspectives",
+    "new york fed president williams says ai-driven inflation likely will require higher interest rates": "Le président de la Fed de New York, M. Williams, estime que l'inflation liée à l'intelligence artificielle nécessitera probablement une hausse des taux d'intérêt"
   },
   "seen_titles": {
     "0f473055522a2a79bf45a0a576ce95aaf7ed21f090aefdbb91047c8a7c98d517": "2026-12-17T14:50:55.465347Z",
@@ -2185,7 +2187,8 @@
     "3260117e34c8d304b1f6895b3ad029d24e260472b7e9918035f418f8fb81112b": "2026-12-18T10:05:37.421075Z",
     "ab614d9675a2a1d2d367a382a22c6e022137e6333e0b07d0c5dbf767dde630ae": "2026-12-18T10:15:45.242172Z",
     "ad55f0bc9a6b116b13078e95437425152cfee4cbce55c344cb586e0a5387f274": "2026-12-18T10:15:46.473906Z",
-    "fef369951f4056e64e79cc672f87eb7339032ca33c74730564f502b37ad3d8da": "2026-12-18T11:21:00.164603Z"
+    "fef369951f4056e64e79cc672f87eb7339032ca33c74730564f502b37ad3d8da": "2026-12-18T11:21:00.164603Z",
+    "c87a10dd190ab1c505389e342b637a910afe1b9cb21b1fbfc2c0fc0ac0031d13": "2026-12-18T14:40:47.595643Z"
   },
   "seen_events": {
     "rates:boe:raise:2026-12-17|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
