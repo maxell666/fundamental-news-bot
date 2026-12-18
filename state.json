@@ -2162,8 +2162,6 @@
     "micron shares slide as export curbs, weak china demand cloud outlook": "Le cours de l'action Micron recule alors que les restrictions à l'exportation et la faiblesse de la demande chinoise assombrissent les perspectives"
   },
   "seen_titles": {
-    "7eba743931027fa3cd83fe0314e7d29512d7cf5cda3b438325974eebf524f844": "2026-12-17T14:05:41.455264Z",
-    "4205298d209a2967898df99bb34b6ade372bb9a161def135833cc39449f1e3bb": "2026-12-17T14:05:42.584909Z",
     "0f473055522a2a79bf45a0a576ce95aaf7ed21f090aefdbb91047c8a7c98d517": "2026-12-17T14:50:55.465347Z",
     "73eaa6ed0464d7c0961147b996dc2aa683c8f65f9a833c98be338527980772d9": "2026-12-17T15:01:15.154910Z",
     "752c9a43d468bebcc20e9d5f17f840a416a88aaafd2f5a47df9c774685a811f2": "2026-12-17T15:50:53.006908Z",
@@ -2190,13 +2188,6 @@
     "fef369951f4056e64e79cc672f87eb7339032ca33c74730564f502b37ad3d8da": "2026-12-18T11:21:00.164603Z"
   },
   "seen_events": {
-    "rates:ecb:raise:2026-12-17|6e16566ab1b46ee7307381b68c5d6e806d6cba49049747b26f6d0adb0b5b25c9": {
-      "sent_at": "2026-12-17T14:05:41.455283Z",
-      "value": {
-        "change_bps": "25"
-      },
-      "base": "rates:ecb:raise:2026-12-17"
-    },
     "rates:boe:raise:2026-12-17|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-18T00:31:18.865882Z",
       "value": {},
