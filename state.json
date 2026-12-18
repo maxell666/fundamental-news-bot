@@ -1114,7 +1114,9 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWkxS3hiR2Z4ZWRmUWNyNE1PaVpQZDNyNDZsbHcyZ1NrTlc0a0s2ZEJwaGJCNHNHR0NobUhjNV9jTkNxV3lXSS1yLVMtSk14M2pNNFFzTmxCdy0tcFQ5WDVobTYzellVeUJJRkJsNVhodUdlUTJTXzg1RENLTGtrRDlZZExRREdxQ1hSV04tNElIaVZpUjZMS2ZUVFNtTFF2VXFDR2MxS2JmaENrd3pVUG1pajJSUkVDMlEtb2p6YU9hZw",
-    "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o"
+    "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o",
+    "https://www.investing.com/news/economy-news/bundesbank-sees-sharply-higher-german-inflation-5094618",
+    "https://www.investing.com/news/economy-news/ecbs-kazimir-says-more-policy-tightening-may-be-needed-5094620"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2153,7 +2155,9 @@
     "bank of england set to raise rates even as slowdown signs gather - reuters": "La Banque d'Angleterre s'apprête à relever ses taux malgré la multiplication des signes de ralentissement - Reuters",
     "u.s. stock futures fall; micron slides past upbeat earnings": "Les contrats à terme sur les actions américaines reculent ; Micron chute malgré des résultats encourageants",
     "eu lifts sanctions on georgian oil refinery after it halted russian imports - reuters": "L'UE lève les sanctions contre une raffinerie de pétrole géorgienne après l'arrêt de ses importations en provenance de Russie - Reuters",
-    "grand theft auto vi drives surprise rise in uk retail sales": "« Grand Theft Auto VI » à l'origine d'une hausse inattendue des ventes au détail au Royaume-Uni"
+    "grand theft auto vi drives surprise rise in uk retail sales": "« Grand Theft Auto VI » à l'origine d'une hausse inattendue des ventes au détail au Royaume-Uni",
+    "bundesbank sees sharply higher german inflation": "La Bundesbank prévoit une forte hausse de l'inflation en Allemagne",
+    "ecb’s kazimir says more policy tightening may be needed": "M. Kazimir, de la BCE, estime qu'un resserrement supplémentaire de la politique monétaire pourrait s'avérer nécessaire"
   },
   "seen_titles": {
     "cc8e2ca0f803fc8fd5b87aef505a9190883652ce85efdc16371987c4833a75b9": "2026-12-17T11:05:37.890450Z",
@@ -2186,7 +2190,9 @@
     "f2d383b9a2ca41b1903f304065f0b73fa7dd3b97dd9183e813d7abcd14744fc4": "2026-12-18T00:31:18.865864Z",
     "f82dd164f59ae833cb8fac3d9f07483b7d1eda02ec97ba28d1a0071966cc96a5": "2026-12-18T01:01:07.161378Z",
     "c27b43e18709311ebc65b1cc56c94586b936f1bfdb2c323a8885561812623330": "2026-12-18T04:50:37.456765Z",
-    "3260117e34c8d304b1f6895b3ad029d24e260472b7e9918035f418f8fb81112b": "2026-12-18T10:05:37.421075Z"
+    "3260117e34c8d304b1f6895b3ad029d24e260472b7e9918035f418f8fb81112b": "2026-12-18T10:05:37.421075Z",
+    "ab614d9675a2a1d2d367a382a22c6e022137e6333e0b07d0c5dbf767dde630ae": "2026-12-18T10:15:45.242172Z",
+    "ad55f0bc9a6b116b13078e95437425152cfee4cbce55c344cb586e0a5387f274": "2026-12-18T10:15:46.473906Z"
   },
   "seen_events": {
     "rates:boe:hold:2026-12-17|6d20be6b281da87f5acae3632a8ecefcd020dbfac66f1f16a1fc39044765839b": {
