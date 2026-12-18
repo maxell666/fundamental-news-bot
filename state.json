@@ -1123,7 +1123,8 @@
     "https://www.investing.com/news/economy-news/feds-williams-says-demanddriven-inflation-calls-for-tighter-monetary-policy--cnbc-5095302",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ",
     "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
-    "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+    "https://www.investing.com/news/stock-market-news/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers-5095546"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2171,7 +2172,8 @@
     "fed’s williams says demand-driven inflation calls for tighter monetary policy - cnbc": "M. Williams, de la Fed, estime que l'inflation tirée par la demande justifie un resserrement de la politique monétaire - CNBC",
     "nvidia shares jump as lutnick defends china chip controls - reuters": "Les actions de Nvidia s'envolent alors que Lutnick défend les mesures de contrôle sur les puces en Chine - Reuters",
     "retail sales in great britain rise as grand theft auto vi helps defy expected fall": "Les ventes au détail en Grande-Bretagne progressent grâce à « Grand Theft Auto VI », qui permet de contrer la baisse attendue",
-    "oil gains more than 5% this week as iranian tanker attacks spread beyond strait of hormuz": "Le prix du pétrole progresse de plus de 5 % cette semaine alors que les attaques contre des pétroliers iraniens s'étendent au-delà du détroit d'Ormuz"
+    "oil gains more than 5% this week as iranian tanker attacks spread beyond strait of hormuz": "Le prix du pétrole progresse de plus de 5 % cette semaine alors que les attaques contre des pétroliers iraniens s'étendent au-delà du détroit d'Ormuz",
+    "us agrees to extend trump tariff refunds for smaller importers": "Les États-Unis acceptent de prolonger les remboursements des droits de douane instaurés par Trump pour les petits importateurs"
   },
   "seen_titles": {
     "9649d966ed1c1538f9a42a51843a57f08b3159949c523827ff58eb129d7a3f1e": "2026-12-17T21:16:03.639683Z",
@@ -2193,7 +2195,8 @@
     "fc55567a4aef0eff27e80bb9926d1d6ac4d2eb3d112e741101baa09cd723e501": "2026-12-18T15:35:38.297952Z",
     "285a4c777c52e1efdbfc9543aefa4ef641c419be774763afaf1b227f51391a5e": "2026-12-18T17:31:00.420634Z",
     "620ef36a57a14ba30b9232f9071a426b671b36f9dd09f87588bd852783dc590c": "2026-12-18T17:35:36.665584Z",
-    "49dd03fcaed722e207ecb733487f84ff562414cfa55d5ab2a1bc923d5a820aee": "2026-12-18T20:12:35.666154Z"
+    "49dd03fcaed722e207ecb733487f84ff562414cfa55d5ab2a1bc923d5a820aee": "2026-12-18T20:12:35.666154Z",
+    "71aa2f5d38666770fbaf28b73b82bfa85949ab3128d9151e4ec8dbb3e865d10d": "2026-12-18T20:41:02.663070Z"
   },
   "seen_events": {
     "rates:boe:raise:2026-12-17|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
