@@ -1118,7 +1118,8 @@
     "https://www.investing.com/news/economy-news/bundesbank-sees-sharply-higher-german-inflation-5094618",
     "https://www.investing.com/news/economy-news/ecbs-kazimir-says-more-policy-tightening-may-be-needed-5094620",
     "https://www.investing.com/news/stock-market-news/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook-5094765",
-    "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+    "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+    "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2161,10 +2162,10 @@
     "bundesbank sees sharply higher german inflation": "La Bundesbank prévoit une forte hausse de l'inflation en Allemagne",
     "ecb’s kazimir says more policy tightening may be needed": "M. Kazimir, de la BCE, estime qu'un resserrement supplémentaire de la politique monétaire pourrait s'avérer nécessaire",
     "micron shares slide as export curbs, weak china demand cloud outlook": "Le cours de l'action Micron recule alors que les restrictions à l'exportation et la faiblesse de la demande chinoise assombrissent les perspectives",
-    "new york fed president williams says ai-driven inflation likely will require higher interest rates": "Le président de la Fed de New York, M. Williams, estime que l'inflation liée à l'intelligence artificielle nécessitera probablement une hausse des taux d'intérêt"
+    "new york fed president williams says ai-driven inflation likely will require higher interest rates": "Le président de la Fed de New York, M. Williams, estime que l'inflation liée à l'intelligence artificielle nécessitera probablement une hausse des taux d'intérêt",
+    "micron shares drop despite record quarter, strong outlook": "Les actions de Micron chutent malgré un trimestre record et des perspectives favorables"
   },
   "seen_titles": {
-    "0f473055522a2a79bf45a0a576ce95aaf7ed21f090aefdbb91047c8a7c98d517": "2026-12-17T14:50:55.465347Z",
     "73eaa6ed0464d7c0961147b996dc2aa683c8f65f9a833c98be338527980772d9": "2026-12-17T15:01:15.154910Z",
     "752c9a43d468bebcc20e9d5f17f840a416a88aaafd2f5a47df9c774685a811f2": "2026-12-17T15:50:53.006908Z",
     "2e66c205b306f9e03240064a87e274caf3859ad97bc4afbb438015e32cc8951a": "2026-12-17T16:10:50.295180Z",
@@ -2188,7 +2189,8 @@
     "ab614d9675a2a1d2d367a382a22c6e022137e6333e0b07d0c5dbf767dde630ae": "2026-12-18T10:15:45.242172Z",
     "ad55f0bc9a6b116b13078e95437425152cfee4cbce55c344cb586e0a5387f274": "2026-12-18T10:15:46.473906Z",
     "fef369951f4056e64e79cc672f87eb7339032ca33c74730564f502b37ad3d8da": "2026-12-18T11:21:00.164603Z",
-    "c87a10dd190ab1c505389e342b637a910afe1b9cb21b1fbfc2c0fc0ac0031d13": "2026-12-18T14:40:47.595643Z"
+    "c87a10dd190ab1c505389e342b637a910afe1b9cb21b1fbfc2c0fc0ac0031d13": "2026-12-18T14:40:47.595643Z",
+    "d171156aa9cc2656292db95fd79d064df8126bd596873d1f4f629863a83ef488": "2026-12-18T14:55:41.485306Z"
   },
   "seen_events": {
     "rates:boe:raise:2026-12-17|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
