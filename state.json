@@ -1141,7 +1141,8 @@
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdTJzM21GZHJoRUdwMVZVYnpubkR5RWlZbUZ6TEdlRC1pU29qT3o5ekswYlVET21SVDYwS2lHc2xYaGRjTm1HSExHdnpHVWxaQjZweUZWS2hZSk5IM0ctY2ctUE0tdjNQRkdGSVV2U3FISl84V2JtWHVRMGViYm45N1pXaFVVcDRyQnRTOGdnVG9xT1k0UWg1S0tqUFgzclF4QVp6dFVEM25YWHRBa0ZHaTh3RDZ2QkRlUlBVMEJ3",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE",
     "https://www.investing.com/news/economy-news/eu-and-uk-suspend-ev-tariffs-for-two-years-to-aid-carmakers-5099570",
-    "https://investinglive.com/news/uk-q3-final-gdp-0-6-vs-0-7-q-q-prelim/"
+    "https://investinglive.com/news/uk-q3-final-gdp-0-6-vs-0-7-q-q-prelim/",
+    "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2207,7 +2208,8 @@
     "ecb's santos pereira says inflation's second-round effects are contained - reuters": "M. Santos Pereira, de la BCE, affirme que les effets de second tour de l'inflation sont maîtrisés - Reuters",
     "trump announces 100% tariff on us anthracite coal imports on national security grounds - reuters": "Trump annonce un droit de douane de 100 % sur les importations américaines de charbon anthracite pour des raisons de sécurité nationale - Reuters",
     "eu and uk suspend ev tariffs for two years to aid carmakers": "L'UE et le Royaume-Uni suspendent les droits de douane sur les véhicules électriques pendant deux ans pour venir en aide aux constructeurs automobiles",
-    "uk q3 final gdp +0.6% vs +0.7% q/q prelim": "PIB définitif du Royaume-Uni au troisième trimestre : +0,6 % contre +0,7 % en glissement trimestriel (chiffres préliminaires)"
+    "uk q3 final gdp +0.6% vs +0.7% q/q prelim": "PIB définitif du Royaume-Uni au troisième trimestre : +0,6 % contre +0,7 % en glissement trimestriel (chiffres préliminaires)",
+    "nasdaq futures fall as u.s. chip export curbs cloud year-end rally": "Les contrats à terme sur le Nasdaq reculent alors que les restrictions américaines sur les exportations de puces électroniques viennent assombrir la reprise de fin d'année"
   },
   "seen_titles": {
     "2d45a1186bf93ebac7e483698ea2a2b221b4c482ecd6d83139d3e4b4778cd6bb": "2026-12-21T11:10:48.943972Z",
@@ -2223,7 +2225,8 @@
     "944f8dee184c73146f20505d432043a81f5dd96d8bf11098fc06c0984b9de842": "2026-12-22T00:31:07.903191Z",
     "5bd5b1d35b53ebdebccbb76b3db5b4cee0037b79bb7463dc700cdb04aa98cfba": "2026-12-22T01:20:47.556987Z",
     "cdb420921b3f29d85390c6a2dc2983b60790af5b8d3aa8cdc6d90e8eaba9d5fc": "2026-12-22T07:01:13.410538Z",
-    "b0b1ee46ed616d5bdbd270966e357d7c82fe557d3260d40a9e4f4cf2c43581c5": "2026-12-22T07:10:47.637385Z"
+    "b0b1ee46ed616d5bdbd270966e357d7c82fe557d3260d40a9e4f4cf2c43581c5": "2026-12-22T07:10:47.637385Z",
+    "63d5ead60cd12fccbfb78240199c7e2ff4f642b3c5728aed970e8624566897ad": "2026-12-22T07:35:40.536736Z"
   },
   "seen_events": {
     "gdp:uk:2026:q3|b5050853006046fa1b442f95d492183f86a7e0be723296097ef13afc5125e283": {
