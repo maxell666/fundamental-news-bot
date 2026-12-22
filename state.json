@@ -1143,7 +1143,8 @@
     "https://www.investing.com/news/economy-news/eu-and-uk-suspend-ev-tariffs-for-two-years-to-aid-carmakers-5099570",
     "https://investinglive.com/news/uk-q3-final-gdp-0-6-vs-0-7-q-q-prelim/",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-rises-for-4th-consecutive-session-5099206",
-    "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/"
+    "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/",
+    "https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5099741"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2229,7 +2230,8 @@
     "cdb420921b3f29d85390c6a2dc2983b60790af5b8d3aa8cdc6d90e8eaba9d5fc": "2026-12-22T07:01:13.410538Z",
     "b0b1ee46ed616d5bdbd270966e357d7c82fe557d3260d40a9e4f4cf2c43581c5": "2026-12-22T07:10:47.637385Z",
     "63d5ead60cd12fccbfb78240199c7e2ff4f642b3c5728aed970e8624566897ad": "2026-12-22T07:35:40.536736Z",
-    "4fbf15c28c821370931e4cb4ad09b24c36714029326a0bd7d995d386e8a17dd7": "2026-12-22T08:10:46.617207Z"
+    "4fbf15c28c821370931e4cb4ad09b24c36714029326a0bd7d995d386e8a17dd7": "2026-12-22T08:10:46.617207Z",
+    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-22T09:15:52.993204Z"
   },
   "seen_events": {
     "gdp:uk:2026:q3|b5050853006046fa1b442f95d492183f86a7e0be723296097ef13afc5125e283": {
@@ -2238,6 +2240,11 @@
         "growth": "0.6"
       },
       "base": "gdp:uk:2026:q3"
+    },
+    "rates:fed:raise:2026-12-22|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-22T09:15:52.993224Z",
+      "value": {},
+      "base": "rates:fed:raise:2026-12-22"
     }
   }
 }
