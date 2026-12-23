@@ -1154,7 +1154,9 @@
     "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
     "https://www.investing.com/news/economy-news/european-us-bond-yields-edge-higher-ahead-of-key-inflation-data-5102162",
     "https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279",
-    "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+    "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+    "https://www.investing.com/news/economy-news/monthly-us-inflation-slows-as-expected-in-november-5102424",
+    "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2232,7 +2234,9 @@
     "global shares rise ahead of us inflation data as ai doubts linger": "Les marchés boursiers mondiaux progressent dans l'attente des chiffres de l'inflation aux États-Unis, alors que les doutes concernant l'IA persistent",
     "european, u.s. bond yields edge higher ahead of key inflation data": "Les rendements obligataires européens et américains progressent légèrement dans l'attente de données clés sur l'inflation",
     "tsx futures edge higher ahead of key u.s. inflation data": "Les contrats à terme sur l'indice TSX progressent légèrement dans l'attente de données clés sur l'inflation aux États-Unis",
-    "10-year treasury yield rises above 5.02% as inflation remains elevated": "Le rendement des bons du Trésor à 10 ans dépasse les 5,02 % alors que l'inflation reste élevée"
+    "10-year treasury yield rises above 5.02% as inflation remains elevated": "Le rendement des bons du Trésor à 10 ans dépasse les 5,02 % alors que l'inflation reste élevée",
+    "monthly us inflation slows as expected in november": "L'inflation mensuelle aux États-Unis ralentit comme prévu en novembre",
+    "us november core pce price index 3.4% y/y vs 3.4% expected": "Aux États-Unis, l'indice des prix PCE de base de novembre s'établit à 3,4 % en glissement annuel, contre une prévision de 3,4 %"
   },
   "seen_titles": {
     "9a1da49d042b8a010b88087a5b5c100c7637369f1678f4adee04031acf43c84e": "2026-12-22T15:15:51.727806Z",
@@ -2242,7 +2246,18 @@
     "49b3b3e3fc5dd6010a6c8769e089f7a00c47d6cc851bdae09ad9a31c8cf1d89e": "2026-12-23T10:31:05.342486Z",
     "162f2788577f36c9920f4a92fe568a17d4bea27c82c93dbdc2f0c8a02c66b698": "2026-12-23T11:50:49.086017Z",
     "39f8d19f88ad44f2f02a7528eae173f30babe97aa6cf425c0da090c2d035cdbd": "2026-12-23T12:50:49.295415Z",
-    "1f230cedae227d788f2168efefb082ad7756ade8984dcb0916405e5b4d23a263": "2026-12-23T13:50:56.094343Z"
+    "1f230cedae227d788f2168efefb082ad7756ade8984dcb0916405e5b4d23a263": "2026-12-23T13:50:56.094343Z",
+    "7dc97a88444bd3abf228f24745815aa3a54874d0365608398d676166ccbd8e3f": "2026-12-23T14:10:50.394308Z",
+    "3bced0bd805d347c037520da9838e22a26ce114efd2149debc2adcd7315f1e0b": "2026-12-23T14:10:51.488491Z"
   },
-  "seen_events": {}
+  "seen_events": {
+    "inflation:us:headline|9c92cfe05a67a1925b0dacdaeb18bc89eb7d41ab2704c9da90181c4a14ed8312": {
+      "sent_at": "2026-12-23T14:10:50.394327Z",
+      "value": {
+        "frequency": "mom",
+        "period": "2026-11"
+      },
+      "base": "inflation:us:headline"
+    }
+  }
 }
