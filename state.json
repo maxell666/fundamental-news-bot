@@ -2227,7 +2227,6 @@
     "ftse 100 today: stocks rise ahead of key u.s. inflation data": "Le FTSE 100 aujourd'hui : les actions progressent dans l'attente de données clés sur l'inflation aux États-Unis"
   },
   "seen_titles": {
-    "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-22T09:15:52.993204Z",
     "d2481172bfc24ce3303124813fa8304cf3a7661e3dd30a006472b4c6d01ea29f": "2026-12-22T13:45:51.243042Z",
     "dbafaa837c8df0c2f935d02c131d81f5772f21555031e8f9d89601103c72bf77": "2026-12-22T13:50:50.929993Z",
     "9a1da49d042b8a010b88087a5b5c100c7637369f1678f4adee04031acf43c84e": "2026-12-22T15:15:51.727806Z",
@@ -2235,11 +2234,5 @@
     "e08f8d22fd5456b61d472362ccf6e9f60f90f4624f762d4076142535e1bc227f": "2026-12-23T04:35:59.632100Z",
     "b3dabd5c0dbb9a716ed8d7a5cdb1a7e2454a329b7cef30bcf9ff163e712c7cd2": "2026-12-23T08:31:09.335168Z"
   },
-  "seen_events": {
-    "rates:fed:raise:2026-12-22|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-22T09:15:52.993224Z",
-      "value": {},
-      "base": "rates:fed:raise:2026-12-22"
-    }
-  }
+  "seen_events": {}
 }
