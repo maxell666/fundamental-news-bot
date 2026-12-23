@@ -1152,7 +1152,8 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1dNRWh3dmVzVGFTMzIxcGFMNlhFOU9xVFFSQmJVakdpb1RQT2pNc0ZvQlNxelpZM3QtNHJxVmM2cEVhMW9DTU5ZaHNFSm41UGR4VXZMRmdOTm5vQ2JuY2RNNEVuRXdXRUNiY0NrS09iVTJiRmRiLUR0VlJzVGRkVk10R3p5Mm53OTVXcm12OFdnQnVMdG9wZXpoTQ",
     "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-rise-ahead-of-key-us-inflation-data-5102028",
     "https://www.investing.com/news/economy-news/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs-5101875",
-    "https://www.investing.com/news/economy-news/european-us-bond-yields-edge-higher-ahead-of-key-inflation-data-5102162"
+    "https://www.investing.com/news/economy-news/european-us-bond-yields-edge-higher-ahead-of-key-inflation-data-5102162",
+    "https://www.investing.com/news/stock-market-news/tsx-futures-edge-higher-ahead-of-key-us-inflation-data-5102279"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2228,7 +2229,8 @@
     "oil surge poised to test bullish bets on indian rupee - reuters": "La flambée des cours du pétrole pourrait mettre à l'épreuve les paris haussiers sur la roupie indienne - Reuters",
     "ftse 100 today: stocks rise ahead of key u.s. inflation data": "Le FTSE 100 aujourd'hui : les actions progressent dans l'attente de données clés sur l'inflation aux États-Unis",
     "global shares rise ahead of us inflation data as ai doubts linger": "Les marchés boursiers mondiaux progressent dans l'attente des chiffres de l'inflation aux États-Unis, alors que les doutes concernant l'IA persistent",
-    "european, u.s. bond yields edge higher ahead of key inflation data": "Les rendements obligataires européens et américains progressent légèrement dans l'attente de données clés sur l'inflation"
+    "european, u.s. bond yields edge higher ahead of key inflation data": "Les rendements obligataires européens et américains progressent légèrement dans l'attente de données clés sur l'inflation",
+    "tsx futures edge higher ahead of key u.s. inflation data": "Les contrats à terme sur l'indice TSX progressent légèrement dans l'attente de données clés sur l'inflation aux États-Unis"
   },
   "seen_titles": {
     "d2481172bfc24ce3303124813fa8304cf3a7661e3dd30a006472b4c6d01ea29f": "2026-12-22T13:45:51.243042Z",
@@ -2238,7 +2240,8 @@
     "e08f8d22fd5456b61d472362ccf6e9f60f90f4624f762d4076142535e1bc227f": "2026-12-23T04:35:59.632100Z",
     "b3dabd5c0dbb9a716ed8d7a5cdb1a7e2454a329b7cef30bcf9ff163e712c7cd2": "2026-12-23T08:31:09.335168Z",
     "49b3b3e3fc5dd6010a6c8769e089f7a00c47d6cc851bdae09ad9a31c8cf1d89e": "2026-12-23T10:31:05.342486Z",
-    "162f2788577f36c9920f4a92fe568a17d4bea27c82c93dbdc2f0c8a02c66b698": "2026-12-23T11:50:49.086017Z"
+    "162f2788577f36c9920f4a92fe568a17d4bea27c82c93dbdc2f0c8a02c66b698": "2026-12-23T11:50:49.086017Z",
+    "39f8d19f88ad44f2f02a7528eae173f30babe97aa6cf425c0da090c2d035cdbd": "2026-12-23T12:50:49.295415Z"
   },
   "seen_events": {}
 }
