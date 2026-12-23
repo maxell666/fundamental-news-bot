@@ -2225,7 +2225,6 @@
     "oil surge poised to test bullish bets on indian rupee - reuters": "La flambée des cours du pétrole pourrait mettre à l'épreuve les paris haussiers sur la roupie indienne - Reuters"
   },
   "seen_titles": {
-    "b0b1ee46ed616d5bdbd270966e357d7c82fe557d3260d40a9e4f4cf2c43581c5": "2026-12-22T07:10:47.637385Z",
     "63d5ead60cd12fccbfb78240199c7e2ff4f642b3c5728aed970e8624566897ad": "2026-12-22T07:35:40.536736Z",
     "4fbf15c28c821370931e4cb4ad09b24c36714029326a0bd7d995d386e8a17dd7": "2026-12-22T08:10:46.617207Z",
     "bec72bc957b6bd997c3baeeedd99be45d30913ebb188538ed8520c8f69660e20": "2026-12-22T09:15:52.993204Z",
@@ -2236,13 +2235,6 @@
     "e08f8d22fd5456b61d472362ccf6e9f60f90f4624f762d4076142535e1bc227f": "2026-12-23T04:35:59.632100Z"
   },
   "seen_events": {
-    "gdp:uk:2026:q3|b5050853006046fa1b442f95d492183f86a7e0be723296097ef13afc5125e283": {
-      "sent_at": "2026-12-22T07:10:47.637403Z",
-      "value": {
-        "growth": "0.6"
-      },
-      "base": "gdp:uk:2026:q3"
-    },
     "rates:fed:raise:2026-12-22|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-22T09:15:52.993224Z",
       "value": {},
