@@ -2259,8 +2259,6 @@
     "exclusive-potential democratic us presidential candidate khanna to float universal healthcare, tax hike on wealthy, sources say": "Exclusivité : selon certaines sources, Khanna, candidat potentiel à la présidence américaine pour le Parti démocrate, s'apprêterait à proposer un système de santé universel et une hausse des impôts pour les plus riches"
   },
   "seen_titles": {
-    "7dc97a88444bd3abf228f24745815aa3a54874d0365608398d676166ccbd8e3f": "2026-12-23T14:10:50.394308Z",
-    "3bced0bd805d347c037520da9838e22a26ce114efd2149debc2adcd7315f1e0b": "2026-12-23T14:10:51.488491Z",
     "1fda3c1a571333e14a7b56419eae292f90a75d815c0126955859920a1dc27030": "2026-12-23T14:48:04.577259Z",
     "cf5a7b2cde3788dd830e43415a32a9ae3f602c7be90253fcbc51f12d695bf8cc": "2026-12-23T15:25:39.170615Z",
     "68c16e9c642fe18043ba6d6a71d388c3c9f929877868ac58effee467b68c758d": "2026-12-23T16:25:40.551447Z",
@@ -2273,14 +2271,6 @@
     "f8c9f8d5877aee75b9c700577b66371ab798f384c39c3267f7983f29a57d98b7": "2026-12-24T12:10:53.915602Z"
   },
   "seen_events": {
-    "inflation:us:headline|9c92cfe05a67a1925b0dacdaeb18bc89eb7d41ab2704c9da90181c4a14ed8312": {
-      "sent_at": "2026-12-23T14:10:50.394327Z",
-      "value": {
-        "frequency": "mom",
-        "period": "2026-11"
-      },
-      "base": "inflation:us:headline"
-    },
     "gdp:us:2026:q3|25b79e3b36b55668501b101bc245b81bc22450c376eae38042f602c6beb1d94d": {
       "sent_at": "2026-12-23T18:01:13.822094Z",
       "value": {
