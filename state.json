@@ -2261,7 +2261,6 @@
     "wall street rises on trade optimism, megacap gains ahead of christmas": "Wall Street en hausse grâce à l'optimisme commercial et aux gains des grandes capitalisations à l'approche de Noël"
   },
   "seen_titles": {
-    "9fe4ffb8f65313f594f6086ca9f82347a10536789f54725d02277c66de30bd7f": "2026-12-23T18:01:13.822075Z",
     "f43c1eedc40505ef895ea6d81910f0883d273c4577d8940f0ef11a527c7e7122": "2026-12-24T00:01:46.931809Z",
     "ca94983abe4e74703527922b8413b14de1dc6b536a82f3865503554b20de4a42": "2026-12-24T00:10:48.777324Z",
     "eaff2aeaba3d60cb11796f4831f96e5f8326200eb4cd363512a65a01cc2a8f57": "2026-12-24T10:10:52.330035Z",
@@ -2269,13 +2268,6 @@
     "8ca5604ec3c2d3305fb2e3429b344381306decd180b20c5d32400ca9d1e72062": "2026-12-24T15:50:56.264137Z"
   },
   "seen_events": {
-    "gdp:us:2026:q3|25b79e3b36b55668501b101bc245b81bc22450c376eae38042f602c6beb1d94d": {
-      "sent_at": "2026-12-23T18:01:13.822094Z",
-      "value": {
-        "growth": "4.3"
-      },
-      "base": "gdp:us:2026:q3"
-    },
     "inflation:us:headline|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
       "sent_at": "2026-12-24T00:01:46.931809Z",
       "base": "inflation:us:headline",
