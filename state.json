@@ -2284,6 +2284,11 @@
         "growth": "4.3"
       },
       "base": "gdp:us:2026:q3"
+    },
+    "inflation:us:headline|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-24T00:01:46.931809Z",
+      "base": "inflation:us:headline",
+      "value": {}
     }
   }
 }
