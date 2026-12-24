@@ -1164,7 +1164,8 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0h5ODBlNHNoQWJOcnNlYTU3OUEyek05SHhVQ3JQQkRVcC1ENFVwSU16dGxUdmQwak1FTUVrUHZadVlwbjJIYmpvcWp1ekhLX0tqQm5mbTR0Wk5IYnIxRVptd1IzMHc0cGhlQ2lLdkNhMnJ4SFg4b2hjS2liMURpLXg2V2d3MXhSa3hFSVhB",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw",
-    "https://investinglive.com/central-banks/has-us-core-inflation-peaked-november-s-0-2-rise-was-a-rounding-error-away-from-0-3/"
+    "https://investinglive.com/central-banks/has-us-core-inflation-peaked-november-s-0-2-rise-was-a-rounding-error-away-from-0-3/",
+    "https://investinglive.com/central-banks/ecb-policymaker-stournaras-signals-a-pause-in-february-markets-eye-a-mid-year-rate-hike/"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2252,7 +2253,8 @@
     "oil prices drop about 3% after trump rules out immediate military action against iran - reuters": "Les cours du pétrole reculent d'environ 3 % après que Donald Trump a exclu toute intervention militaire immédiate contre l'Iran - Reuters",
     "us third-quarter gdp growth unrevised at 4.3% - reuters": "La croissance du PIB américain au troisième trimestre reste inchangée à 4,3 % - Reuters",
     "wall street gains, oil dips after us inflation report - reuters": "Wall Street en hausse, le pétrole en baisse après la publication des chiffres de l'inflation aux États-Unis - Reuters",
-    "has us core inflation peaked? november's 0.2% rise was a rounding error away from 0.3%": "L'inflation sous-jacente aux États-Unis a-t-elle atteint son pic ? La hausse de 0,2 % enregistrée en novembre était à un cheveu de 0,3 %"
+    "has us core inflation peaked? november's 0.2% rise was a rounding error away from 0.3%": "L'inflation sous-jacente aux États-Unis a-t-elle atteint son pic ? La hausse de 0,2 % enregistrée en novembre était à un cheveu de 0,3 %",
+    "ecb policymaker stournaras signals a pause in february, markets eye a mid-year rate hike": "Stournaras, membre du Conseil des gouverneurs de la BCE, laisse entrevoir une pause en février ; les marchés tablent sur une hausse des taux en milieu d'année"
   },
   "seen_titles": {
     "49b3b3e3fc5dd6010a6c8769e089f7a00c47d6cc851bdae09ad9a31c8cf1d89e": "2026-12-23T10:31:05.342486Z",
@@ -2268,7 +2270,8 @@
     "fe4d81e1a75384815a55f21b9bd7b5ac96b43178b816170c0d6f0c5729f791ce": "2026-12-23T17:45:51.973559Z",
     "9fe4ffb8f65313f594f6086ca9f82347a10536789f54725d02277c66de30bd7f": "2026-12-23T18:01:13.822075Z",
     "f43c1eedc40505ef895ea6d81910f0883d273c4577d8940f0ef11a527c7e7122": "2026-12-24T00:01:46.931809Z",
-    "ca94983abe4e74703527922b8413b14de1dc6b536a82f3865503554b20de4a42": "2026-12-24T00:10:48.777324Z"
+    "ca94983abe4e74703527922b8413b14de1dc6b536a82f3865503554b20de4a42": "2026-12-24T00:10:48.777324Z",
+    "eaff2aeaba3d60cb11796f4831f96e5f8326200eb4cd363512a65a01cc2a8f57": "2026-12-24T10:10:52.330035Z"
   },
   "seen_events": {
     "inflation:us:headline|9c92cfe05a67a1925b0dacdaeb18bc89eb7d41ab2704c9da90181c4a14ed8312": {
