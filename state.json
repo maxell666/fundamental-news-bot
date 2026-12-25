@@ -2265,7 +2265,6 @@
     "wall street rises on christmas eve as u.s.-china trade truce lifts sentiment": "Wall Street en hausse la veille de Noël, la trêve commerciale entre les États-Unis et la Chine redonnant confiance aux investisseurs"
   },
   "seen_titles": {
-    "f43c1eedc40505ef895ea6d81910f0883d273c4577d8940f0ef11a527c7e7122": "2026-12-24T00:01:46.931809Z",
     "ca94983abe4e74703527922b8413b14de1dc6b536a82f3865503554b20de4a42": "2026-12-24T00:10:48.777324Z",
     "eaff2aeaba3d60cb11796f4831f96e5f8326200eb4cd363512a65a01cc2a8f57": "2026-12-24T10:10:52.330035Z",
     "f8c9f8d5877aee75b9c700577b66371ab798f384c39c3267f7983f29a57d98b7": "2026-12-24T12:10:53.915602Z",
@@ -2273,11 +2272,5 @@
     "2adf80074b803ebd3a64ec0223dd1a5e09e4b0964cb5d0786bd8cb580546b103": "2026-12-24T18:25:44.001848Z",
     "37e91865c562202e6081f95d92380b932c627423bd657a666dd58d78c1f40ea8": "2026-12-24T18:31:06.605364Z"
   },
-  "seen_events": {
-    "inflation:us:headline|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-24T00:01:46.931809Z",
-      "base": "inflation:us:headline",
-      "value": {}
-    }
-  }
+  "seen_events": {}
 }
