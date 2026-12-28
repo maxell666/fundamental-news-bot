@@ -1170,7 +1170,8 @@
     "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-st-gains-on-trade-truce-extension-5103528",
-    "https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055"
+    "https://www.investing.com/news/economy-news/trump-says-he-imposed-100-tariff-on-anthracite-coal-imports-5104055",
+    "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2264,8 +2265,17 @@
     "wall street rises on trade optimism, megacap gains ahead of christmas": "Wall Street en hausse grâce à l'optimisme commercial et aux gains des grandes capitalisations à l'approche de Noël",
     "wall street ends higher on christmas eve on trade optimism, megacap gains - reuters": "Wall Street termine en hausse la veille de Noël, porté par l'optimisme commercial et les gains des grandes capitalisations - Reuters",
     "wall street rises on christmas eve as u.s.-china trade truce lifts sentiment": "Wall Street en hausse la veille de Noël, la trêve commerciale entre les États-Unis et la Chine redonnant confiance aux investisseurs",
-    "trump says he imposed 100% tariff on anthracite coal imports": "Trump affirme avoir imposé un droit de douane de 100 % sur les importations de charbon anthracite"
+    "trump says he imposed 100% tariff on anthracite coal imports": "Trump affirme avoir imposé un droit de douane de 100 % sur les importations de charbon anthracite",
+    "the federal reserve is the 'most dangerous enemy' of the u.s., trump says, calling for lower rates": "La Réserve fédérale est « l'ennemi le plus dangereux » des États-Unis, affirme Trump, qui appelle à une baisse des taux"
   },
-  "seen_titles": {},
-  "seen_events": {}
+  "seen_titles": {
+    "2d8b1c9f138d19d21bb590d998da6ae2b179a12919931c55eec2f97bb932acf3": "2026-12-28T02:35:40.403418Z"
+  },
+  "seen_events": {
+    "rates:fed:cut:2026-12-28|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
+      "sent_at": "2026-12-28T02:35:40.403434Z",
+      "value": {},
+      "base": "rates:fed:cut:2026-12-28"
+    }
+  }
 }
