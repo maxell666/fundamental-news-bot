@@ -1176,7 +1176,8 @@
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGNhQ2pHdk5fWExFcDdmUjFGT3BOLXlSYjdXRTFnZEM3Z2l3SWZIdE1nelUtbVdJVTJpVjRZRF9CWVVWREpEb2xLZC1fcjFzbFdJdTFHWEFWSTJ5UXNxdzBpeVVXdDI0c3VEMnMzSHE2WUEyTDlNLTNVQ2N6bk5NaUxxSWx3eUpoRWZiVWgweWJqTW5DWXp2d3R3VUwxdjRNamZpTTZhUUZqT0FTdlNLbVdiU3dOU3ZDOFRBOHVKb245R3Nt",
     "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
     "https://www.investing.com/news/economy-news/euro-set-for-worst-year-since-2015-yen-on-intervention-watch-5104232",
-    "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+    "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+    "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2276,14 +2277,16 @@
     "petroecuador resumes crude oil exports from esmeraldas refinery after emergency - reuters": "Petroecuador reprend ses exportations de pétrole brut depuis la raffinerie d'Esmeraldas après une situation d'urgence - Reuters",
     "u.s. stocks fall as cuba strikes, ai chip curbs weigh on tech shares": "Les actions américaines reculent sous l'effet des grèves à Cuba et des restrictions sur les puces pour l'IA, qui pèsent sur les valeurs technologiques",
     "dollar climbs on chip curbs, cuba strikes": "Le dollar s'apprécie en raison des restrictions sur les puces électroniques et des grèves à Cuba",
-    "wall street ends lower as cuba attack dampens risk appetite": "Wall Street termine en baisse, l'attaque contre Cuba ayant freiné l'appétit pour le risque"
+    "wall street ends lower as cuba attack dampens risk appetite": "Wall Street termine en baisse, l'attaque contre Cuba ayant freiné l'appétit pour le risque",
+    "treasury yields rise as investors await fed minutes": "Les rendements des bons du Trésor progressent alors que les investisseurs attendent le compte-rendu de la Fed"
   },
   "seen_titles": {
     "e0a2f930df130557884672ce74a7690e0a426148c570857c8f7968e5f53e926c": "2026-12-28T10:10:53.303044Z",
     "198345973ee33a3278356da2955ed06025dc972241cb92160f32f197e4c12330": "2026-12-28T14:40:47.584342Z",
     "baffd8a7bedb64e8153ccb7288c7ecbb5594dd1ba86ed145fac65c1aa16d9b41": "2026-12-28T14:50:49.413071Z",
     "279a118b620aea84b84646ddb499baa3910d6c2fd7663b6f0570f21277351439": "2026-12-28T15:10:55.068144Z",
-    "34bf05655f90a852bba87a476c71afc036ce24067e87f0c12af26559db58fd4e": "2026-12-28T21:45:51.565803Z"
+    "34bf05655f90a852bba87a476c71afc036ce24067e87f0c12af26559db58fd4e": "2026-12-28T21:45:51.565803Z",
+    "baf7131af39e9c0410b992c4e6d3633b4cbe685143863ac5a04d56a4b78d68a8": "2026-12-29T09:25:44.312435Z"
   },
   "seen_events": {}
 }
