@@ -2279,18 +2279,11 @@
     "wall street ends lower as cuba attack dampens risk appetite": "Wall Street termine en baisse, l'attaque contre Cuba ayant freiné l'appétit pour le risque"
   },
   "seen_titles": {
-    "2d8b1c9f138d19d21bb590d998da6ae2b179a12919931c55eec2f97bb932acf3": "2026-12-28T02:35:40.403418Z",
     "e0a2f930df130557884672ce74a7690e0a426148c570857c8f7968e5f53e926c": "2026-12-28T10:10:53.303044Z",
     "198345973ee33a3278356da2955ed06025dc972241cb92160f32f197e4c12330": "2026-12-28T14:40:47.584342Z",
     "baffd8a7bedb64e8153ccb7288c7ecbb5594dd1ba86ed145fac65c1aa16d9b41": "2026-12-28T14:50:49.413071Z",
     "279a118b620aea84b84646ddb499baa3910d6c2fd7663b6f0570f21277351439": "2026-12-28T15:10:55.068144Z",
     "34bf05655f90a852bba87a476c71afc036ce24067e87f0c12af26559db58fd4e": "2026-12-28T21:45:51.565803Z"
   },
-  "seen_events": {
-    "rates:fed:cut:2026-12-28|44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a": {
-      "sent_at": "2026-12-28T02:35:40.403434Z",
-      "value": {},
-      "base": "rates:fed:cut:2026-12-28"
-    }
-  }
+  "seen_events": {}
 }
