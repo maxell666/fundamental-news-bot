@@ -1180,7 +1180,8 @@
     "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw",
     "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00",
+    "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2284,13 +2285,15 @@
     "treasury yields rise as investors await fed minutes": "Les rendements des bons du Trésor progressent alors que les investisseurs attendent le compte-rendu de la Fed",
     "dollar climbs on chip curbs, cuba strikes - reuters": "Le dollar en hausse suite aux restrictions sur les puces électroniques et aux grèves à Cuba - Reuters",
     "wall street falls as google ai code theft, cuba tensions weigh on stocks": "Wall Street recule alors que le vol de code d'IA chez Google et les tensions avec Cuba pèsent sur les actions",
-    "wall street ends lower as cuba attack dampens risk appetite - reuters": "Wall Street termine en baisse alors que l'attaque contre Cuba freine l'appétit pour le risque - Reuters"
+    "wall street ends lower as cuba attack dampens risk appetite - reuters": "Wall Street termine en baisse alors que l'attaque contre Cuba freine l'appétit pour le risque - Reuters",
+    "oracle borrowing up to $16 billion to buy openai’s jalapeño chips, the information reports": "Oracle emprunterait jusqu'à 16 milliards de dollars pour racheter les chips au piment jalapeño d'OpenAI, selon The Information"
   },
   "seen_titles": {
     "baf7131af39e9c0410b992c4e6d3633b4cbe685143863ac5a04d56a4b78d68a8": "2026-12-29T09:25:44.312435Z",
     "279a118b620aea84b84646ddb499baa3910d6c2fd7663b6f0570f21277351439": "2026-12-29T15:11:12.425671Z",
     "f3b68183f29cc5caa86d9d4bfb300e1d3fe08808ebdc5032d76fc4fae6a97945": "2026-12-29T16:05:40.184542Z",
-    "34bf05655f90a852bba87a476c71afc036ce24067e87f0c12af26559db58fd4e": "2026-12-29T21:50:50.323242Z"
+    "34bf05655f90a852bba87a476c71afc036ce24067e87f0c12af26559db58fd4e": "2026-12-29T21:50:50.323242Z",
+    "2251fb225c4bf9f2cd39b8af3390065d9b5e1fba41f325e2e7cfb7767d9154ab": "2026-12-30T03:15:49.412095Z"
   },
   "seen_events": {}
 }
