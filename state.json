@@ -1200,7 +1200,8 @@
     "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
     "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417",
     "https://www.investing.com/news/commodities-news/us-sugar-consumers-worry-about-higher-prices-from-proposed-tariff-increase-5109001",
-    "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303"
+    "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+    "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511"
   ],
   "translations": {
     "trump wants new fed chair to be 'totally independent'": "Trump veut que le nouveau président de la Fed soit \"totalement indépendant\".",
@@ -2324,7 +2325,8 @@
     "wall street slides on final day of 2026 as oil prices, yields surge": "Wall Street recule lors de la dernière journée de l'année 2026, alors que les cours du pétrole et les taux d'intérêt s'envolent",
     "oil surges 7% as trump weighs resuming iran strikes": "Le prix du pétrole bondit de 7 % alors que Trump envisage de reprendre les frappes contre l'Iran",
     "us sugar consumers worry about higher prices from proposed tariff increase": "Les consommateurs américains de sucre s'inquiètent de la hausse des prix liée au projet d'augmentation des droits de douane",
-    "us raises tariff on canadian passenger vehicles to 35% from 25%": "Les États-Unis font passer les droits de douane sur les véhicules particuliers canadiens de 25 % à 35 %"
+    "us raises tariff on canadian passenger vehicles to 35% from 25%": "Les États-Unis font passer les droits de douane sur les véhicules particuliers canadiens de 25 % à 35 %",
+    "trump to impose 35% tariff on canadian auto imports": "Trump va imposer des droits de douane de 35 % sur les importations de voitures canadiennes"
   },
   "seen_titles": {
     "93a4ca80d963b900d42e9f9992ee6da4770cdf37ceff5737c229abde7b5677cf": "2026-12-31T03:40:50.142391Z",
@@ -2335,7 +2337,8 @@
     "d4182a671eda50dbaa4141f7c47eebf9b9694e3ce86aa39ebb53612f5267b738": "2026-12-31T16:31:08.746401Z",
     "a4066fa9e9e3a1933816338217ceb82905ec7c173a05be11596f78bcc6baa4db": "2026-12-31T17:10:45.751576Z",
     "ac503b0258448ca151e379ae8cff2b969303a937e348fd3ad2fdbf4754f88da3": "2026-12-31T18:25:41.702740Z",
-    "1c43ead9d5f775b9c3be08fc1e31c416d15fd5db9c290ac73411702195f9b732": "2026-12-31T22:01:17.923050Z"
+    "1c43ead9d5f775b9c3be08fc1e31c416d15fd5db9c290ac73411702195f9b732": "2026-12-31T22:01:17.923050Z",
+    "0df7f5e620f6584e5a16bfee0c8a0c150a73376004d92e6cc3c011228411ac8c": "2026-12-31T23:15:50.588405Z"
   },
   "seen_events": {}
 }
